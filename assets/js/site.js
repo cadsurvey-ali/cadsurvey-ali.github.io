@@ -251,4 +251,15 @@
 
   /* promo cards → open that tool's window */
   $$('[data-tool-link]').forEach(function (c) { c.addEventListener('click', function () { var b = $('[data-tool="' + c.getAttribute('data-tool-link') + '"]'); if (b) b.click(); }); });
+
+  /* Google Play badges (21-11): link from config when set, else e-mail (CAD Survey) or a plain «coming soon» (Sitey) */
+  function play() {
+    $$('[data-play]').forEach(function (a) {
+      var k = a.getAttribute('data-play'), url = C['PLAY_' + k.toUpperCase()], s = a.querySelector('small');
+      if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; if (s) s.textContent = tr('play.' + k + (k === 'CADSurvey' && /testing/.test(url) ? '.join' : '.get')); }
+      else if (k === 'CADSurvey') { a.href = 'mailto:' + C.EMAIL + '?subject=' + encodeURIComponent(tr('play.mailCS')); }
+      else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.classList.add('soon'); }
+    });
+  }
+  play(); D.addEventListener('cs:lang', play);
 })();
