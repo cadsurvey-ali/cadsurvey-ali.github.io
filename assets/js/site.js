@@ -252,12 +252,12 @@
   /* promo cards → open that tool's window */
   $$('[data-tool-link]').forEach(function (c) { c.addEventListener('click', function () { var b = $('[data-tool="' + c.getAttribute('data-tool-link') + '"]'); if (b) b.click(); }); });
 
-  /* Google Play badges (21-11): link from config when set, else e-mail (CAD Survey) or a plain «coming soon» (Sitey) */
+  /* Google Play badges: link from config when set (a /testing link = «join the test»), else a ready e-mail asking to join the test */
   function play() {
     $$('[data-play]').forEach(function (a) {
       var k = a.getAttribute('data-play'), url = C['PLAY_' + k.toUpperCase()], s = a.querySelector('small');
-      if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; if (s) s.textContent = tr('play.' + k + (k === 'CADSurvey' && /testing/.test(url) ? '.join' : '.get')); }
-      else if (k === 'CADSurvey') { a.href = 'mailto:' + C.EMAIL + '?subject=' + encodeURIComponent(tr('play.mailCS')); }
+      if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; if (s) s.textContent = tr('play.' + k + (/testing/.test(url) ? '.join' : '.get')); }
+      else if (k === 'CADSurvey' || k === 'Sitey') { a.href = 'mailto:' + C.EMAIL + '?subject=' + encodeURIComponent(tr(k === 'Sitey' ? 'play.mailSY' : 'play.mailCS')); } /* 07-12: Sitey in closed test too — joining works like CAD Survey */
       else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.classList.add('soon'); }
     });
   }

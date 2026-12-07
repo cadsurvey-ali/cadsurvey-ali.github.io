@@ -9,6 +9,6 @@ window.CS_CONFIG = {
   TRAINING: 'training/',  // the training pack
   SUPPORT_ENDPOINT: 'https://script.google.com/macros/s/AKfycbxbyQv6achIMIbP-HxkbJuMMj1sXk8jhDQ99qXRUptkxHh6olh3Zmbv6vihDuGKpYtg/exec', // Google Apps Script web-app url: saves screenshots + e-mails the brand inbox; empty = ready e-mail
   PLAY_CADSURVEY: '',     // CAD Survey on Google Play: closed-test opt-in link now, store link at launch; empty = «ask to join the test» by e-mail
-  PLAY_SITEY: '',         // Sitey on Google Play: empty = «coming soon to Google Play»
+  PLAY_SITEY: '',         // Sitey on Google Play (closed test since 07-12): opt-in link now, store link at launch; empty = «ask to join the test» by e-mail
   BOOKED: 0               // launch-offer seats already booked (of 50)
 };
