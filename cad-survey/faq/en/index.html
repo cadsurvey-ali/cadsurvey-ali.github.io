@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CAD Survey FAQ — CAD &amp; SURVEY</title>
+<meta name="description" content="CAD Survey FAQ — Problem and fix, and how-to answers step by step.">
+<meta name="theme-color" content="#1A1E23">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ar" href="https://cadandsurvey.com/cad-survey/faq/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+<style>
+:root{--bg:#F4EFE6;--card:#FFFCF6;--ink:#1F1A10;--ink2:#5C5140;--line:#E4D9C2;--gold:#C99A35;--goldT:#8A6410;--teal:#1FB5A8;--tealT:#0F766E;--chip:#EFE6D3}
+@media (prefers-color-scheme:dark){:root{--bg:#12171C;--card:#1A2128;--ink:#ECE6DA;--ink2:#A9B2BA;--line:#2A333C;--gold:#D9AE4E;--goldT:#E5BE63;--teal:#2CC7B9;--tealT:#4FD6C9;--chip:#222B33}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif}
+html[lang=en] body{font-family:"Readex Pro","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.65}
+a{color:var(--tealT)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+.brand svg{width:38px;height:38px;border-radius:10px;flex:none}
+.brand small{display:block;font-weight:500;color:var(--ink2);font-size:12px;line-height:1.2}
+.lang{margin-inline-start:auto;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-weight:700;font-size:14px}
+.lang a,.lang span{padding:6px 14px;text-decoration:none;color:var(--ink2)}
+.lang span{background:var(--gold);color:#241900}
+.subnav{max-width:880px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.subnav a{flex:none;padding:6px 14px;border-radius:999px;background:var(--chip);color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600}
+.subnav a[aria-current]{background:var(--gold);color:#241900}
+main{max-width:880px;margin:0 auto;padding:22px 16px 40px}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.3;margin:6px 0 10px;color:var(--goldT)}
+h2{font-size:clamp(20px,3.6vw,25px);margin:34px 0 10px;padding-top:12px;border-top:1px solid var(--line);color:var(--goldT);scroll-margin-top:120px}
+h3{font-size:18px;color:var(--tealT);margin:22px 0 6px}
+p,li{color:var(--ink)}strong{color:var(--ink)}
+blockquote{margin:14px 0;padding:12px 16px;background:var(--card);border-inline-start:4px solid var(--gold);border-radius:12px}
+blockquote p{margin:0}
+ol,ul{padding-inline-start:24px}li{margin:4px 0}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.92em}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:6px 10px}
+.shotf{margin:16px auto;text-align:center}
+.shot{width:min(260px,70vw);height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.14);background:#000}
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:16px 0 8px}
+.toc a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
+.toc b{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--gold);color:#241900;font-family:"Readex Pro",sans-serif;font-size:14px}
+.pdfs{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:14px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.g{background:var(--gold);color:#241900}.btn.o{border:1.5px solid var(--line);color:var(--ink);background:var(--card)}
+.pdfl{font-weight:600}
+.pdfl::after{content:"PDF";font:700 10px/1 "Readex Pro",sans-serif;margin-inline-start:6px;padding:3px 5px;border-radius:5px;background:var(--teal);color:#04211E;vertical-align:2px}
+.apk{margin-top:36px;padding:4px 18px 10px;border:1.5px dashed var(--line);border-radius:18px;background:var(--card)}
+.apk h2{border-top:none;margin-top:12px}
+.doc section{direction:inherit}
+.privsec{margin-top:10px}
+hr+h2{border-top:none;padding-top:0;margin-top:0}
+.foot{border-top:1px solid var(--line);margin-top:20px}
+.foot .in{max-width:880px;margin:0 auto;padding:18px 16px 28px;color:var(--ink2);font-size:14px;display:flex;flex-direction:column;gap:6px}
+bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
+.lang:empty{display:none}
+@media print{.top,.subnav,.foot,.pdfs{display:none}h2{break-before:page}.shot{box-shadow:none}}
+
+.faqtop{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 6px}
+ol>li{margin:8px 0}
+h3{color:var(--goldT)}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="/cad-survey/guide/en/"><svg viewBox="0 0 64 64"  role="img" aria-label="CAD Survey"><rect width="64" height="64" rx="16" fill="#151B22"/><path d="M32 32 L32 10 A22 22 0 0 1 54 32 Z" fill="#F5C518"/><path d="M32 32 L32 54 A22 22 0 0 1 10 32 Z" fill="#F5C518"/><circle cx="32" cy="32" r="22" fill="none" stroke="#F5C518" stroke-width="2.5"/><path d="M32 6V58M6 32H58" stroke="#1FB5A8" stroke-width="2.5"/><rect x="28" y="28" width="8" height="8" fill="none" stroke="#1FB5A8" stroke-width="2.5"/><circle cx="51" cy="51" r="10" fill="#F5C518"/><text x="51" y="55" text-anchor="middle" font-size="10" font-weight="700" fill="#11161C" font-family="sans-serif">CS</text></svg><span>CAD Survey<small>FAQ</small></span></a><nav class="lang" aria-label="Language"><a href="/cad-survey/faq/" lang="ar">عربي</a><span>EN</span></nav></div>
+<nav class="subnav" aria-label="CAD Survey"><a href="/cad-survey/guide/en/">Full guide</a><a href="/cad-survey/faq/en/" aria-current="page">FAQ</a><a href="/cad-survey/privacy.html">Privacy</a></nav></header>
+<main class="doc"><h1>CAD Survey FAQ</h1><div class="faqtop"><a class="btn g" href="/cad-survey/guide/en/">The full CAD Survey guide</a></div>
+<h2 id="s1">Problem › fix</h2>
+<ol>
+<li><strong>Can't see the sketch in the sun</strong> — Tap ☀ in the sketch corner: light paper, dark ink, for all sketches.</li>
+<li><strong>The drawing opens empty or far away</strong> — Tap Zoom Extents (⛶) and check the file's units (m or mm) in Drawing settings.</li>
+<li><strong>Coordinates off by many kilometres</strong> — Check the system and UTM zone (38N or 39N) from the system pill under the north arrow.</li>
+<li><strong>Weak GPS accuracy</strong> — Go to open sky, wait for the accuracy to settle, and use Corners for straight shapes.</li>
+<li><strong>The free path is zig-zag</strong> — That is GPS noise; use Corners for buildings and yards.</li>
+<li><strong>The trial ended</strong> — Nothing is lost: the core tools stay and Pro tools give a few tries. If you have an activation code, paste it in Settings › Subscription.</li>
+<li><strong>It says "The phone's date is wrong"</strong> — Set the date and time to automatic in the phone settings, then open the app again.</li>
+<li><strong>Where do I paste copied items?</strong> — In the other drawing: Edit › Select › 📋 Paste, then tap the place or Same coordinates.</li>
+<li><strong>The print is small or the scale is wrong</strong> — On the print page pick the scale (or Fit) and the paper, and check the preview before saving.</li>
+<li><strong>Save or Share?</strong> — 💾 Save keeps your edits; Share sends the drawing as saved, or the original file.</li>
+<li><strong>What is this calculator for?</strong> — The light line under the calculator name says what it gives; ⓘ beside the name shows when to use it on site.</li>
+<li><strong>Report a problem</strong> — About › Report a problem: write what happened and add a screenshot.</li>
+</ol>
+<h2 id="s2">"How do I…?"</h2>
+<h3>Start</h3>
+<ul>
+<li><strong>How do I start?</strong> — + New project › Open a drawing › Pick</li>
+<li><strong>How do I open a drawing from WhatsApp?</strong> — Hold the file › Share › CAD Survey</li>
+<li><strong>The file is DWG — what now?</strong> — AutoCAD › Save As › DXF › Open it here</li>
+<li><strong>How do I move a drawing to another project?</strong> — ⋮ on the drawing › Move › Pick the project</li>
+<li><strong>How do I rename a drawing?</strong> — Open it › Tap its name ✎ › Type the name</li>
+<li><strong>I deleted a drawing by mistake</strong> — Settings › Recently deleted › Restore</li>
+<li><strong>How do I sketch without a project?</strong> — ⚡ › Draw › Save it to a project later</li>
+<li><strong>How do I make a copy of a drawing?</strong> — Open it › 💾 › Save as › The name</li>
+<li><strong>Where is the drawing I was working on?</strong> — Home › Pick up where you left › Tap the card</li>
+<li><strong>How do I set the project system and zone?</strong> — New project › UTM or local › Zone 37 · 38 · 39</li>
+</ul>
+<h3>Coordinates</h3>
+<ul>
+<li><strong>How do I read a point's coordinates?</strong> — Pick › Move the handle › Tap to copy</li>
+<li><strong>How do I convert UTM to Lat Lon?</strong> — Coordinate calculator › Convert › Zone › result</li>
+<li><strong>My site points are local X Y — how do I tie them to UTM?</strong> — Project page › Link systems › Two points or an edge</li>
+<li><strong>Distance and bearing between two points?</strong> — Coordinate calculator › Between two points › A and B</li>
+<li><strong>A point at a distance and bearing from another?</strong> — Coordinate calculator › From a point › Distance and bearing</li>
+<li><strong>How do I bring in points from Excel?</strong> — Project page › Import points › Pick the columns</li>
+<li><strong>I have a points table on paper</strong> — Import points › Camera › Fix › import</li>
+<li><strong>How do I send a point on WhatsApp?</strong> — Pick › Share › WhatsApp</li>
+<li><strong>How do I move a point between two zones?</strong> — Coordinate calculator › Convert › UTM ⇄ UTM › Second zone</li>
+<li><strong>How do I compute a closed traverse?</strong> — Traverse › Angles and sides › Bowditch › coordinates</li>
+<li><strong>How do I find a point from two angles?</strong> — Intersection › A and B › The two angles</li>
+<li><strong>How do I turn a bearing into a quadrant angle?</strong> — Bearing › Type the bearing › The result</li>
+<li><strong>The ground distance doesn't match the plan</strong> — Measure › Ground length › Scale factor k</li>
+<li><strong>How do I get a point's chainage and offset?</strong> — Chainage › The line › The point</li>
+<li><strong>How do I show the satellite picture under the drawing?</strong> — Control Center › Live map › Satellite</li>
+<li><strong>My project is local — how does the map show?</strong> — Link systems › Two points or an edge › Live map</li>
+<li><strong>How do I make the map lighter so the drawing reads?</strong> — Control Center › Map strength › Drag the slider</li>
+<li><strong>How do I turn Link systems off or remove it?</strong> — Link systems › The off switch › Or Unlink</li>
+</ul>
+<h3>Drawing</h3>
+<ul>
+<li><strong>How do I draw a point by its coordinates?</strong> — Draw › Point › E · N · Enter</li>
+<li><strong>How do I move or rotate objects?</strong> — Select them › Edit › Move / Rotate › Base › ✓</li>
+<li><strong>How do I fit a drawing onto site points?</strong> — Select it all › Edit › Align › Two pairs › ✓</li>
+<li><strong>How do I measure a plot's area?</strong> — Measure › Area › Tap corners or the shape</li>
+<li><strong>How do I write coordinates on the points?</strong> — Annotate › Coord leader › Tap the point</li>
+<li><strong>How do I dimension a line?</strong> — Annotate › Aligned › Two points › place</li>
+<li><strong>A far-away object shrinks the whole drawing</strong> — Extents › Select it › Delete</li>
+<li><strong>How do I hide a layer?</strong> — Survey Center › Layers › The eye</li>
+<li><strong>How do I draw over a paper plan?</strong> — Photograph it › Draw › From picture › Set the scale</li>
+<li><strong>I want only one part of a PDF page</strong> — Window-select the part › Edit › Delete others</li>
+<li><strong>How do I undo?</strong> — ↶ › or a two-finger tap › ↷ to redo</li>
+<li><strong>How do I window-select several objects?</strong> — Select › Drag a window › ✓</li>
+<li><strong>How do I select only the points?</strong> — Select one point › Similar › All points</li>
+<li><strong>How do I renumber the points?</strong> — Draw › Renumber › In order</li>
+<li><strong>How do I draw lines parallel to a road?</strong> — Draw › Multi offset › The distances</li>
+<li><strong>How do I edit a 3D Polyline's levels?</strong> — Select it › A vertex box › Level › ✓</li>
+<li><strong>How do I change an object's colour or layer?</strong> — Select it › Properties › Colour · layer</li>
+<li><strong>How do I copy objects to another drawing?</strong> — Select them › Clipboard › Open the other › Paste</li>
+<li><strong>How do I write a text on the drawing?</strong> — Annotate › Text › Tap the place</li>
+<li><strong>The dimensions are too small or too big</strong> — Drawing settings › Measure › S · M · L</li>
+<li><strong>How do I show point labels with the level?</strong> — Drawing settings › Points › Label › Name + Z</li>
+<li><strong>A dashed line shows solid</strong> — Drawing settings › Draw › Linetype scale</li>
+<li><strong>How do I clip the picture under the drawing?</strong> — Tap the picture frame › Clip › Rectangle or polygon</li>
+<li><strong>How do I get back to the whole drawing?</strong> — Double-tap the zoom rail › or Extents › The whole drawing</li>
+<li><strong>How do I see the AutoCAD layouts?</strong> — Drawing board › Layout tile › Pick the sheet</li>
+</ul>
+<h3>Calculators</h3>
+<ul>
+<li><strong>How do I compute an area from corners?</strong> — Area › By coordinates › Add the corners</li>
+<li><strong>I need a plot area report for the owner</strong> — Area › Area survey report › Owner › preview</li>
+<li><strong>How do I split land into equal parcels?</strong> — Subdivide › The side › Count › report</li>
+<li><strong>How do I draw contours from points?</strong> — Contours › Add the points › Interval › DXF</li>
+<li><strong>An odd level among the contour points</strong> — Check › Fix · neighbours' level › or It is right</li>
+<li><strong>How do I reduce a level book?</strong> — Levelling › BS · IS · FS › Check ✓</li>
+<li><strong>How do I stake out with a total station?</strong> — Total Station › OCC and BS › Points › angle and distance</li>
+<li><strong>Quick drawing by coordinates, no plan?</strong> — Mini CAD › Type E N › Enter</li>
+<li><strong>Our dunam is 2400, not 2500</strong> — Settings › Units › Dunam › 2400</li>
+<li><strong>How do I practise the sums?</strong> — Training › Pick the topic › Start</li>
+<li><strong>How do I check the level instrument?</strong> — Two-Peg › Four readings › Error per 100 m</li>
+<li><strong>How do I spread the levelling misclosure?</strong> — Closure › Start and end BM › Distribution</li>
+<li><strong>How do I draw a road profile with its grade line?</strong> — Profile › Stations and levels › Grade › cut / fill</li>
+<li><strong>How do I set out a horizontal curve?</strong> — Horizontal curve › R and angle › Stake-out table</li>
+<li><strong>How do I work out sewer pipe levels?</strong> — Pipe › Manholes › Grade › invert and depth</li>
+<li><strong>How do I compute cut and fill for a graded pad?</strong> — Cut / Fill › Grid › Design level</li>
+<li><strong>How do I measure a tower's height?</strong> — Height › Distance › The two angles</li>
+<li><strong>How do I get a slope in %?</strong> — Slope › Two levels and a distance › % · 1:n · °</li>
+<li><strong>How do I turn an area into hectares and dunams?</strong> — Units › Areas › Type the value</li>
+<li><strong>How do I correct a tape for temperature?</strong> — Tape corrections › Length and temperature › Corrected length</li>
+<li><strong>How do I send a polygon from Mini CAD to Area?</strong> — Select it › Send to › Area</li>
+<li><strong>How do I understand a formula with an example?</strong> — Formulas › The section › Example and drawing</li>
+<li><strong>How do I convert a points file for another instrument?</strong> — Data Converter › Open the file › Format › save</li>
+<li><strong>What is this calculator for?</strong> — Open the calculator › The line under the name › ⓘ › When to use it</li>
+</ul>
+<h3>Field</h3>
+<ul>
+<li><strong>How do I draw a site boundary while walking?</strong> — GPS Draw › Walk › Tap corners › ✓</li>
+<li><strong>How do I open the path in Google Earth?</strong> — GPS Draw › Export KML › Google Earth</li>
+<li><strong>How do I write a note with a table?</strong> — Notebook › + Note › Table button</li>
+<li><strong>How do I set an alarm for a task?</strong> — Tasks › + Task › Date › alarm</li>
+<li><strong>Who has the instrument?</strong> — My Equipment › The item › History</li>
+<li><strong>The instrument's calibration date</strong> — My Equipment › The item › Calibration</li>
+<li><strong>How do I log a benchmark with a photo?</strong> — Constants › + BM › Camera</li>
+<li><strong>How do I walk to a point on site?</strong> — GPS Draw › Target › Distance and direction</li>
+<li><strong>How do I read a true bearing with the compass?</strong> — Compass › Point the phone › The bearing</li>
+<li><strong>How do I pin a note on a drawing point?</strong> — Drawing board › Notes › Tap the point</li>
+<li><strong>How do I share my notes with a colleague?</strong> — Notebook › Select notes › Share</li>
+<li><strong>How do I hand instruments to a team?</strong> — My Equipment › Select several › Hand over</li>
+<li><strong>How do I record a voice note?</strong> — New note › Hold the mic › Release to keep</li>
+<li><strong>How do I sketch inside a note?</strong> — New note › Sketch › Draw › ✓</li>
+</ul>
+<h3>Reports &amp; print</h3>
+<ul>
+<li><strong>How do I print the drawing to scale?</strong> — Export › Print › Scale › Preview › save</li>
+<li><strong>Two far sites — the sheet is almost empty</strong> — Print › Whole drawing › Sheet per group</li>
+<li><strong>How do I put my logo on reports?</strong> — Profile › Logo › From Library</li>
+<li><strong>How do I export quantities to Excel?</strong> — Quantities › The work › Excel</li>
+<li><strong>Where is a report I kept?</strong> — Reports › Tool ▾ › Open it</li>
+<li><strong>How do I print a crowded part at a bigger scale?</strong> — Print › Smart PDF · part › Drag around it</li>
+<li><strong>How do I put my signature on reports?</strong> — Profile › Signature › Draw it</li>
+<li><strong>How do I switch a report to A3?</strong> — Preview › ⚙ Paper &amp; drawing › A3</li>
+<li><strong>How do I print a Mini CAD sketch to scale?</strong> — PDF report › ⚙ Paper &amp; drawing › To scale</li>
+<li><strong>How do I e-mail a report?</strong> — Reports › The report › Share › Mail</li>
+<li><strong>How do I print the quantities sheet?</strong> — Quantities › The work › Report › preview</li>
+<li><strong>How do I print the map under the drawing?</strong> — Print › Map under the drawing › Map strength</li>
+</ul>
+<h3>More</h3>
+<ul>
+<li><strong>How do I switch to the strong-sun theme?</strong> — Settings › Display › Sun</li>
+<li><strong>How do I back up?</strong> — Settings › Files &amp; backup › Backup</li>
+<li><strong>The screen sleeps while I walk with GPS</strong> — Settings › Controls › Screen stays on</li>
+<li><strong>How do I make the buttons bigger for one hand?</strong> — Settings › Controls › Big buttons</li>
+<li><strong>Tapping the name doesn't clear the number</strong> — Tap the field once › The whole name is selected › Type the new one</li>
+<li><strong>How do I change the app language?</strong> — Settings › Language › العربية · English</li>
+<li><strong>How do I restore a backup on a new phone?</strong> — Settings › Files &amp; backup › Restore</li>
+<li><strong>How do I reset the settings?</strong> — Settings › Page end › Reset to defaults</li>
+<li><strong>How do I report a problem?</strong> — Shake the phone › Report? › The screenshot goes along</li>
+<li><strong>How do I update the app?</strong> — ? Help › Updates › Update</li>
+<li><strong>How long is the trial?</strong> — First start › 30 days › Every tool open</li>
+<li><strong>The trial ended — is my work lost?</strong> — Nothing is lost › The core tools stay › Pro tools give a few tries</li>
+<li><strong>Where do I put the activation code?</strong> — Settings › Subscription › Paste the code › Activate</li>
+<li><strong>I changed my phone — does the code work?</strong> — A code is for one device number › The new phone has another number › Ask for a code for the new number</li>
+<li><strong>It says "The phone's date is wrong"</strong> — Phone settings › Automatic date &amp; time › Open the app again</li>
+</ul></main>
+<footer class="foot"><div class="in"><span>CAD &amp; SURVEY · CAD Survey app FAQ</span><span>Contact: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></span></div></footer>
+</body></html>
