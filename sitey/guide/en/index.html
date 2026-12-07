@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sitey guide — Sitey · CAD &amp; SURVEY</title>
+<meta name="description" content="Sitey guide">
+<meta name="theme-color" content="#1FB5A8">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+<style>
+:root{--bg:#F4EFE6;--card:#FFFCF6;--ink:#1F1A10;--ink2:#5C5140;--line:#E4D9C2;--gold:#C99A35;--goldT:#8A6410;--teal:#1FB5A8;--tealT:#0F766E;--chip:#EFE6D3}
+@media (prefers-color-scheme:dark){:root{--bg:#12171C;--card:#1A2128;--ink:#ECE6DA;--ink2:#A9B2BA;--line:#2A333C;--gold:#D9AE4E;--goldT:#E5BE63;--teal:#2CC7B9;--tealT:#4FD6C9;--chip:#222B33}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif}
+html[lang=en] body{font-family:"Readex Pro","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.65}
+a{color:var(--tealT)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+.brand svg{width:38px;height:38px;border-radius:10px;flex:none}
+.brand small{display:block;font-weight:500;color:var(--ink2);font-size:12px;line-height:1.2}
+.lang{margin-inline-start:auto;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-weight:700;font-size:14px}
+.lang a,.lang span{padding:6px 14px;text-decoration:none;color:var(--ink2)}
+.lang span{background:var(--gold);color:#241900}
+.subnav{max-width:880px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.subnav a{flex:none;padding:6px 14px;border-radius:999px;background:var(--chip);color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600}
+.subnav a[aria-current]{background:var(--teal);color:#04211E}
+main{max-width:880px;margin:0 auto;padding:22px 16px 40px}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.3;margin:6px 0 10px;color:var(--goldT)}
+h2{font-size:clamp(20px,3.6vw,25px);margin:34px 0 10px;padding-top:12px;border-top:1px solid var(--line);color:var(--goldT);scroll-margin-top:120px}
+h3{font-size:18px;color:var(--tealT);margin:22px 0 6px}
+p,li{color:var(--ink)}strong{color:var(--ink)}
+blockquote{margin:14px 0;padding:12px 16px;background:var(--card);border-inline-start:4px solid var(--gold);border-radius:12px}
+blockquote p{margin:0}
+ol,ul{padding-inline-start:24px}li{margin:4px 0}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.92em}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:6px 10px}
+.shotf{margin:16px auto;text-align:center}
+.shot{width:min(260px,70vw);height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.14);background:#000}
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:16px 0 8px}
+.toc a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
+.toc b{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--gold);color:#241900;font-family:"Readex Pro",sans-serif;font-size:14px}
+.pdfs{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:14px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.g{background:var(--gold);color:#241900}.btn.o{border:1.5px solid var(--line);color:var(--ink);background:var(--card)}
+.pdfl{font-weight:600}
+.pdfl::after{content:"PDF";font:700 10px/1 "Readex Pro",sans-serif;margin-inline-start:6px;padding:3px 5px;border-radius:5px;background:var(--teal);color:#04211E;vertical-align:2px}
+.apk{margin-top:36px;padding:4px 18px 10px;border:1.5px dashed var(--line);border-radius:18px;background:var(--card)}
+.apk h2{border-top:none;margin-top:12px}
+.doc section{direction:inherit}
+.privsec{margin-top:10px}
+hr+h2{border-top:none;padding-top:0;margin-top:0}
+.foot{border-top:1px solid var(--line);margin-top:20px}
+.foot .in{max-width:880px;margin:0 auto;padding:18px 16px 28px;color:var(--ink2);font-size:14px;display:flex;flex-direction:column;gap:6px}
+bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
+.lang:empty{display:none}
+@media print{.top,.subnav,.foot,.pdfs{display:none}h2{break-before:page}.shot{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="/sitey/guide/en/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#1FB5A8"/><path d="M19 12h20l9 9v31a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z" fill="#FBFAF7"/><path d="M39 12v9h9" fill="#D7E9E6"/><rect x="21" y="29" width="22" height="13" rx="2" fill="#BFE6E1"/><path d="M22 41l6-6 4 4 3-3 7 5z" fill="#1FB5A8"/><path d="M21 22h14M21 25.5h10M21 46h22M21 49.5h16" stroke="#8A97A0" stroke-width="1.8" stroke-linecap="round"/><circle cx="48" cy="50" r="9" fill="#1A1E23"/><text x="48" y="53.6" text-anchor="middle" font-family="Readex Pro,Arial" font-weight="700" font-size="10" fill="#F3C969">CS</text></svg><span>Sitey · سايتي<small>App guide</small></span></a><nav class="lang" aria-label="Language"><a href="/sitey/guide/" lang="ar">عربي</a><span>EN</span></nav></div>
+<nav class="subnav" aria-label="Sitey"><a href="/sitey/guide/en/" aria-current="page">Guide</a><a href="/sitey/faq/en/">FAQ</a><a href="/sitey/testers/en/">Testers</a><a href="/sitey/privacy.html">Privacy</a></nav></header>
+<main class="doc"><h1>Sitey guide</h1><div class="pdfs"><a class="btn g" href="/sitey/Sitey_Guide_EN.pdf" target="_blank" rel="noopener">Download the guide (PDF)</a><a class="btn o" href="/sitey/Sitey_Guide_AR.pdf" target="_blank" rel="noopener">PDF · عربي</a></div>
+<p>Sitey is an Android app for site engineers: you photograph your work on site, Sitey sorts it by area and activity, and it makes today's report as a PDF on your phone in minutes.
+All your work stays on your phone: no account, no sign-in.</p>
+<blockquote>
+<p><strong>Google Play closed test:</strong> the developer sends you one test code. Once you enter it, every feature is open for the whole test.</p>
+</blockquote>
+<nav class="toc" aria-label="Chapters"><a href="#ch1"><b dir="ltr">1</b><span>Getting started</span></a><a href="#ch2"><b dir="ltr">2</b><span>Projects and areas</span></a><a href="#ch3"><b dir="ltr">3</b><span>Camera and photos</span></a><a href="#ch4"><b dir="ltr">4</b><span>Works and progress</span></a><a href="#ch5"><b dir="ltr">5</b><span>Today's report</span></a><a href="#ch6"><b dir="ltr">6</b><span>Photo reports</span></a><a href="#ch7"><b dir="ltr">7</b><span>Work plan</span></a><a href="#ch8"><b dir="ltr">8</b><span>Crew and machines</span></a><a href="#ch9"><b dir="ltr">9</b><span>RFI</span></a><a href="#ch10"><b dir="ltr">10</b><span>Notes and lists</span></a><a href="#ch11"><b dir="ltr">11</b><span>Map and GPS sketch</span></a><a href="#ch12"><b dir="ltr">12</b><span>Library and sharing</span></a><a href="#ch13"><b dir="ltr">13</b><span>Report templates and report head</span></a><a href="#ch14"><b dir="ltr">14</b><span>Backup and moving to a new phone</span></a><a href="#ch15"><b dir="ltr">15</b><span>FAQ</span></a></nav>
+<hr />
+<h2 id="ch1">1. Getting started</h2>
+<p>The first time you open Sitey you enter the test code, then set up yourself and your project in three short steps.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li>Install Sitey from Google Play through the test link, then open it.</li>
+<li>On the <strong>Test code</strong> screen type (or paste) the code the developer sent you, then tap <strong>Activate</strong>.
+    Once the code is accepted, a short <strong>Welcome to the Sitey test</strong> page shows once: four tips, then <strong>Start</strong>.</li>
+<li><strong>1/3 · You</strong>: your name (printed on the report as "Prepared by"), <strong>Your role</strong>, <strong>My discipline</strong>, and your company and signature if you like. Tap <strong>Next</strong>.</li>
+<li><strong>2/3 · Project</strong>: type the <strong>Project name on the reports</strong>. In <strong>Project areas (optional)</strong> put one area per line, paste a list, or leave it empty.</li>
+<li><strong>3/3 · Your day</strong>: tap <strong>Take the first photo</strong>, or <strong>Or try a full sample project</strong> to see a finished report within a minute.</li>
+<li>When the phone asks, allow the camera, then location (GPS), so the photos carry their coordinates.</li>
+</ol>
+<p><strong>What you get:</strong> the Home screen, with:</p>
+<ul>
+<li>the gold <strong>Projects</strong> button under the greeting, and the weather and wind;</li>
+<li>the <strong>Today's report · date</strong> card with its "n/3 step" ring, and <strong>Photo report</strong> beside it;</li>
+<li><strong>Area status</strong>, <strong>Site tools</strong> and the <strong>Recent areas</strong> strip;</li>
+<li>the bottom bar: <strong>Photos · Notebook · the gold camera button · Reports · Days</strong>;</li>
+<li>at the top: the gear for Settings, and your photo for your profile and medals.</li>
+</ul>
+<p><strong>The tour:</strong> the first time Home opens, a tour of ten short stops shows the projects, areas, camera, today's report, the photo report, site tools, the bottom bar and the reports. Its last card has <strong>The full guide on the website</strong>.</p>
+<p><strong>Tip:</strong> most screens have a <strong>How?</strong> button at the top, with questions and steps for that screen. You can replay the tour in Settings › <strong>More</strong> › <strong>App tour</strong>.</p>
+<figure class="shotf"><img class="shot" alt="Home" src="/sitey/shots/en_01_home.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch2">2. Projects and areas</h2>
+<p>Each project has its own photos, areas and reports. An area has a code and a name (e.g. A100 Pump area), and every photo goes under its area in the report.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li>New project: Home › <strong>Projects</strong> › <strong>New project</strong>. Type the name, add the areas or <strong>Paste a list of areas</strong>, then <strong>Create the project</strong>.</li>
+<li>Switch projects: <strong>Projects</strong> › <strong>Open</strong> next to the project.</li>
+<li>Sample project: <strong>Projects</strong> › <strong>Try the sample project</strong> (fictional names; your own work is not touched).</li>
+<li>Add an area: Home › <strong>Area status</strong> › <strong>Order &amp; edit</strong> › the <strong>Areas &amp; contractors</strong> screen › <strong>New area</strong> (code and name), or <strong>Paste a list</strong>. You can also add an area from the camera.</li>
+<li>Contractors: on the same screen, <strong>New contractor</strong>, then link each area to its contractor.</li>
+<li>Manage projects: <strong>Projects</strong> › <strong>Manage projects</strong> › ⋮ <strong>Project options</strong>: <strong>Rename</strong> · <strong>Archive</strong> · <strong>.sitey copy</strong> · <strong>Merge</strong> · <strong>Delete</strong>.</li>
+</ol>
+<p><strong>What you get:</strong> an area list in your own order. The report follows the same order, with a separate report per contractor when you need it.</p>
+<p><strong>Tip:</strong> a photo with no area goes under "General". Archiving hides a project from the list without deleting it; one tap brings it back.</p>
+<figure class="shotf"><img class="shot" alt="Area status" src="/sitey/shots/en_08_area_status.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch3">3. Camera and photos</h2>
+<p>Sitey's camera stamps every photo with the area, time, coordinates and direction. Photos are kept in the <strong>Site album</strong>, sorted by area and day.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li>Tap the gold camera button in the middle of the bottom bar.</li>
+<li>Pick the area in the strip at the top. A sideways swipe on the screen changes the area.</li>
+<li>Pick the activity under the shutter. To search, tap <strong>All activities</strong> and type any word.</li>
+<li>Shoot with the gold button or the phone's volume key.</li>
+<li>After the shot tap <strong>Note</strong>: <strong>One line for the photo</strong>, <strong>Work type</strong>, tags, <strong>Crop</strong>, <strong>Mark photo</strong> and <strong>Leave out of report</strong>.</li>
+<li>To see your photos: <strong>Photos</strong> in the bottom bar › <strong>Site album</strong>: <strong>Areas · Days · Favourites</strong>.</li>
+<li>For several photos at once: <strong>Select</strong> (or slide your finger over the photos), then <strong>Description · Move · Activity · Compare · Share · Delete</strong>.</li>
+<li>Photos from the phone's gallery: in Photos › <strong>Add from gallery</strong>.</li>
+<li>With a photo open: <strong>Area · Activity · Draw · Replace · Turn · To gallery</strong>.</li>
+</ol>
+<p><strong>What you get:</strong> stamped, sorted photos, ready for the report with no extra work.</p>
+<p><strong>Tip:</strong> a deleted photo stays 7 days in <strong>Site tools › Deleted</strong>. In Settings › <strong>Quick options</strong> you can switch on <strong>Area from GPS</strong>, <strong>Glove mode</strong> and <strong>Blur faces</strong>.</p>
+<figure class="shotf"><img class="shot" alt="Site album" src="/sitey/shots/en_02_album.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch4">4. Works and progress</h2>
+<p>Each area has activities (excavation, pouring, erection…), and each activity has a progress %. The area's % comes from its activities and never changes by itself.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li>After the shot, in <strong>Note</strong>: pick the activity and its state, then type the % in <strong>Its progress in A100</strong>.</li>
+<li>Home › <strong>Area status</strong>: each area has a ring with its %. Tap an area to open its sheet: the % and activities, <strong>Planned total by today %</strong>, crew and machines, and the reason for a stop. Swipe sideways to go to the next area.</li>
+<li>To correct a photo's activity: open the photo › <strong>Activity</strong>.</li>
+<li>To correct a past day's %: <strong>Days</strong> › the day › <strong>Make the report</strong> (or <strong>Finish the report</strong>) › <strong>Edit this day's %</strong>. A value lower than the day before is marked <strong>Corrected</strong>.</li>
+<li>Quantities: <strong>Site tools</strong> › <strong>Quantities register</strong>: total quantity, done today, done to date and what is left. Then <strong>Make the Excel file</strong> if you want one.</li>
+</ol>
+<p><strong>What you get:</strong> live progress per area, shown in the report: ahead of or behind plan, and the gain since the last day.</p>
+<p><strong>Tip:</strong> numbers go in with Sitey's number pad, which has a calculator (ƒx) for a quick quantity or length.</p>
+<figure class="shotf"><img class="shot" alt="Photo note and activity" src="/sitey/shots/en_03_photo_note.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch5">5. Today's report</h2>
+<p>A PDF of your day: the photos under their areas, progress, weather, crew and machines, and notes. You check it, approve it and send it.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li>Home › the <strong>Today's report · date</strong> card. Its gold button does the next step. Before the first photo, <strong>Start</strong> gives three choices: <strong>Shoot · Gallery photos · Report without photos</strong>.</li>
+<li>On the report screen, the <strong>Before you make the report</strong> card lists what is missing: weather, %, crew, photos with no area.</li>
+<li>If you like, add from the buttons <strong>Tomorrow's plan · Issues &amp; delays · Tests &amp; materials</strong>.</li>
+<li><strong>Report for</strong>: <strong>Everyone</strong>, <strong>Areas I pick</strong>, a contractor's name, or <strong>Station / area group</strong>. Each choice is its own file; the day's other reports stay.</li>
+<li>Tap <strong>Make the report &amp; preview</strong>.</li>
+<li>In the preview pick the <strong>Report template</strong> (Classic · Photos first · Table · Cards · Summary), <strong>See an example</strong>, and the <strong>File size</strong>. Then tap <strong>Approve</strong>.</li>
+<li>Send it: <strong>WhatsApp</strong>, <strong>Email</strong> or <strong>Share another way</strong>. To pass the day as it is to a colleague who finishes it: <strong>Send to finish</strong>.</li>
+</ol>
+<p><strong>What you get:</strong> a PDF kept in <strong>Reports</strong>, with a short WhatsApp text.
+Examples: <a href="/sitey/samples/daily_classic.pdf" target="_blank" rel="noopener" class="pdfl">Daily · Classic</a> · <a href="/sitey/samples/daily_photos.pdf" target="_blank" rel="noopener" class="pdfl">Daily · Photos first</a></p>
+<p><strong>Tip:</strong> shot photos but made no report? Home reminds you: "n photos taken, report not made" › <strong>Make the report</strong> or <strong>Not needed</strong>. To change an approved report: <strong>Reports</strong> › the pencil <strong>Edit and make again</strong>; the old file stays as the "previous version".</p>
+<p><img class="shot" alt="Today's report screen" src="/sitey/shots/en_04_today_report.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="Report preview" src="/sitey/shots/en_06_pdf_preview.jpg" width="600" height="1320" loading="lazy" decoding="async"></p>
+<hr />
+<h2 id="ch6">6. Photo reports</h2>
+<p>A separate report of numbered points, each with photos, a note and a state. Good for a round, a consultant visit, overtime or plain documentation. It does not change the daily report.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li>Home › <strong>Photo report</strong> (or <strong>Site tools</strong> › <strong>Photo report</strong>).</li>
+<li><strong>Start a report — one tap</strong>: <strong>Daily report · Round · Overtime / shift · Free notes</strong>. Or tap <strong>Photo report</strong> for the full form (name, type, "To"), then <strong>Start the report</strong>.</li>
+<li><strong>New point</strong>: type the point title, add photos from <strong>Camera · Today · All photos</strong>, write the note, and pick <strong>State (optional)</strong>: OK · Follow-up · Issue.</li>
+<li>In the "Daily report" type, <strong>From the progress report</strong> fills the point from today's %, then you change what you like.</li>
+<li>If you like, add a <strong>Checklist</strong>, and edit the <strong>Project head</strong> and the <strong>Fields</strong> (a tap shows or hides a field).</li>
+<li>Tap <strong>Preview and close</strong>, and pick the template (six, including "Form"). The report is saved in the library.</li>
+</ol>
+<p><strong>What you get:</strong> a PDF in neat points. The draft saves itself, and <strong>Edit (back to draft)</strong> opens it again.
+Example: <a href="/sitey/samples/sp_round.pdf" target="_blank" rel="noopener" class="pdfl">Safety round</a></p>
+<p><strong>Other reports in Site tools</strong></p>
+<ul>
+<li><strong>Snap Report</strong>: one case, now (a violation, an NCR, a query). <strong>New Snap</strong> › <strong>Take the photos now</strong> or <strong>Pick from the photos</strong> (up to 4) › <strong>Type</strong>, severity and due date › <strong>Make the PDF</strong>. When it is solved: <strong>Close it with a photo</strong>, for a before / after page. Example: <a href="/sitey/samples/snap_hse.pdf" target="_blank" rel="noopener" class="pdfl">HSE violation</a></li>
+<li><strong>Weekly / monthly report</strong> (built from your photos and the days' data: percentages, notes, weather, crew — even with no daily reports): <strong>This week · Last week · This month · Last month · From… to…</strong> › <strong>Make the report</strong>. Example: <a href="/sitey/samples/weekly.pdf" target="_blank" rel="noopener" class="pdfl">Weekly report</a></li>
+</ul>
+<p><strong>Tip:</strong> the note has a <strong>List</strong> key for bullets and numbers (see chapter 10).</p>
+<figure class="shotf"><img class="shot" alt="Photo report" src="/sitey/shots/en_07_special_report.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch7">7. Work plan</h2>
+<p>The plan for the next day: per area, the activities, crew and machines, and what is needed before work can start. It becomes its own report or goes with the daily report.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li>Home › <strong>Site tools</strong> › <strong>Work plan</strong> › <strong>New plan</strong>.</li>
+<li><strong>The plan is for</strong>: <strong>Tomorrow</strong>, <strong>Day after</strong> or <strong>Pick a day</strong>. If that day is a holiday, tap <strong>Holiday?</strong> and the plan moves.</li>
+<li><strong>Area</strong>, then <strong>Activity</strong>: pick the activity from the list or write it yourself.</li>
+<li>Crew and machines by count (tap = +1), or <strong>By name</strong> from the crew list.</li>
+<li>If you like, add <strong>PTW activities</strong> and <strong>General notes</strong>.</li>
+<li>Tap <strong>Plan report</strong> for a PDF, or <strong>Attach to the daily report</strong>.</li>
+</ol>
+<p><strong>What you get:</strong> a clear plan with crew and machine counts per area. <strong>Same as …'s plan</strong> copies an earlier plan so you change only what is different.</p>
+<p><strong>Tip:</strong> for a short plan use the <strong>Tomorrow's plan</strong> button on the today's report screen, then <strong>Send as WhatsApp</strong> to the site group.</p>
+<figure class="shotf"><img class="shot" alt="Site tools" src="/sitey/shots/en_09_site_tools.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch8">8. Crew and machines</h2>
+<p>Who is on site today: names, trades, teams and machines, per area, per day. You enter the names once, then pick from them every day.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li><strong>Site tools</strong> › <strong>Crew &amp; machines</strong>.</li>
+<li>Add the names once: <strong>New person</strong>, <strong>Paste a list</strong> (each line: name - trade - contractor) or <strong>By count</strong>. Machines: <strong>New machine</strong>. Teams: <strong>New team</strong>.</li>
+<li>Every day: <strong>Today's sheet</strong> › per area <strong>Same as yesterday</strong>, <strong>Pick from the list</strong>, or type a name. <strong>Same as before · all</strong> copies the last day to every empty area.</li>
+<li>A holiday: <strong>Holiday</strong>. Part of the work stopped: <strong>Partial stop</strong>.</li>
+<li>For a report: <strong>PDF sheet</strong> › <strong>One day</strong> or <strong>Period</strong> (with an attendance sheet).</li>
+</ol>
+<p><strong>What you get:</strong> every change saves itself. The sheet is kept in the library, under "Crew".
+Example: <a href="/sitey/samples/crew_day.pdf" target="_blank" rel="noopener" class="pdfl">Crew &amp; machines · day</a></p>
+<p><strong>Tip:</strong> the area sheet has quick tiles for workers and machines: a tap = +1, the red number = type the count, a long press sets it to 0. On an empty tile: <strong>Make it a favourite ⭐</strong>.</p>
+<figure class="shotf"><img class="shot" alt="Crew &amp; machines" src="/sitey/shots/en_10_crew.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch9">9. RFI</h2>
+<p>A formal inspection request to the consultant, with photos, followed until the result. You can also log requests that reach you on paper.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li><strong>Site tools</strong> › <strong>RFI</strong>. The "RFI management" screen opens, with the tabs <strong>Board · Register · Forms · Reports</strong>.</li>
+<li>New request: <strong>New RFI</strong>. Type the number (Sitey keeps the prefix), the area, discipline, <strong>Intervention point</strong> and <strong>Inspection date</strong>, and add <strong>Element photos</strong>. For more elements: <strong>Another element</strong>.</li>
+<li>A request you received: <strong>Log a received RFI</strong> › <strong>Photo of the paper</strong>.</li>
+<li>The result: open the request › <strong>Record the result</strong>: Accepted A · Rejected R · Cancelled C · Not ready NR.</li>
+<li>If it is rejected: <strong>Raise again</strong> opens a new request linked to the first.</li>
+<li>Swiping the card to the left = <strong>All accepted A</strong> for every element left.</li>
+<li>Attachments: <strong>Photos &amp; attachments</strong> › <strong>Attachments</strong> (PDF or photos).</li>
+</ol>
+<p><strong>What you get:</strong> the RFI sheet as a PDF, and a register of every request. A late one shows in red, and reminders show on Home.
+Example: <a href="/sitey/samples/rfi.pdf" target="_blank" rel="noopener" class="pdfl">RFI form</a></p>
+<p><strong>Tip:</strong> <strong>More form fields (optional)</strong> adds the ITP no., description and tag no. when you need them.</p>
+<figure class="shotf"><img class="shot" alt="RFI" src="/sitey/shots/en_11_rfi.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch10">10. Notes and lists</h2>
+<p>Keep your notes in one place and put the important ones in the report. Make neat lists in any note.</p>
+<p><strong>The one List key</strong> (in a photo note, and in a photo-report point note)</p>
+<ol>
+<li>Put the cursor on the line, then tap the <strong>List</strong> key at the top. Each tap changes the line: plain → «•» → «1.» → «a.» → plain.</li>
+<li>A long press on the key shows the three kinds «•» «1.» «a.» beside it; tap the one you want.</li>
+<li>Enter continues the list on a new line; Enter on an empty item ends it. Numbers and letters keep their order by themselves: 1, 2, 3.</li>
+</ol>
+<p><strong>Notebook</strong></p>
+<ol>
+<li><strong>Notebook</strong> in the bottom bar › <strong>New note</strong>.</li>
+<li>Pick a template: Note · Meeting · Instruction · Hand-over · Check · Problem · Safety · Quality · Delay · Hazard · Info.</li>
+<li>In the editor: <strong>Numbers · Bullets · Checklist · Bold · Heading</strong>. Add a picture from <strong>Camera</strong>, <strong>Gallery</strong> or <strong>Sketch</strong>. For a voice note, hold the mic.</li>
+<li><strong>In the report</strong> puts the note in that day's report. <strong>Task for today</strong> makes it a task.</li>
+<li><strong>Day sheet</strong> puts the day's notes in one PDF. <strong>Save as a template</strong> keeps your text for next time.</li>
+</ol>
+<p><strong>Observations and punch list</strong></p>
+<ul>
+<li><strong>Site tools</strong> › <strong>Observations</strong> › <strong>New observation</strong>: safety or quality, until closed. A swipe on an observation closes it.</li>
+<li><strong>Site tools</strong> › <strong>Punch list</strong> › <strong>New inspection walk</strong>: each photo a numbered item, open until accepted.</li>
+</ul>
+<p><strong>What you get:</strong> tidy notes that print as clear lists in the report. Old notes print as before.</p>
+<p><strong>Tip:</strong> use «•» for plain items, «1.» for numbered steps and «a.» for sub-items.</p>
+<figure class="shotf"><img class="shot" alt="Notebook" src="/sitey/shots/en_12_notebook.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch11">11. Map and GPS sketch</h2>
+<p>The map gives the report a reference snapshot of the site. The GPS sketch draws as you walk: a point, a path or an area, with sizes and area.</p>
+<p><strong>Map</strong></p>
+<ol>
+<li><strong>Site tools</strong> › <strong>Map</strong>.</li>
+<li>Pick <strong>Roads</strong> or <strong>Satellite</strong>, and tap <strong>My location</strong> to go to where you are. On the satellite map, <strong>Imagery 22/12/2024</strong> next to the credit is the date the picture was taken.</li>
+<li>Jump with the quick views: <strong>Site</strong> (the whole site around you), <strong>Area</strong> (the chosen area's sketch shape fills the frame) or <strong>Near</strong> (a close-up).</li>
+<li>The frame on the map is the part that goes into the report, in the shape of the report's photo slot. The frame button switches it <strong>wide</strong> or <strong>tall</strong> (a tall one prints like a normal photo).</li>
+<li>Tap <strong>Capture</strong>: <strong>Map snapshot saved ✓</strong> — it joins today's photos and goes into the report.</li>
+</ol>
+<p><strong>The credit:</strong> «Powered by Esri» is always on the map, bottom-left. Tap it (or «ⓘ») to read all the sources. The snapshot keeps the full line on the picture: «Powered by Esri | Source: Esri, Vantor, Earthstar Geographics…» and the picture's date.</p>
+<p><strong>On a map snapshot</strong> (report settings): in the report Sitey can draw on the snapshot <strong>My place · accuracy</strong>, the <strong>E N line</strong>, the <strong>Areas</strong> (your sketch shapes, see-through, with their names) and <strong>Photo pins</strong> (the report's photos, numbered as in the report). Switch each one on or off; the preview shows it at once. They are drawn from the data on your phone — no extra map pictures. «My place» shows only when you stood inside the picture.</p>
+<p>The map is the only part of Sitey that needs the internet. With no connection it says <strong>No internet connection — the map needs the internet to show</strong>; the rest of the app works as usual. Map pictures already shown are kept one day, then deleted.</p>
+<p><strong>GPS sketch</strong></p>
+<ol>
+<li><strong>Site tools</strong> › <strong>GPS sketch</strong>, and pick the <strong>Area to draw in</strong>.</li>
+<li>Pick the way: <strong>Point · Free path · Corners</strong>.</li>
+<li>Tap <strong>Start</strong> and walk. With Corners, tap <strong>Corner</strong> at each corner. Then <strong>Finish</strong>.</li>
+<li>Type the name, switch on <strong>In report</strong>, and <strong>A100 boundary</strong> if the drawing is the area's edge, then save.</li>
+<li><strong>Measure</strong> gives the distance, perimeter and area.</li>
+<li>To see more of the map while you walk, tap the small arrow on top of the tools sheet (<strong>Hide tools</strong>): it folds to one line that still says where you draw. Tap it again (<strong>Show tools</strong>) to open it.</li>
+</ol>
+<p><strong>What you get:</strong> a drawing with lengths and area that goes into today's report, and a PDF in the library.</p>
+<p><strong>Tip:</strong> GPS is weak indoors. Step into the open for a few seconds before you start. The <strong>Live map under the sketch</strong> needs the internet.</p>
+<p><img class="shot" alt="Map" src="/sitey/shots/en_13_map.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="GPS sketch" src="/sitey/shots/en_14_sketch.jpg" width="600" height="1320" loading="lazy" decoding="async"></p>
+<hr />
+<h2 id="ch12">12. Library and sharing</h2>
+<p>All your files in one place: daily and photo reports, quality, crew and more, with the Days calendar and search.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li><strong>Reports</strong> in the bottom bar. At the top: <strong>Sitey examples</strong>, 21 finished reports from a sample project.</li>
+<li>Filter by kind (<strong>Daily · Week/month · Special · Quality · Crew · Progress · Archive</strong>) or by time, or search by date or name.</li>
+<li>Tap a report to view and send it. For several: long-press one report, tick others › <strong>Send (n)</strong>, <strong>As one ZIP file</strong>, <strong>Put in a folder</strong> (they show under <strong>My folders</strong>), <strong>Archive</strong> or <strong>Delete</strong>.</li>
+<li><strong>Save a copy on the phone</strong> puts the file in the Documents/Sitey folder; copy it to a computer by cable.</li>
+<li><strong>Days</strong> in the bottom bar: a calendar with coloured dots (Approved · Draft · No report · Not needed). Tap a day › <strong>Open the report</strong>, <strong>Finish the report</strong> or <strong>Make the report</strong>. A long press on a day = not needed.</li>
+<li>Search: the magnifier at the top of Home. Try "type: RFI", "date: 11-2026" or "area: A200".</li>
+</ol>
+<p><strong>What you get:</strong> quick sending by WhatsApp, e-mail or any app you pick. A deleted report stays 30 days in <strong>Deleted</strong>.</p>
+<p><strong>Tip:</strong> <strong>Report drafts</strong> in the library keep the draft of every daily report, so you can open it, change it and make the report again.</p>
+<p><img class="shot" alt="Library" src="/sitey/shots/en_15_library.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="Days calendar" src="/sitey/shots/en_16_days.jpg" width="600" height="1320" loading="lazy" decoding="async"></p>
+<hr />
+<h2 id="ch13">13. Report templates and report head</h2>
+<p>You set the report's look once for the whole project, on one page with a live preview that changes as you go.</p>
+<p><strong>Steps</strong></p>
+<ol>
+<li>Today's report › <strong>Report options</strong>. The <strong>Report setup</strong> page opens, with five tabs.</li>
+<li><strong>Head</strong>:
+   - <strong>Report head fields</strong>: write a value once; the eye shows or hides the field. <strong>Own field</strong> adds a field with your own name (e.g. CTR No.).
+   - <strong>Report logos</strong> (Right and Left), and <strong>Company identity (signature &amp; stamp)</strong> › <strong>Identities</strong>.
+   - <strong>Signature boxes (foot of the last page)</strong>.
+   - <strong>Report pages</strong>: <strong>Cover page · Before &amp; after · App mark · Company page</strong> (from a PDF or a photo, at the start or the end of the report).
+   - <strong>Project time (optional)</strong>: <strong>Project start (mobilization)</strong>, <strong>Expected finish</strong> and <strong>Work hours a day</strong>.</li>
+<li><strong>Sections</strong>: <strong>Report sections — drag to order</strong> (shown or hidden), <strong>Areas table columns</strong>, and <strong>Advanced design</strong>.</li>
+<li><strong>Photos</strong>: <strong>Photo fields in the report</strong>, and <strong>Photo info</strong>: on the photo or under the photo.</li>
+<li><strong>Look</strong>: <strong>Report look</strong> and <strong>Photos per row</strong>, <strong>Report language</strong> (English · عربي · English + عربي), <strong>Progress in the report</strong>, <strong>WhatsApp text with the PDF</strong>, <strong>Crew &amp; equipment</strong>, and <strong>Note types</strong>.</li>
+<li><strong>Receivers</strong>: <strong>Who gets it? (several receivers)</strong> › <strong>Receiver</strong>. Each receiver gets a copy with their own %, areas and language (e.g. management in full, "for information" without %).</li>
+</ol>
+<p><strong>What you get:</strong> every coming report of the project uses this look. The template itself (Classic, Photos first, …) is picked in the preview under <strong>Report template</strong>.</p>
+<p><strong>Tip:</strong> with "Cover page" on, the report screen shows <strong>This day's cover photo</strong>. With "Project time" set, the report number becomes the project day.</p>
+<figure class="shotf"><img class="shot" alt="Report setup" src="/sitey/shots/en_05_report_setup.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<hr />
+<h2 id="ch14">14. Backup and moving to a new phone</h2>
+<p>Your photos and data are on your phone only, so keep a copy. The .sitey project file carries everything to another phone or a computer.</p>
+<p><strong>Automatic backup</strong></p>
+<ol>
+<li>Settings › <strong>Quick options</strong> › <strong>Photo backup</strong> (on): an automatic copy in the Documents/Sitey folder.</li>
+<li>In the Site album, the "Backup: …" line › <strong>Details</strong> › <strong>Open the folder</strong> or <strong>Send a full copy</strong>.</li>
+</ol>
+<p><strong>Project file (by hand)</strong></p>
+<ol>
+<li>The gear (Settings) › <strong>Data &amp; backup</strong>.</li>
+<li><strong>Export the whole project</strong> (for a computer or Drive), <strong>Export a light copy</strong> (for WhatsApp), or <strong>Export only what is new</strong>.</li>
+<li>Keep the .sitey file off the phone.</li>
+</ol>
+<p><strong>Moving to a new phone</strong></p>
+<ol>
+<li>Install Sitey on the new phone and enter the test code.</li>
+<li>Copy the .sitey file to the new phone.</li>
+<li><strong>Projects</strong> › <strong>Receive / restore a project</strong> › <strong>From a file</strong>, or pick one under <strong>Backups on this phone</strong>.</li>
+<li>To add into the open project: Settings › <strong>Open a .sitey project (merge)</strong>. It adds only what is missing; nothing of yours changes.</li>
+</ol>
+<p><strong>What you get:</strong> the whole project: original photos, areas and %, notes, days, report settings and reports.</p>
+<p><strong>Tip:</strong> uninstalling Sitey deletes its private folder, but the Documents/Sitey folder stays. Export a full copy before you uninstall or change phones. To hand a project to a colleague: <strong>Manage projects</strong> › ⋮ › <strong>.sitey copy</strong> › <strong>Full file</strong> or <strong>Light file for WhatsApp</strong>.</p>
+<p><img class="shot" alt="Backup" src="/sitey/shots/en_18_backup.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="Settings" src="/sitey/shots/en_17_settings.jpg" width="600" height="1320" loading="lazy" decoding="async"></p>
+<hr />
+<h2 id="ch15">15. FAQ</h2>
+<ul>
+<li><strong>Does Sitey work offline?</strong> Yes. Shooting and reports all happen on the phone. Only the map needs the internet, and sending goes through the app you pick.</li>
+<li><strong>Where does my data go?</strong> It stays on your phone. No account, no server. Details in the privacy page: <a href="/sitey/privacy.html" dir="ltr">cadandsurvey.com/sitey/privacy.html</a></li>
+<li><strong>My test code ended?</strong> Sitey shows "The test period has ended · contact the developer". All your work is kept on the phone, and a new code opens it where you left off.</li>
+<li><strong>Deleted a photo by mistake?</strong> Tap <strong>Undo</strong> on the bar that shows up, or <strong>Site tools</strong> › <strong>Deleted</strong> (7 days), or shake the phone.</li>
+<li><strong>How do I send a note to the developer?</strong> Settings › <strong>More</strong> › <strong>Undo or a problem</strong>, or shake the phone › "Report a problem". Or write to <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></li>
+</ul>
+<p>More questions on the FAQ page: <a href="/sitey/faq/en/" dir="ltr">cadandsurvey.com/sitey/faq</a></p></main>
+<footer class="foot"><div class="in"><span>Sitey · by CAD &amp; SURVEY · Eng. Ali Abdulkhaleq</span><span>Contact: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></span></div></footer>
+</body></html>

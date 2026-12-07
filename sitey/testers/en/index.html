@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcome to the Sitey test — Sitey · CAD &amp; SURVEY</title>
+<meta name="description" content="Welcome to the Sitey test">
+<meta name="theme-color" content="#1FB5A8">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+<style>
+:root{--bg:#F4EFE6;--card:#FFFCF6;--ink:#1F1A10;--ink2:#5C5140;--line:#E4D9C2;--gold:#C99A35;--goldT:#8A6410;--teal:#1FB5A8;--tealT:#0F766E;--chip:#EFE6D3}
+@media (prefers-color-scheme:dark){:root{--bg:#12171C;--card:#1A2128;--ink:#ECE6DA;--ink2:#A9B2BA;--line:#2A333C;--gold:#D9AE4E;--goldT:#E5BE63;--teal:#2CC7B9;--tealT:#4FD6C9;--chip:#222B33}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif}
+html[lang=en] body{font-family:"Readex Pro","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.65}
+a{color:var(--tealT)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+.brand svg{width:38px;height:38px;border-radius:10px;flex:none}
+.brand small{display:block;font-weight:500;color:var(--ink2);font-size:12px;line-height:1.2}
+.lang{margin-inline-start:auto;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-weight:700;font-size:14px}
+.lang a,.lang span{padding:6px 14px;text-decoration:none;color:var(--ink2)}
+.lang span{background:var(--gold);color:#241900}
+.subnav{max-width:880px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.subnav a{flex:none;padding:6px 14px;border-radius:999px;background:var(--chip);color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600}
+.subnav a[aria-current]{background:var(--teal);color:#04211E}
+main{max-width:880px;margin:0 auto;padding:22px 16px 40px}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.3;margin:6px 0 10px;color:var(--goldT)}
+h2{font-size:clamp(20px,3.6vw,25px);margin:34px 0 10px;padding-top:12px;border-top:1px solid var(--line);color:var(--goldT);scroll-margin-top:120px}
+h3{font-size:18px;color:var(--tealT);margin:22px 0 6px}
+p,li{color:var(--ink)}strong{color:var(--ink)}
+blockquote{margin:14px 0;padding:12px 16px;background:var(--card);border-inline-start:4px solid var(--gold);border-radius:12px}
+blockquote p{margin:0}
+ol,ul{padding-inline-start:24px}li{margin:4px 0}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.92em}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:6px 10px}
+.shotf{margin:16px auto;text-align:center}
+.shot{width:min(260px,70vw);height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.14);background:#000}
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:16px 0 8px}
+.toc a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
+.toc b{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--gold);color:#241900;font-family:"Readex Pro",sans-serif;font-size:14px}
+.pdfs{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:14px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.g{background:var(--gold);color:#241900}.btn.o{border:1.5px solid var(--line);color:var(--ink);background:var(--card)}
+.pdfl{font-weight:600}
+.pdfl::after{content:"PDF";font:700 10px/1 "Readex Pro",sans-serif;margin-inline-start:6px;padding:3px 5px;border-radius:5px;background:var(--teal);color:#04211E;vertical-align:2px}
+.apk{margin-top:36px;padding:4px 18px 10px;border:1.5px dashed var(--line);border-radius:18px;background:var(--card)}
+.apk h2{border-top:none;margin-top:12px}
+.doc section{direction:inherit}
+.privsec{margin-top:10px}
+hr+h2{border-top:none;padding-top:0;margin-top:0}
+.foot{border-top:1px solid var(--line);margin-top:20px}
+.foot .in{max-width:880px;margin:0 auto;padding:18px 16px 28px;color:var(--ink2);font-size:14px;display:flex;flex-direction:column;gap:6px}
+bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
+.lang:empty{display:none}
+@media print{.top,.subnav,.foot,.pdfs{display:none}h2{break-before:page}.shot{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="/sitey/guide/en/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#1FB5A8"/><path d="M19 12h20l9 9v31a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z" fill="#FBFAF7"/><path d="M39 12v9h9" fill="#D7E9E6"/><rect x="21" y="29" width="22" height="13" rx="2" fill="#BFE6E1"/><path d="M22 41l6-6 4 4 3-3 7 5z" fill="#1FB5A8"/><path d="M21 22h14M21 25.5h10M21 46h22M21 49.5h16" stroke="#8A97A0" stroke-width="1.8" stroke-linecap="round"/><circle cx="48" cy="50" r="9" fill="#1A1E23"/><text x="48" y="53.6" text-anchor="middle" font-family="Readex Pro,Arial" font-weight="700" font-size="10" fill="#F3C969">CS</text></svg><span>Sitey · سايتي<small>App guide</small></span></a><nav class="lang" aria-label="Language"><a href="/sitey/testers/" lang="ar">عربي</a><span>EN</span></nav></div>
+<nav class="subnav" aria-label="Sitey"><a href="/sitey/guide/en/">Guide</a><a href="/sitey/faq/en/">FAQ</a><a href="/sitey/testers/en/" aria-current="page">Testers</a><a href="/sitey/privacy.html">Privacy</a></nav></header>
+<main class="doc"><h1>Welcome to the Sitey test</h1>
+<p>Thank you for joining the closed test on Google Play.</p>
+<p><strong>Sitey</strong> is an app for site engineers: you photograph your daily work, Sitey sorts it by area and activity, and it makes today's report as a PDF on your phone in minutes.
+The developer sends you one test code. Once you enter it, every feature is open for the whole test.</p>
+<h2>Your first five steps</h2>
+<ol>
+<li><strong>The code:</strong> open Sitey, type the test code on the <strong>Test code</strong> screen, then tap <strong>Activate</strong>.</li>
+<li><strong>Name and role:</strong> in <strong>1/3 · You</strong> type your name, pick <strong>Your role</strong> and your discipline, then <strong>Next</strong>.</li>
+<li><strong>Project and areas:</strong> in <strong>2/3 · Project</strong> type the project name and the areas (one per line). Or Home › <strong>Projects</strong> › <strong>Try the sample project</strong> to see everything ready.</li>
+<li><strong>First photo:</strong> tap the gold camera button, pick the area and the activity, and shoot.</li>
+<li><strong>Today's report:</strong> Home › the <strong>Today's report</strong> card › <strong>Make the report &amp; preview</strong> › <strong>Approve</strong> › send it to yourself on WhatsApp.</li>
+</ol>
+<h2>Things to try</h2>
+<ol>
+<li>Shoot in two areas, and change the area with a sideways swipe on the screen.</li>
+<li>After a shot: <strong>Note</strong> › pick the activity and type its % in <strong>Its progress in …</strong>.</li>
+<li>In the preview, change the <strong>Report template</strong> and tap <strong>See an example</strong>.</li>
+<li><strong>Report options</strong>: add your logo and a head field, and watch the live preview change.</li>
+<li><strong>Photo report</strong> › <strong>Round</strong>: add three points with photos and a state, then <strong>Preview and close</strong>.</li>
+<li><strong>Site tools</strong> › <strong>RFI</strong> › <strong>New RFI</strong>, then record its result.</li>
+<li>In a photo note try the <strong>List</strong> key: a tap changes the kind (• then 1. then a.), a long press shows the kinds.</li>
+<li><strong>Reports</strong> › <strong>Sitey examples</strong>: 19 finished reports. Then export a copy of your project: Settings › <strong>Data &amp; backup</strong>.</li>
+</ol>
+<h2>Send us your note</h2>
+<ul>
+<li>Shake the phone › <strong>Report a problem</strong>, or Settings › <strong>More</strong> › <strong>Undo or a problem</strong>. The screenshot and version number are added.</li>
+<li>Or write to the developer: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></li>
+<li>We'd like to know: what did you like? What is missing for your work? Is any screen hard or unclear?</li>
+</ul>
+<h2>Your data stays on your phone</h2>
+<p>All your photos and reports stay on your phone. No account, no sign-in, no server. Only the map uses the internet (from Esri); the rest of the app works without it.
+When the test period ends, Sitey shows "The test period has ended · contact the developer", and all your work stays saved.</p>
+<p>Full guide: <a href="/sitey/guide/en/" dir="ltr">cadandsurvey.com/sitey/guide</a> · FAQ: <a href="/sitey/faq/en/" dir="ltr">cadandsurvey.com/sitey/faq</a> · Privacy: <a href="/sitey/privacy.html" dir="ltr">cadandsurvey.com/sitey/privacy.html</a></p></main>
+<footer class="foot"><div class="in"><span>Sitey · by CAD &amp; SURVEY · Eng. Ali Abdulkhaleq</span><span>Contact: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></span></div></footer>
+</body></html>

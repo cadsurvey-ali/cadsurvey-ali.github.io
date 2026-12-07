@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أهلاً بك في اختبار سايتي — Sitey · CAD &amp; SURVEY</title>
+<meta name="description" content="أهلاً بك في اختبار سايتي">
+<meta name="theme-color" content="#1FB5A8">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+<style>
+:root{--bg:#F4EFE6;--card:#FFFCF6;--ink:#1F1A10;--ink2:#5C5140;--line:#E4D9C2;--gold:#C99A35;--goldT:#8A6410;--teal:#1FB5A8;--tealT:#0F766E;--chip:#EFE6D3}
+@media (prefers-color-scheme:dark){:root{--bg:#12171C;--card:#1A2128;--ink:#ECE6DA;--ink2:#A9B2BA;--line:#2A333C;--gold:#D9AE4E;--goldT:#E5BE63;--teal:#2CC7B9;--tealT:#4FD6C9;--chip:#222B33}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif}
+html[lang=en] body{font-family:"Readex Pro","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.65}
+a{color:var(--tealT)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+.brand svg{width:38px;height:38px;border-radius:10px;flex:none}
+.brand small{display:block;font-weight:500;color:var(--ink2);font-size:12px;line-height:1.2}
+.lang{margin-inline-start:auto;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-weight:700;font-size:14px}
+.lang a,.lang span{padding:6px 14px;text-decoration:none;color:var(--ink2)}
+.lang span{background:var(--gold);color:#241900}
+.subnav{max-width:880px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.subnav a{flex:none;padding:6px 14px;border-radius:999px;background:var(--chip);color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600}
+.subnav a[aria-current]{background:var(--teal);color:#04211E}
+main{max-width:880px;margin:0 auto;padding:22px 16px 40px}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.3;margin:6px 0 10px;color:var(--goldT)}
+h2{font-size:clamp(20px,3.6vw,25px);margin:34px 0 10px;padding-top:12px;border-top:1px solid var(--line);color:var(--goldT);scroll-margin-top:120px}
+h3{font-size:18px;color:var(--tealT);margin:22px 0 6px}
+p,li{color:var(--ink)}strong{color:var(--ink)}
+blockquote{margin:14px 0;padding:12px 16px;background:var(--card);border-inline-start:4px solid var(--gold);border-radius:12px}
+blockquote p{margin:0}
+ol,ul{padding-inline-start:24px}li{margin:4px 0}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.92em}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:6px 10px}
+.shotf{margin:16px auto;text-align:center}
+.shot{width:min(260px,70vw);height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.14);background:#000}
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:16px 0 8px}
+.toc a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
+.toc b{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--gold);color:#241900;font-family:"Readex Pro",sans-serif;font-size:14px}
+.pdfs{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:14px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.g{background:var(--gold);color:#241900}.btn.o{border:1.5px solid var(--line);color:var(--ink);background:var(--card)}
+.pdfl{font-weight:600}
+.pdfl::after{content:"PDF";font:700 10px/1 "Readex Pro",sans-serif;margin-inline-start:6px;padding:3px 5px;border-radius:5px;background:var(--teal);color:#04211E;vertical-align:2px}
+.apk{margin-top:36px;padding:4px 18px 10px;border:1.5px dashed var(--line);border-radius:18px;background:var(--card)}
+.apk h2{border-top:none;margin-top:12px}
+.doc section{direction:inherit}
+.privsec{margin-top:10px}
+hr+h2{border-top:none;padding-top:0;margin-top:0}
+.foot{border-top:1px solid var(--line);margin-top:20px}
+.foot .in{max-width:880px;margin:0 auto;padding:18px 16px 28px;color:var(--ink2);font-size:14px;display:flex;flex-direction:column;gap:6px}
+bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
+.lang:empty{display:none}
+@media print{.top,.subnav,.foot,.pdfs{display:none}h2{break-before:page}.shot{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="/sitey/guide/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#1FB5A8"/><path d="M19 12h20l9 9v31a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z" fill="#FBFAF7"/><path d="M39 12v9h9" fill="#D7E9E6"/><rect x="21" y="29" width="22" height="13" rx="2" fill="#BFE6E1"/><path d="M22 41l6-6 4 4 3-3 7 5z" fill="#1FB5A8"/><path d="M21 22h14M21 25.5h10M21 46h22M21 49.5h16" stroke="#8A97A0" stroke-width="1.8" stroke-linecap="round"/><circle cx="48" cy="50" r="9" fill="#1A1E23"/><text x="48" y="53.6" text-anchor="middle" font-family="Readex Pro,Arial" font-weight="700" font-size="10" fill="#F3C969">CS</text></svg><span>Sitey · سايتي<small>دليل التطبيق</small></span></a><nav class="lang" aria-label="Language"><span>عربي</span><a href="/sitey/testers/en/" lang="en">EN</a></nav></div>
+<nav class="subnav" aria-label="Sitey"><a href="/sitey/guide/">الدليل</a><a href="/sitey/faq/">أسئلة شائعة</a><a href="/sitey/testers/" aria-current="page">المختبرون</a><a href="/sitey/privacy.html">الخصوصية</a></nav></header>
+<main class="doc"><h1>أهلاً بك في اختبار سايتي</h1>
+<p>شكراً لانضمامك إلى الاختبار المغلق على <bdi dir="ltr" class=nw>Google Play</bdi>.</p>
+<p><strong>سايتي</strong> تطبيق لمهندس الموقع: تصوّر عملك اليومي، فيرتّبه التطبيق حسب المناطق والأنشطة، ويُخرج تقرير اليوم <bdi dir="ltr" class=nw>PDF</bdi> من هاتفك في دقائق.
+يصلك من المطوّر رمز تجربة واحد، وبعد إدخاله تُفتح كل الميزات طوال مدة الاختبار.</p>
+<h2>أول خمس خطوات</h2>
+<ol>
+<li><strong>الرمز:</strong> افتح سايتي، واكتب رمز التجربة في شاشة <strong>«رمز التجربة»</strong>، ثم <strong>«تفعيل»</strong>.</li>
+<li><strong>الاسم والعمل:</strong> في <strong>«<bdi dir="ltr" class=nw>1/3</bdi> · أنت»</strong> اكتب اسمك، واختر <strong>«عملك»</strong> واختصاصك، ثم <strong>«التالي»</strong>.</li>
+<li><strong>المشروع والمناطق:</strong> في <strong>«<bdi dir="ltr" class=nw>2/3</bdi> · المشروع»</strong> اكتب اسم المشروع والمناطق (كل منطقة في سطر). أو من الرئيسية › <strong>«المشاريع»</strong> › <strong>«جرّب المشروع النموذجي»</strong> لترى كل شيء جاهزاً.</li>
+<li><strong>أول صورة:</strong> انقر زر الكاميرا الذهبي، واختر المنطقة والنشاط، ثم التقط.</li>
+<li><strong>تقرير اليوم:</strong> الرئيسية › بطاقة <strong>«تقرير اليوم»</strong> › <strong>«أنشئ التقرير وشاهد المعاينة»</strong> › <strong>«اعتماد التقرير»</strong> › أرسله لنفسك بواتساب.</li>
+</ol>
+<h2>جرّب هذه الأشياء</h2>
+<ol>
+<li>صوّر في منطقتين، وبدّل المنطقة بسحبة جانبية على الشاشة.</li>
+<li>بعد الصورة: <strong>«ملاحظة»</strong> › اختر النشاط واكتب نسبته في <strong>«تقدّمه في …»</strong>.</li>
+<li>في المعاينة غيّر <strong>«قالب التقرير»</strong>، وانقر <strong>«عرض النموذج»</strong>.</li>
+<li><strong>«خيارات التقرير»</strong>: أضف شعارك وحقلاً في الرأس، وشاهد المعاينة الحية تتغير.</li>
+<li><strong>«تقرير مصوّر»</strong> › <strong>«جولة»</strong>: أضف ثلاث نقاط بصور وحالة، ثم <strong>«معاينة وإغلاق التقرير»</strong>.</li>
+<li><strong>«أدوات الموقع»</strong> › <strong>«<bdi dir="ltr" class=nw>RFI</bdi>»</strong> › <strong>«<bdi dir="ltr" class=nw>RFI</bdi> جديد»</strong>، ثم سجّل نتيجته.</li>
+<li>في ملاحظة صورة جرّب زر <strong>«قائمة»</strong>: نقرة تغيّر النوع (• ثم 1. ثم a.)، وضغطة مطوّلة تعرض الأنواع.</li>
+<li><strong>«التقارير»</strong> › <strong>«أمثلة سايتي»</strong>: 19 تقريراً جاهزاً. ثم صدّر نسخة من مشروعك: الإعدادات › <strong>«البيانات والنسخ الاحتياطي»</strong>.</li>
+</ol>
+<h2>أرسل لنا ملاحظتك</h2>
+<ul>
+<li>هزّ الهاتف › <strong>«أبلغ عن مشكلة»</strong>، أو الإعدادات › <strong>«المزيد»</strong> › <strong>«تراجع أو مشكلة»</strong>. تُرفق صورة الشاشة ورقم الإصدار.</li>
+<li>أو راسل المطوّر: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></li>
+<li>يهمّنا: ما الذي أعجبك؟ ما الذي ينقص عملك؟ هل هناك شاشة صعبة أو غير واضحة؟</li>
+</ul>
+<h2>بياناتك في هاتفك</h2>
+<p>كل صورك وتقاريرك تبقى في هاتفك. لا حساب ولا تسجيل دخول ولا خادم. الخريطة وحدها تستعمل الإنترنت (من <bdi dir="ltr" class=nw>Esri</bdi>)، ويعمل باقي التطبيق دون إنترنت.
+عند انتهاء مدة الاختبار يظهر «انتهت فترة التجربة · تواصل مع المطوّر»، ويبقى عملك كله محفوظاً.</p>
+<p>الدليل الكامل: <a href="/sitey/guide/" dir="ltr">cadandsurvey.com/sitey/guide</a> · الأسئلة الشائعة: <a href="/sitey/faq/" dir="ltr">cadandsurvey.com/sitey/faq</a> · الخصوصية: <a href="/sitey/privacy.html" dir="ltr">cadandsurvey.com/sitey/privacy.html</a></p></main>
+<footer class="foot"><div class="in"><span>سايتي · من CAD &amp; SURVEY · م. علي عبد الخالق</span><span>للتواصل: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></span></div></footer>
+</body></html>
