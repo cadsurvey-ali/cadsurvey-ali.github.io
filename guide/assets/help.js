@@ -4,11 +4,13 @@
   var KEY = "cadsurvey-help-lang";
   function getLang() {
     var q = (location.hash || "").replace("#", "");
-    if (q === "ar") q = "msa"; if (q === "en" || q === "msa") return q;
-    try { var v = localStorage.getItem(KEY); if (v === "ar") v = "msa"; if (v === "en" || v === "msa") return v; } catch (e) { }
+    if (q === "en" || q === "msa") return q;
+    if (q === "ar") return "msa";   // 2.6: two languages (فصحى + English); old links / saved choice "ar" -> فصحى
+    try { var v = localStorage.getItem(KEY); if (v === "en" || v === "msa") return v; } catch (e) { }
     return "msa";
   }
   function setLang(l) {
+    if (l !== "en") l = "msa";
     document.documentElement.setAttribute("data-l", l);
     document.documentElement.setAttribute("lang", l === "en" ? "en" : "ar");
     try { localStorage.setItem(KEY, l); } catch (e) { }
@@ -73,4 +75,18 @@
       d.addEventListener("click", function () { if (d.parentNode) d.parentNode.removeChild(d); });
     }
   });
+})();
+
+// 2.6: every guide page links to the CAD & SURVEY website (help, support, training, downloads)
+(function () {
+  function addSite() {
+    var f = document.querySelector("footer");
+    if (!f || f.querySelector(".sitelink")) return;
+    var a = document.createElement("a");
+    a.className = "sitelink"; a.href = "https://cadandsurvey.com/support.html"; a.target = "_blank"; a.rel = "noopener";
+    a.innerHTML = '<span class="msa">الموقع والدعم: cadandsurvey.com</span><span class="en">Website &amp; support: cadandsurvey.com</span>';
+    f.appendChild(document.createTextNode(" · "));
+    f.appendChild(a);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addSite); else addSite();
 })();

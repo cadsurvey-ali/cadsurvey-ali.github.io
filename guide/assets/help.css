@@ -12,6 +12,8 @@ a{color:#9A7400}
 code{background:#F1F4F7;border-radius:4px;padding:0 6px;font-family:Consolas,monospace;font-size:13px;color:var(--ink);direction:ltr;unicode-bidi:embed;white-space:nowrap}
 
 /* language: <html data-l="ar|msa|en">: .ar = Iraqi (عراقي), .msa = Modern Standard Arabic (فصحى), .en = English */
+html[data-l="ar"] .en, html[data-l="ar"] .msa, html .ar{display:none!important}
+.lang span[data-v="ar"]{display:none!important}
 html[data-l="ar"] .en, html[data-l="ar"] .msa, html[data-l="msa"] .en, html[data-l="msa"] .ar, html[data-l="en"] .ar, html[data-l="en"] .msa{display:none!important}
 html[data-l="ar"] main, html[data-l="ar"] .rtl, html[data-l="msa"] main, html[data-l="msa"] .rtl{direction:rtl}
 
@@ -240,6 +242,3 @@ ul.sbl li::before{content:"";position:absolute;inset-inline-start:2px;top:.66em;
 @media (max-width:760px){.sbc,.wug{grid-template-columns:1fr}.sbbig b{font-size:16px}}
 @media print{.cp{display:none}.sbc .pic,.mw,.pt,.sbn,.sbbig,.ms{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 @media print{.sbc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.wug{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.sbt p{font-size:13.5px;line-height:1.65}.sbc .pic{min-height:0;padding:12px}}
-
-/* 11-11: Iraqi dialect removed from the website — فصحى + English only */
-.lang span[data-v="ar"]{display:none}

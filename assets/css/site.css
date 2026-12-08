@@ -508,3 +508,36 @@ html:not([lang="en"]) .le{display:none!important}html[lang="en"] .la{display:non
 .exb{display:flex;flex-wrap:wrap;gap:6px}.exb .btn{min-height:36px;padding:0 10px;font-size:13px;flex:1;white-space:nowrap}.exb .btn::before{content:'PDF';font-size:10px;font-weight:800;margin-inline-end:5px;padding:2px 4px;border-radius:4px;background:#D9473B;color:#fff;font-family:Readex Pro,sans-serif}
 @media(min-width:900px){.exg{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}}
 .avatar img{width:100%;height:100%;display:block;border-radius:28px;object-fit:cover}
+/* CAD & SURVEY Tools 2.6 section (tools26.py) */
+.v26{display:flex;flex-direction:column;gap:18px}
+.v26-banner{width:100%;height:auto;border-radius:22px;border:2px solid var(--line);box-shadow:var(--shadow);display:block}
+.v26-h3{font-size:clamp(20px,3.2vw,24px);margin:6px 0 -4px}
+.v26-g3{grid-template-columns:1fr;gap:14px}.v26-g4{grid-template-columns:1fr;gap:12px}.v26-g2{grid-template-columns:1fr;gap:14px}
+@media(min-width:760px){.v26-g3{grid-template-columns:repeat(3,minmax(0,1fr))}.v26-g4{grid-template-columns:repeat(2,minmax(0,1fr))}.v26-g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.v26-g4{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.v26-tool{display:flex;flex-direction:column;gap:12px;border-color:var(--gold)}
+.v26-th{display:flex;gap:12px;align-items:flex-start}.v26-tn{display:flex;flex-direction:column;gap:6px;min-width:0}
+.v26-th h3{font-size:19px;line-height:1.35;margin:0}
+.v26-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.v26-tags .cmd{font-size:12px;color:var(--muted)}
+.v26-new{padding:3px 9px;border-radius:999px;background:#E2513B;color:#fff;font-size:11px;font-weight:800}
+.v26-note{font-size:12.5px;color:var(--muted);line-height:1.5}
+.v26-ul{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px;color:var(--text2);font-size:15px;line-height:1.6}
+.v26-pic{width:100%;height:170px;object-fit:cover;object-position:top;border-radius:14px;border:1px solid var(--line);display:block}
+.v26-open{margin-top:auto;min-height:46px}
+.v26-also{display:flex;flex-direction:column;gap:10px;padding:16px 18px}
+.v26-ah{display:flex;align-items:center;gap:10px}.v26-ah b{font-size:16.5px;line-height:1.35}
+.v26-ai{flex:none;width:38px;height:38px;border-radius:12px;background:var(--goldBg);color:var(--goldText);display:flex;align-items:center;justify-content:center}.v26-ai svg{width:22px;height:22px}
+.v26-also .v26-ul{font-size:14.5px}
+@media(min-width:760px){.v26-also:last-child{grid-column:1/-1}}
+.v26-shot{width:min(78vw,380px)}.v26-shot img{height:260px;object-fit:cover;object-position:top;background:var(--panel2)}
+.v26-upd{display:flex;flex-direction:column;gap:16px}
+.v26-way{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:18px;background:var(--panel2)}
+.v26-n{flex:none;width:38px;height:38px;border-radius:12px;background:var(--gold);color:var(--onGold);font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center}
+.v26-wb{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1}.v26-wb p{margin:0;color:var(--text2);font-size:15px;line-height:1.65}
+.v26-wi{color:var(--goldText);display:none}
+.v26-path{align-self:flex-start;padding:4px 10px;border-radius:10px;background:var(--panel);font-size:13px;color:var(--goldText);font-weight:600}
+.v26-sha summary{cursor:pointer;font-size:13px;color:var(--muted);min-height:28px}
+.v26-sha code{display:block;font-size:12px;word-break:break-all;color:var(--text2);padding:8px 10px;border-radius:10px;background:var(--panel);margin-top:6px;text-align:left}
+.v26-tab{color:var(--muted);font-size:14px;margin:-4px 0 0;text-align:center}.v26-tab a{color:var(--text2)}
+.tool .v26-new{margin-inline-end:auto}
+.v26-an{white-space:nowrap}html[lang=en] .v26-an{display:none}
