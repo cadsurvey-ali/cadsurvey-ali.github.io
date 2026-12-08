@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CAD Survey — تطبيق المسّاح والرسم</title>
+<meta name="description" content="تطبيق مسّاح وتطبيق رسم في آن واحد — أنجز عملك في الموقع من هاتفك.">
+<meta name="theme-color" content="#1A1E23">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://cadandsurvey.com/cad-survey/en/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+<style>
+:root{--bg:#F4EFE6;--card:#FFFCF6;--ink:#1F1A10;--ink2:#5C5140;--line:#E4D9C2;--gold:#C99A35;--goldT:#8A6410;--teal:#1FB5A8;--tealT:#0F766E;--chip:#EFE6D3}
+@media (prefers-color-scheme:dark){:root{--bg:#12171C;--card:#1A2128;--ink:#ECE6DA;--ink2:#A9B2BA;--line:#2A333C;--gold:#D9AE4E;--goldT:#E5BE63;--teal:#2CC7B9;--tealT:#4FD6C9;--chip:#222B33}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif}
+html[lang=en] body{font-family:"Readex Pro","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.65}
+a{color:var(--tealT)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+.brand svg{width:38px;height:38px;border-radius:10px;flex:none}
+.brand small{display:block;font-weight:500;color:var(--ink2);font-size:12px;line-height:1.2}
+.lang{margin-inline-start:auto;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-weight:700;font-size:14px}
+.lang a,.lang span{padding:6px 14px;text-decoration:none;color:var(--ink2)}
+.lang span{background:var(--gold);color:#241900}
+.subnav{max-width:880px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.subnav a{flex:none;padding:6px 14px;border-radius:999px;background:var(--chip);color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600}
+.subnav a[aria-current]{background:var(--gold);color:#241900}
+main{max-width:880px;margin:0 auto;padding:22px 16px 40px}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.3;margin:6px 0 10px;color:var(--goldT)}
+h2{font-size:clamp(20px,3.6vw,25px);margin:34px 0 10px;padding-top:12px;border-top:1px solid var(--line);color:var(--goldT);scroll-margin-top:120px}
+h3{font-size:18px;color:var(--tealT);margin:22px 0 6px}
+p,li{color:var(--ink)}strong{color:var(--ink)}
+blockquote{margin:14px 0;padding:12px 16px;background:var(--card);border-inline-start:4px solid var(--gold);border-radius:12px}
+blockquote p{margin:0}
+ol,ul{padding-inline-start:24px}li{margin:4px 0}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.92em}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:6px 10px}
+.shotf{margin:16px auto;text-align:center}
+.shot{width:min(260px,70vw);height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.14);background:#000}
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:16px 0 8px}
+.toc a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
+.toc b{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--gold);color:#241900;font-family:"Readex Pro",sans-serif;font-size:14px}
+.pdfs{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:14px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.g{background:var(--gold);color:#241900}.btn.o{border:1.5px solid var(--line);color:var(--ink);background:var(--card)}
+.pdfl{font-weight:600}
+.pdfl::after{content:"PDF";font:700 10px/1 "Readex Pro",sans-serif;margin-inline-start:6px;padding:3px 5px;border-radius:5px;background:var(--teal);color:#04211E;vertical-align:2px}
+.apk{margin-top:36px;padding:4px 18px 10px;border:1.5px dashed var(--line);border-radius:18px;background:var(--card)}
+.apk h2{border-top:none;margin-top:12px}
+.doc section{direction:inherit}
+.privsec{margin-top:10px}
+hr+h2{border-top:none;padding-top:0;margin-top:0}
+.foot{border-top:1px solid var(--line);margin-top:20px}
+.foot .in{max-width:880px;margin:0 auto;padding:18px 16px 28px;color:var(--ink2);font-size:14px;display:flex;flex-direction:column;gap:6px}
+bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
+.lang:empty{display:none}
+@media print{.top,.subnav,.foot,.pdfs{display:none}h2{break-before:page}.shot{box-shadow:none}}
+
+.faqtop{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 6px}
+ol>li{margin:8px 0}
+h3{color:var(--goldT)}
+
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:18px 0 6px}
+.hero .ic{width:96px;height:96px;border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.hero h1{margin:4px 0 0;font-size:clamp(28px,6vw,38px);line-height:1.2}
+.hero p{margin:0;color:var(--ink2);font-size:17px;max-width:560px}
+.stores{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:10px 0 4px}
+.store{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:14px;background:#11161C;color:#fff;text-decoration:none;min-height:54px;border:1px solid #2A333C}
+.store[hidden]{display:none}.store svg{width:26px;height:26px;flex:none}.store small{display:block;font-size:11px;opacity:.8;line-height:1.1}.store b{font-size:17px;line-height:1.2}
+.cards3{display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0}
+@media(min-width:700px){.cards3{grid-template-columns:repeat(3,1fr)}}
+.cards3 .c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.cards3 .c b{display:block;font-size:17px;color:var(--goldT);margin-bottom:4px}.cards3 .c span{color:var(--ink2);font-size:15px}
+ul.feat{list-style:none;padding:0;margin:8px 0 18px;display:grid;gap:8px}
+ul.feat li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;gap:10px;align-items:flex-start}
+ul.feat li:before{content:"";flex:none;width:10px;height:10px;margin-top:9px;border-radius:3px;background:var(--gold)}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.soc{display:flex;gap:8px;flex-wrap:wrap}.soc a{padding:7px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card);font-weight:600;font-size:14px}
+.pvsec{scroll-margin-top:120px}.pvsec+.pvsec{margin-top:34px;padding-top:24px;border-top:2px solid var(--line)}
+.upd{color:var(--ink2);font-size:14px}
+table.dt{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}table.dt th,table.dt td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}table.dt th{background:var(--chip)}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="/cad-survey/"><svg viewBox="0 0 64 64"  role="img" aria-label="CAD Survey"><rect width="64" height="64" rx="16" fill="#151B22"/><path d="M32 32 L32 10 A22 22 0 0 1 54 32 Z" fill="#F5C518"/><path d="M32 32 L32 54 A22 22 0 0 1 10 32 Z" fill="#F5C518"/><circle cx="32" cy="32" r="22" fill="none" stroke="#F5C518" stroke-width="2.5"/><path d="M32 6V58M6 32H58" stroke="#1FB5A8" stroke-width="2.5"/><rect x="28" y="28" width="8" height="8" fill="none" stroke="#1FB5A8" stroke-width="2.5"/><circle cx="51" cy="51" r="10" fill="#F5C518"/><text x="51" y="55" text-anchor="middle" font-size="10" font-weight="700" fill="#11161C" font-family="sans-serif">CS</text></svg><span>CAD Survey<small>حول التطبيق</small></span></a><nav class="lang" aria-label="Language"><span>عربي</span><a href="/cad-survey/en/" lang="en">EN</a></nav></div><nav class="subnav" aria-label="CAD Survey"><a href="/cad-survey/" aria-current="page">حول التطبيق</a><a href="/cad-survey/guide/">الدليل الكامل</a><a href="/cad-survey/privacy.html#ar">الخصوصية</a></nav></header>
+<main class="doc"><section class="hero"><svg viewBox="0 0 64 64" class="ic" style="width:96px;height:96px" role="img" aria-label="CAD Survey"><rect width="64" height="64" rx="16" fill="#151B22"/><path d="M32 32 L32 10 A22 22 0 0 1 54 32 Z" fill="#F5C518"/><path d="M32 32 L32 54 A22 22 0 0 1 10 32 Z" fill="#F5C518"/><circle cx="32" cy="32" r="22" fill="none" stroke="#F5C518" stroke-width="2.5"/><path d="M32 6V58M6 32H58" stroke="#1FB5A8" stroke-width="2.5"/><rect x="28" y="28" width="8" height="8" fill="none" stroke="#1FB5A8" stroke-width="2.5"/><circle cx="51" cy="51" r="10" fill="#F5C518"/><text x="51" y="55" text-anchor="middle" font-size="10" font-weight="700" fill="#11161C" font-family="sans-serif"><bdi dir="ltr" class=nw>CS</bdi></text></svg><h1><bdi dir="ltr" class=nw>CAD Survey</bdi></h1><p>تطبيق مسّاح وتطبيق رسم في آن واحد — أنجز عملك في الموقع من هاتفك.</p>
+<div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.engali.cadsurvey" target="_blank" rel="noopener" dir="ltr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5l12 8.5-12 8.5z" fill="#1FB5A8"/><path d="M5 3.5l8.2 8.5L5 20.5z" fill="#F5C518"/></svg><span><small>احصل عليه من</small><b>Google Play</b></span></a>
+<a class="store" id="cs-appstore" href="#" target="_blank" rel="noopener" dir="ltr" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2-1.1 2.8-2.3.9-1.3 1.2-2.5 1.2-2.6 0 0-2.4-.9-2.4-3.8zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>حمّله من</small><b>App Store</b></span></a></div></section>
+<div class="cards3"><div class="c"><b>بإصبعك كما في الأوتوكاد</b><span>كل أدوات الرسم والتعديل تتبع خطوات الأوتوكاد — إصبعك هو الماوس.</span></div><div class="c"><b>الإحداثيات أولاً</b><span>المواقع بـ E N Z / X Y Z افتراضياً، وبنظامين معاً.</span></div><div class="c"><b>بيد واحدة في الموقع</b><span>تكبير سلس ومؤشر كالقلم، حتى وأنت ممسك بالجهاز.</span></div></div>
+<h2>ما يقدّمه لك</h2><ul class="feat"><li><span>افتح رسومات DXF في الموقع واعمل عليها بإصبعك</span></li><li><span>مؤشر دقيق كالقلم ونقاط التقاط كاملة</span></li><li><span>إحداثيات بنظامين: UTM ومحلي وجغرافي</span></li><li><span>إدراج ملفات النقاط وقراءة الإحداثيات من صورة</span></li><li><span>حقيبة المساح: دفتر الميزان والتوتل ستيشن وغيرها</span></li><li><span>كل عملك يبقى على جهازك</span></li></ul>
+<div class="links"><a class="btn g" href="/cad-survey/guide/">الدليل الكامل</a><a class="btn" href="/cad-survey/privacy.html#ar">الخصوصية</a></div>
+<h2>من صنع</h2><p>م. علي عبد الخالق — مهندس مدني ومسّاح من البصرة، العراق، وصاحب علامة <bdi dir="ltr" class=nw>CAD &amp; SURVEY</bdi>.</p>
+<h3>تابعنا</h3><div class="soc"><a href="https://youtube.com/@eng.alicadsurvey" target="_blank" rel="noopener" dir="ltr">YouTube</a><a href="https://www.instagram.com/cad.survey" target="_blank" rel="noopener" dir="ltr">Instagram</a><a href="https://www.facebook.com/share/g/19bKaAppsA/" target="_blank" rel="noopener" dir="ltr">Facebook</a></div>
+<h3>للمساعدة والملاحظات</h3><p><a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></p></main>
+<footer class="foot"><div class="in"><span>CAD &amp; SURVEY · تطبيق CAD Survey</span><span>للمساعدة: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></span></div></footer><script src="/assets/js/config.js"></script><script>(function(){var u=(window.CS_CONFIG||{}).APPSTORE_CADSURVEY;if(u&&/^https:\/\/apps\.apple\.com\//.test(u)){var a=document.getElementById("cs-appstore");a.href=u;a.hidden=false;}})();</script>
+</body></html>
