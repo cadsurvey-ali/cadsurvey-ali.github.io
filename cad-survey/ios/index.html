@@ -51,7 +51,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 .pdfl::after{content:"PDF";font:700 10px/1 "Readex Pro",sans-serif;margin-inline-start:6px;padding:3px 5px;border-radius:5px;background:var(--teal);color:#04211E;vertical-align:2px}
 .apk{margin-top:36px;padding:4px 18px 10px;border:1.5px dashed var(--line);border-radius:18px;background:var(--card)}
 .apk h2{border-top:none;margin-top:12px}
-.doc section{direction:inherit}
+.doc section:not([dir]){direction:inherit}
 .privsec{margin-top:10px}
 hr+h2{border-top:none;padding-top:0;margin-top:0}
 .foot{border-top:1px solid var(--line);margin-top:20px}
