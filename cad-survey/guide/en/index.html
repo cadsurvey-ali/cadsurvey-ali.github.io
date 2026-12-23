@@ -39,7 +39,7 @@ strong{color:#3a3f45}
 .sg-top a.sg-play{border-color:#1FB5A8;color:#5FD6CB}
 .sg-foot{border-top:1px solid var(--line);margin-top:40px;padding:18px 16px 40px;text-align:center;color:#6E685C;font-size:14px}
 .sg-foot a{color:var(--gold)}
-</style></head><body><header class="sg-top"><div class="in"><b>CAD Survey · Full guide</b><a href="../" hreflang="ar">العربية</a><a href="/cad-survey.html">App page</a><a class="sg-play" id="sg-play" hidden>Try it in the app on Google Play</a></div></header><main id="top"><p class="top">CAD Survey v1.0.0 (85) · every number in the worked examples is checked by a script in checks\</p>
+</style></head><body><header class="sg-top"><div class="in"><b>CAD Survey · Full guide</b><a href="../" hreflang="ar">العربية</a><a href="/cad-survey.html">App page</a><a class="sg-play" id="sg-play" hidden>Try it in the app on Google Play</a></div></header><main id="top"><p class="top">CAD Survey v1.1.0 · every number in the worked examples is checked by a script in checks\</p>
 <nav class="toc"><b>Chapters</b><ol><li><a href="#ch-start">Before you start</a></li><li><a href="#ch-home">Home</a></li><li><a href="#ch-projects">Projects</a></li><li><a href="#ch-drawing">The drawing board</a></li><li><a href="#ch-link">Link systems & live map</a></li><li><a href="#ch-kit">Surveyor's Kit</a></li><li><a href="#ch-qty">Quantities & Materials</a></li><li><a href="#ch-notes">Notes & Tasks</a></li><li><a href="#ch-equipment">Instruments & Equipment</a></li><li><a href="#ch-bm">Project constants</a></li><li><a href="#ch-library">Library</a></li><li><a href="#ch-reports">Reports</a></li><li><a href="#ch-train">Training, quiz and formulas</a></li><li><a href="#ch-settings">Settings</a></li><li><a href="#ch-backup">Backup & restore</a></li><li><a href="#ch-tips">Daily tips & notifications</a></li><li><a href="#ch-plan">Trial & activation</a></li></ol></nav>
 <section class="ch">
 <p><a id="ch-start"></a></p>
@@ -63,7 +63,7 @@ strong{color:#3a3f45}
 <ul>
 <li>On the first start the app follows the phone: an Arabic phone gets Arabic, anything else gets English.</li>
 <li>To change it: Settings → "Language &amp; numbers" → "Language". Everything changes at once: screens, notices and tips.</li>
-<li><strong>Tool and command names stay in English</strong> in both languages, as in AutoCAD: Polyline · Trim · Survey Center · Slope.</li>
+<li><strong>The names of the drawing board's tools and commands are in English</strong>, as in AutoCAD: Polyline · Trim · Survey Center · Slope. They can be in Arabic when the app language is Arabic: Settings › General › "Drawing board language". Long-press a tool to see its name in the other language. What is inside the drawing and the files does not change.</li>
 <li><strong>Numbers are always 123 with a dot</strong> (<code>1.5</code>), in both languages.</li>
 </ul>
 <p>Details in "<a href="#settings-lang">Settings</a>".</p>
@@ -772,7 +772,7 @@ strong{color:#3a3f45}
 </ul>
 <p>"The app takes a copy — the original file doesn't change."</p>
 <p><strong>A DWG file:</strong> the app opens DXF for now. The card shows three ways: save it as DXF in AutoCAD (Save As → DXF), convert it with ODA File Converter, or "Ask the sender for a DXF".</p>
-<p>&lt;img class="shot" src="../img/en/ch02_incoming.jpg" alt="The "A file arrived" card" width="600" height="1252" loading="lazy"&gt;<p class="cap">The "A file arrived" card</p></p>
+<p><img class="shot" src="../img/en/ch02_incoming.jpg" alt="The "A file arrived" card" width="600" height="1252" loading="lazy"><p class="cap">The "A file arrived" card</p></p>
 <p><strong><a href="#plans">Plan</a>:</strong> Free · Import points from Excel, GSI, Topcon and KML: Pro — 4 free tries</p>
 <p><a href="#ch-projects">Back to the top of the chapter</a></p>
 <p class="up"><a href="#top">↑ Back to top</a></p>
@@ -780,7 +780,7 @@ strong{color:#3a3f45}
 <section class="ch">
 <p><a id="ch-drawing"></a></p>
 <h1>The drawing board</h1>
-<nav class="toc"><b>In this chapter</b><ol><li><a href="#draw-parts">Screen parts</a></li><li><a href="#draw-draw">Draw</a></li><li><a href="#draw-edit">Edit</a></li><li><a href="#draw-annotate">Annotate</a></li><li><a href="#draw-measure">Measure</a></li><li><a href="#draw-pick">Pick</a></li><li><a href="#draw-snaps">Snaps — Object Snap</a></li><li><a href="#draw-cc">Survey Center</a></li><li><a href="#draw-layers">Layers</a></li><li><a href="#draw-notes">Notes on the drawing</a></li><li><a href="#draw-export">Export</a></li><li><a href="#draw-smart">Smart tools</a></li><li><a href="#draw-gps">GPS on the drawing</a></li><li><a href="#draw-insert">Inserting</a></li></ol></nav>
+<nav class="toc"><b>In this chapter</b><ol><li><a href="#draw-parts">Screen parts</a></li><li><a href="#draw-draw">Draw</a></li><li><a href="#draw-edit">Edit</a></li><li><a href="#draw-annotate">Annotate</a></li><li><a href="#draw-measure">Measure</a></li><li><a href="#draw-pick">Pick</a></li><li><a href="#draw-snaps">Snaps — Object Snap</a></li><li><a href="#draw-cc">Survey Center</a></li><li><a href="#draw-layers">Layers</a></li><li><a href="#draw-notes">Notes on the drawing</a></li><li><a href="#draw-export">Export</a></li><li><a href="#draw-smart">Smart tools</a></li><li><a href="#draw-gps">GPS on the drawing</a></li><li><a href="#draw-insert">Inserting</a></li><li><a href="#draw-bubble">Minimize a drawing to a bubble</a></li></ol></nav>
 
 <p><strong>What it gives:</strong> one screen where you open a DXF, DWG, KML, PDF or picture, draw, edit, measure, pick coordinates, write dimensions and notes, then print or send files to the instrument. The commands have their AutoCAD names (Line · Trim · Offset …) and work with a finger; each command tells you on the command line what it is waiting for.</p>
 <p><strong>Where:</strong> Home → a project → tap a drawing (or the quick sketch on the Home bottom bar). Opening files and making a drawing are in the <a href="#ch-projects">Projects</a> chapter.</p>
@@ -1010,6 +1010,27 @@ strong{color:#3a3f45}
 <p><a id="draw-numbering"></a></p>
 <h3>Numbering</h3>
 <p>The "Point numbering" sheet: "Prefix" (like P) · the name kind: "Number only" · "Own" · "No name" ("Mark only, like AutoCAD POINT") · "Start" and "Step" · "Continue from last" or "From the start" · "Allow repeats" ("Step 0 = the same name every time"). Names already in the drawing are skipped. It also opens from the # button beside Point.</p>
+<p><strong><a href="#plans">Plan</a>:</strong> Free.</p>
+<p><a id="draw-hatch"></a></p>
+<h3>Hatch</h3>
+<ol>
+<li>Draw › Hatch, then tap inside the closed area. Or select the closed shapes first and open the tool.</li>
+<li>Closed shapes inside become openings with no hatch.</li>
+<li>In the ring: pattern, scale, angle, transparency and colour.</li>
+<li>If the outline is open, red circles show each gap and its size, with a "Close them" button. For a gap over a metre, draw a line there.</li>
+<li>✓ keeps it. To edit it later, double-tap the hatch.</li>
+</ol>
+<p>It is saved as a real hatch: AutoCAD opens it with its pattern, scale and angle. Show or hide hatches from Survey Center.</p>
+<p><strong><a href="#plans">Plan</a>:</strong> Free.</p>
+<p><a id="quick-ring"></a></p>
+<h3>Quick ring</h3>
+<p>Double-tap any object and a ring of its tools opens: weight, colour, linetype and layer for lines; height and font for texts; arrow and decimals for dimensions; shape and size for points.</p>
+<ul>
+<li>Drag the dial, use + and −, or tap the number to type it.</li>
+<li>✓ keeps, ✕ cancels.</li>
+<li>Only what is selected changes. "All" applies it to every object of the same kind.</li>
+<li>Select several objects of one kind and they share one ring and one undo.</li>
+</ul>
 <p><strong><a href="#plans">Plan</a>:</strong> Free.</p>
 <p><a id="draw-edit"></a></p>
 <h2>Edit</h2>
@@ -1248,12 +1269,13 @@ strong{color:#3a3f45}
 </tbody>
 </table></div>
 <p>The <strong>All edges</strong> option in Aligned and Object dimensions every side of a shape at once ("Smart dims · tap to add / remove").</p>
+<p>The coordinate boxes are away; the small <code>X Y</code> (or <code>E N</code>) square on the command line shows them.</p>
 <p><img class="shot" src="../img/en/ch03_dims.jpg" alt="A new Aligned dimension on a plot side" width="600" height="1252" loading="lazy"><p class="cap">A new Aligned dimension on a plot side</p></p>
 <p><strong><a href="#plans">Plan</a>:</strong> Pro — 4 free tries (one per dimension command started; the seven share one count).</p>
 <p><a id="draw-text"></a></p>
 <h3>Text · Multileader · Coord leader</h3>
 <ul>
-<li><strong>Text:</strong> "Text · tap where the text goes", type, ✓.</li>
+<li><strong>Text:</strong> tap the place and write on the drawing itself, in Arabic, English or both. Enter = a new line, ✓ keeps it. Double-tap any text to edit it in its place. In the ring: height, rotation, colour, font, alignment, and a mask that hides what is under it. Arabic text opens in AutoCAD with the right letters and direction.</li>
 <li><strong>Multileader:</strong> "Multileader · tap the point (arrow)" → "tap where the text goes" and type it.</li>
 <li><strong>Coord leader:</strong> an arrow that writes the point's coordinates: "Leader · tap the point (head)" → "tap where the text goes". On its bar: Pick (a point) or Select ("tap a point or object"), what it writes: Pt No. · E · N (or X · Y) · Z, the Text and Leader sizes, and Fixed.</li>
 </ul>
@@ -1597,7 +1619,7 @@ Polar lock, tracking and magnet are in Settings → "Pointer &amp; snaps", and c
 <li>"Smart PDF · parts": a crowded part you can't read? Add it as part A, B … and it comes out on its own sheet at a larger scale; the first sheet shows where it is.</li>
 <li>"Share / Print". The file is kept in Reports (<a href="#ch-reports">Reports</a>).</li>
 </ol>
-<p>&lt;img class="shot" src="../img/en/ch03_print.jpg" alt="The "Print &amp; report" page" width="600" height="1252" loading="lazy"&gt;<p class="cap">The "Print &amp; report" page</p></p>
+<p><img class="shot" src="../img/en/ch03_print.jpg" alt="The "Print & report" page" width="600" height="1252" loading="lazy"><p class="cap">The "Print &amp; report" page</p></p>
 <p><strong>Common mistakes</strong></p>
 <ul>
 <li>"The drawing has n far-apart groups — the sheet comes out almost empty" → try Smart PDF or "Sheet per group".</li>
@@ -1620,6 +1642,12 @@ Polar lock, tracking and magnet are in Settings → "Pointer &amp; snaps", and c
 <p><strong><a href="#plans">Plan</a>:</strong> Free.</p>
 <p><a id="draw-files"></a></p>
 <h3>DXF · KML</h3>
+<p><strong>DXF</strong> has two choices:</p>
+<ul>
+<li>"Full drawing": everything in the drawing, with its dimensions, texts, hatches, blocks and layers. It needs a drawing saved in a project.</li>
+<li>"Points and lines only": a light file with the points and their names, without dimensions or leaders.</li>
+</ul>
+<p>A new file comes out every time; the original is untouched.</p>
 <p>Both open the "Export points" page for everything shown in the drawing: Formats (Name E N Z · E N Z · Name N E Z · Name Lat Long Z) · Format: TXT · CSV · Excel · Columns (drag to reorder) · Decimals · "Header row" · Separator · Preview · Drawing: KML · DXF, then Save ("Save to phone" or "Save to Library") or Share. "Save as my format" keeps the choice for next time. KML in a Local project needs <a href="#ch-link">Link systems</a>. Repeated names show in a card with the "Tell apart" button (adds -2 / -3).</p>
 <p><img class="shot" src="../img/en/ch03_export_points.jpg" alt="The Export points page" width="600" height="1252" loading="lazy"><p class="cap">The Export points page</p></p>
 <p><strong><a href="#plans">Plan</a>:</strong> Free for TXT and CSV · Excel, KML and DXF: Pro — 4 free tries per format.</p>
@@ -1682,6 +1710,11 @@ Polar lock, tracking and magnet are in Settings → "Pointer &amp; snaps", and c
 <td>Chainage</td>
 <td>"Points every N m on a line · left / right · KP"</td>
 <td>"Tap the line or polyline" → "every · start · offset". It starts at the line's first point; ⇄ flips it</td>
+</tr>
+<tr>
+<td>Match</td>
+<td>Copies the look of one object to others</td>
+<td>Tap the source › tap the objects, or hold and drag a window › ✓. The same kind takes every property; another kind takes colour, layer, linetype and weight only</td>
 </tr>
 </tbody>
 </table></div>
@@ -1788,6 +1821,16 @@ Polar lock, tracking and magnet are in Settings → "Pointer &amp; snaps", and c
 </tbody>
 </table></div>
 <p><strong><a href="#plans">Plan</a>:</strong> as each way's own line.</p>
+<p><a id="draw-bubble"></a></p>
+<h2>Minimize a drawing to a bubble</h2>
+<ol>
+<li>Long-press Back, or choose "Minimize" when leaving the drawing.</li>
+<li>Use the rest of the app, or open a second drawing. The bubble stays on the screen.</li>
+<li>Tap it to come back to the same place, zoom and tool.</li>
+<li>To close it drag it to ✕. If it has changes, you are asked about saving first.</li>
+</ol>
+<p>The Library also opens from inside the drawing: Survey Center › Library.</p>
+<p><strong><a href="#plans">Plan</a>:</strong> Free.</p>
 <p class="up"><a href="#top">↑ Back to top</a></p>
 </section>
 <section class="ch">
@@ -2137,10 +2180,6 @@ Polar lock, tracking and magnet are in Settings → "Pointer &amp; snaps", and c
 <td>A Pro tool — see the <strong>Plan</strong> line of each tool</td>
 </tr>
 <tr>
-<td><span class="tag">قريباً</span> / Soon (grey)</td>
-<td>Not released yet; a tap shows a card with what it will do</td>
-</tr>
-<tr>
 <td>"Calculator" ƒx button at the top</td>
 <td>The scientific calculator</td>
 </tr>
@@ -2193,9 +2232,9 @@ Polar lock, tracking and magnet are in Settings → "Pointer &amp; snaps", and c
 </tbody>
 </table></div>
 <p>On a wide screen, Step by step, PDF report and the calculator show as buttons instead of the ⋮ menu.</p>
-<p>&lt;img class="shot" src="../img/en/kit_common_steps.jpg" alt="First open: "Step by step"" width="600" height="1252" loading="lazy"&gt;<p class="cap">First open: "Step by step"</p></p>
+<p><img class="shot" src="../img/en/kit_common_steps.jpg" alt="First open: "Step by step"" width="600" height="1252" loading="lazy"><p class="cap">First open: "Step by step"</p></p>
 <p><strong>First time:</strong> a "Step by step" sheet opens with three steps: "Try the worked example first" → "Type your numbers" → "Read the result and the checks". "Next" moves on, Skip closes it. Open it again any time from ⋮ → "Step by step".</p>
-<p>&lt;img class="shot" src="../img/en/kit_common_examples.jpg" alt="The "Worked examples" list" width="600" height="1252" loading="lazy"&gt;<p class="cap">The "Worked examples" list</p></p>
+<p><img class="shot" src="../img/en/kit_common_examples.jpg" alt="The "Worked examples" list" width="600" height="1252" loading="lazy"><p class="cap">The "Worked examples" list</p></p>
 <p><strong>Worked example:</strong> tap "Worked example" and pick one. Each example is named by the kind of work and the governorate (for example "A road in Babil Governorate"), with its main numbers under it. The worked examples in this guide are the same examples as in the app, so your screen shows what you read here.</p>
 <p><strong>Live sketch:</strong> at the top of every calculator. It moves with every number you type and writes the values on the drawing. <img class="ico" src="../img/icons/full.png" alt=""> "Full screen", and <img class="ico" src="../img/icons/theme.png" alt=""> switches between "Dark sketch" and "Light sketch". Some tools have a <code>2D</code> button for a 3D view.</p>
 <p><strong>Fields:</strong> each field shows a faint example of the number and its unit. If a number looks wrong (a level above 4000 m, an angle outside 0–360°, a negative distance…) an orange line appears under the field. Angles are typed as degrees, minutes and seconds separated by spaces: <code>125 30 00</code>.</p>
@@ -2205,8 +2244,8 @@ Polar lock, tracking and magnet are in Settings → "Pointer &amp; snaps", and c
 <li>orange = something does not match, with the reason and the fix.</li>
 <li>In Learn mode a "Fix it" button may appear; it puts the right numbers in so you can see the difference.</li>
 </ul>
-<p>&lt;img class="shot" src="../img/en/kit_common_purpose.jpg" alt="The "When to use it" card" width="600" height="1252" loading="lazy"&gt;<p class="cap">The "When to use it" card</p></p>
-<p>&lt;img class="shot" src="../img/en/kit_common_law.jpg" alt="The law card with "Your numbers"" width="600" height="1252" loading="lazy"&gt;<p class="cap">The law card with "Your numbers"</p></p>
+<p><img class="shot" src="../img/en/kit_common_purpose.jpg" alt="The "When to use it" card" width="600" height="1252" loading="lazy"><p class="cap">The "When to use it" card</p></p>
+<p><img class="shot" src="../img/en/kit_common_law.jpg" alt="The law card with "Your numbers"" width="600" height="1252" loading="lazy"><p class="cap">The law card with "Your numbers"</p></p>
 <p><img class="shot" src="../img/en/kit_common_exam.jpg" alt="Exam mode" width="600" height="1252" loading="lazy"><p class="cap">Exam mode</p></p>
 <p><strong>Exam mode:</strong> "Exam mode: work it out yourself and type the answer". Type in "Answer" and tap "Check". "New question" puts random numbers in for practice. The result stays hidden: "The result is hidden — type your answer above".</p>
 <p><img class="shot" src="../img/en/kit_common_menu.jpg" alt="The ⋮ menu" width="600" height="1252" loading="lazy"><p class="cap">The ⋮ menu</p></p>
@@ -2234,7 +2273,7 @@ Polar lock, tracking and magnet are in Settings → "Pointer &amp; snaps", and c
 <li><a href="#coordCalc">Coordinates &amp; angles</a> — Coordinates · Bearing · Traverse · Link traverse · Intersection</li>
 <li><a href="#twoFace">Theodolite &amp; heights</a> — Two-face angles · Height</li>
 <li><a href="#hcurve">Curves</a> — Horizontal curve · Vertical curve</li>
-<li><a href="#cutfill">Areas &amp; volumes</a> — Cut / Fill · Area · Subdivide · Contours · Stockpile (soon)</li>
+<li><a href="#cutfill">Areas &amp; volumes</a> — Cut / Fill · Area · Subdivide · Contours · Stockpile · Surfaces · Layers</li>
 <li><a href="#slope">Measurement</a> — Slope · Units &amp; scale · Tape corrections · Curvature &amp; refraction · Stadia &amp; EDM · Compass</li>
 <li><a href="#pipe">Infrastructure</a> — Pipe · Road section · Chainage</li>
 <li><a href="#totalStation">Devices &amp; drawing tools</a> — Total Station · GPS Draw · Mini CAD · Data Converter</li>
@@ -3786,7 +3825,7 @@ Data: g1 = +2.5 % · g2 = −1.5 % · L = 160 m · PVI ch = 2+345.500 · PVI Z =
 <p><strong><a href="#plans">Plan</a>:</strong> Free · PDF report: 2 free, then Pro.</p>
 <p><a id="ch-kit-s9"></a></p>
 <h2>Areas &amp; volumes</h2>
-<p>The tools in this group, in the order of the Surveyor's Kit: Cut / Fill · Area · Subdivide · Contours, then two grey "Soon" tiles: Stockpile and Surfaces.</p>
+<p>The tools in this group, in the order of the Surveyor's Kit: Cut / Fill · Area · Subdivide · Contours. The volume tools Stockpile, Surfaces and Layers are on Home › Quantities &amp; Materials, explained at the end of this group.</p>
 <p><a id="cutfill"></a></p>
 <h3>Cut / Fill  ·  <span class="tag">Free</span></h3>
 <p><strong>What it gives:</strong> Cut and fill quantities from sections, a grid or a graded area.</p>
@@ -4179,23 +4218,42 @@ Given: 81 points on a 12.5 m grid (P1 … P81) over a small hill · interval 0.5
 </ul>
 <p><strong><a href="#plans">Plan</a>:</strong> Pro — 2 free tries, then view only · PDF report: 2 free, then Pro.</p>
 <p><a id="stockpile"></a></p>
-<h3>Stockpile  ·  <span class="tag">Soon</span></h3>
-<p>&lt;img class="shot" src="../img/en/kit_stockpile_1.jpg" alt="Stockpile "coming soon" card" width="600" height="1252" loading="lazy"&gt;<p class="cap">Stockpile "coming soon" card</p></p>
-<p><strong>Status in v1.0.0:</strong> a grey tile marked "Soon" that does not open. Tapping it shows a small card on what the tool will do, ending with "A Pro tool · coming in a next update". No date is given.</p>
-<p><strong>What the "Soon" card says</strong></p>
-<ul>
-<li>It works out the volume of a stockpile from survey points (from a file, My points or typed) and finds its edge by itself.</li>
-<li>The base is a fixed level or the natural ground; computed by triangles (TIN) with a grid check.</li>
-<li>Result: volume m³ · area m² · highest point · truck loads, with a coloured sketch, sections and a PDF report.</li>
-</ul>
-<p><strong>Surfaces</strong> — a second "Soon" tile that works the same way. Its card says it will compare the natural ground with the design (one design level, corners with their levels, or a design points file) and give cut · fill · net m³ with a coloured map, sections, a suggested balance level and a PDF report.</p>
-<p><strong>What you can use today</strong></p>
-<ul>
-<li>A stockpile on flat ground with a known base level: <a href="#cutfill">Cut / Fill</a> in "Grid levels". Type the stockpile's surface levels on a square grid and the base level as the "Design level". Everything above the base shows as Cut V.</li>
-<li>Volume from cross sections along the stockpile: <a href="#cutfill">Cut / Fill</a> in "Cross sections" (type each section's area in the Cut box).</li>
-<li>The stockpile's shape from survey points: <a href="#contours">Contours</a>.</li>
-</ul>
-<p><strong><a href="#plans">Plan</a>:</strong> Soon — not released in v1.0.</p>
+<h3>Stockpile  ·  <span class="tag">Pro</span></h3>
+<p><strong>What you get:</strong> the volume of a stockpile from survey points, and a verdict on whether the survey is good enough.</p>
+<p><strong>Where:</strong> Home › Quantities &amp; Materials › Stockpile.</p>
+<ol>
+<li>Add the points: a file, a paste, or My Points. A file with several stockpiles is split by itself.</li>
+<li>Check the outline on the plan.</li>
+<li>Choose the base, then read the volume, the area and the highest point.</li>
+<li>See the plan, 3D and sections, then make the PDF or Excel report.</li>
+</ol>
+<p>Density is optional: open it only if you want the weight and the number of truck loads.</p>
+<p><strong><a href="#plans">Plan</a>:</strong> Pro — 2 full uses free, then view-only on your saved work · Quantities report: 3 free, then Pro.</p>
+<p><a id="surfaces"></a></p>
+<h3>Surfaces · cut and fill between two surfaces  ·  <span class="tag">Pro</span></h3>
+<p><strong>What you get:</strong> cut and fill between the ground and the design, or between a survey before and one after.</p>
+<p><strong>Where:</strong> Home › Quantities &amp; Materials › Surfaces.</p>
+<ol>
+<li><strong>Ground:</strong> a CSV, TXT, XLSX, DXF, GSI or LandXML file, a paste, My Points, or from Grid Leveling and Contours. Phone GPS points never enter the volume.</li>
+<li><strong>Design:</strong> one level, a slope one way or two ways, 3 points, 3D lines, a second survey "after", a design file, or a pit as it is.</li>
+<li><strong>Slopes:</strong> 1:N for cut and fill until they meet the ground. The work area is automatic, or you draw it.</li>
+<li><strong>Results:</strong> cut, fill and net, the balance level, the "what if the level changes" table, the plan, 3D and sections, and a PDF or Excel report.</li>
+</ol>
+<p><strong>Worked example (in the tool):</strong> a 100 × 50 m site with a design level of 11.000 gives 1,250 m³ of cut and 1,250 m³ of fill.</p>
+<p>Red is cut, green is fill. Grey has no survey or no design, and is not counted.</p>
+<p><strong><a href="#plans">Plan</a>:</strong> Pro — 2 full uses free, then view-only on your saved work · Quantities report: 3 free, then Pro.</p>
+<p><a id="fill-layers"></a></p>
+<h3>Layers · fill layers  ·  <span class="tag">Pro</span></h3>
+<p><strong>What you get:</strong> the area, volume and thickness of each fill layer, and what is left to the design.</p>
+<p><strong>Where:</strong> Home › Quantities &amp; Materials › Layers. (Not the drawing's own Layers window.)</p>
+<ol>
+<li>Add the natural ground, then the survey of each layer. They are sorted by date; the handle changes the order.</li>
+<li>The design is optional: a level you type, or the design of a job saved in Surfaces. With only the ground and the design you get the layer plan before the work starts.</li>
+<li>The wanted thickness starts at 20 ± 5 cm. Tap the number to change it; each layer can have its own.</li>
+<li>Read each layer's card, the thickness map and the sections, then make the PDF or Excel report.</li>
+</ol>
+<p><strong>Common mistake:</strong> total fill is the last surface minus the ground, not the layers added one by one.</p>
+<p><strong><a href="#plans">Plan</a>:</strong> Pro — 2 full uses free, then view-only on your saved work · Quantities report: 3 free, then Pro.</p>
 <p><a id="ch-kit-s10"></a></p>
 <h2>Measurement</h2>
 <p>Six tools for everyday measuring and corrections, all free: Slope · Units &amp; scale · Tape corrections · Curvature &amp; refraction · Stadia &amp; EDM · Compass. The compass has no worked example or exam, because it reads the phone sensor.</p>
@@ -5301,7 +5359,7 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 </tbody>
 </table></div>
 <p><strong>Second way — distance and angle (D θ):</strong> type corner 1 by coordinates, then switch to Dθ: 30 ↵ 0 ↵ · 25 ↵ 90 ↵ · 32 ↵ 170 ↵ and "Close". The area shows 852.27 m²; the 0.01 difference is because corner 4 is not rounded to 3 decimals here (X = 130 + 32 cos 170° · Y = 225 + 32 sin 170°).</p>
-<p>&lt;img class="shot" src="../img/en/kit_minicad_1.jpg" alt="Mini CAD — the plot after "Close" with its area" width="600" height="1252" loading="lazy"&gt;<p class="cap">Mini CAD — the plot after "Close" with its area</p></p>
+<p><img class="shot" src="../img/en/kit_minicad_1.jpg" alt="Mini CAD — the plot after "Close" with its area" width="600" height="1252" loading="lazy"><p class="cap">Mini CAD — the plot after "Close" with its area</p></p>
 <p><strong>Common mistakes</strong></p>
 <ul>
 <li>The θ in D θ is not a bearing → it is measured from East, anticlockwise (0° East, 90° North), not from North.</li>
@@ -5453,7 +5511,7 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 <p><img class="shot" src="../img/en/ch06_home.jpg" alt="The Quantities page with works" width="600" height="1252" loading="lazy"><p class="cap">The Quantities page with works</p></p>
 <p><a id="qty-works"></a></p>
 <h2>The works page</h2>
-<p>At the top is the title "Quantities". Under it a ring shows how many works you have, with a line that counts your quantity reports out of 20 (see <a href="#qty-plan">Plan</a>). Then comes the list of works: each shows its kind icon, name, item count and the date of the last measurement.</p>
+<p>At the top is the title "Quantities". Under it a ring shows how many works you have, with a line that counts your free quantity reports (see <a href="#qty-plan">Plan</a>). Then comes the list of works: each shows its kind icon, name, item count and the date of the last measurement.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -5732,7 +5790,7 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 </tbody>
 </table></div>
 <p>Note: an m³ item starts on "Direct quantity". Pick "Volume" before typing the dimensions. The brickwork item in m² starts on "Area"; pick "Room walls". In the item list it is called "Brick"; the ready report calls it "Brickwork".</p>
-<p>&lt;img class="shot" src="../img/en/ch06_line.jpg" alt="A "Room walls" line with the worked example" width="600" height="1252" loading="lazy"&gt;<p class="cap">A "Room walls" line with the worked example</p></p>
+<p><img class="shot" src="../img/en/ch06_line.jpg" alt="A "Room walls" line with the worked example" width="600" height="1252" loading="lazy"><p class="cap">A "Room walls" line with the worked example</p></p>
 <p><a id="qty-photos"></a></p>
 <h3>Item photos</h3>
 <p>The item page has a photos box: "Shoot" (camera) · "Gallery" (several photos at once) · "From the library" (an existing photo, linked, not copied).</p>
@@ -5813,7 +5871,7 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 <li><strong>"Excel"</strong> (quantities report only): asks where to save — on the device · in the Library · "Share". The file has two sheets, summary and details, and the totals are formulas that update by themselves. Saving to the Library needs free room there (the free file limit).</li>
 </ul>
 <p><strong>"Materials list" report:</strong> what is in the store or on site and what is to bring, by last count, with no amounts. Its period is the count up to a date.</p>
-<p>&lt;img class="shot" src="../img/en/ch06_report.jpg" alt="The "Before the report" page" width="600" height="1634" loading="lazy"&gt;<p class="cap">The "Before the report" page</p></p>
+<p><img class="shot" src="../img/en/ch06_report.jpg" alt="The "Before the report" page" width="600" height="1634" loading="lazy"><p class="cap">The "Before the report" page</p></p>
 <p><strong>Common mistakes</strong></p>
 <ul>
 <li>The app says there are no items in the report → add an item and its measurements first.</li>
@@ -5825,7 +5883,7 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 <p><strong><a href="#plans">Plan</a>:</strong> Free · report "Preview" (quantities and materials list): Pro — 3 free tries.</p>
 <ul>
 <li>Typing works, items, measurements, materials and photos is free with no limit.</li>
-<li>The "out of 20" line on the works page counts your saved reports; it is not the plan limit. The real limit in v1.0 is 3 free tries of the "Preview" button.</li>
+<li>Free quantity reports in this version: 3, and one report counts once.</li>
 </ul>
 <p class="up"><a href="#top">↑ Back to top</a></p>
 </section>
@@ -6034,7 +6092,7 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 </tr>
 </tbody>
 </table></div>
-<p>&lt;img class="shot" src="../img/en/ch08_home.jpg" alt="The "My Equipment" page" width="600" height="1252" loading="lazy"&gt;<p class="cap">The "My Equipment" page</p></p>
+<p><img class="shot" src="../img/en/ch08_home.jpg" alt="The "My Equipment" page" width="600" height="1252" loading="lazy"><p class="cap">The "My Equipment" page</p></p>
 <p><a id="equipment-handover"></a></p>
 <h2>Handover</h2>
 <p><strong>What it gives:</strong> a record of who took what and when, and a PDF receipt the receiver signs.</p>
@@ -6985,7 +7043,8 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 <ul>
 <li><strong>"Language":</strong> العربية · English. Everything changes at once.</li>
 <li><strong>"Show tips on long-press":</strong> the tips on buttons, on or off.</li>
-<li>"Tool and command names stay in English (as in AutoCAD) · numbers always 123 with a dot".</li>
+<li>The names of the drawing board's tools and commands are in English, as in AutoCAD, and can be in Arabic when the app language is Arabic: Settings › General › "Drawing board language". Long-press a tool to see its name in the other language. What is inside the drawing and the files does not change.</li>
+<li>"Numbers always 123 with a dot".</li>
 </ul>
 <p><a id="settings-files"></a></p>
 <h2>Files &amp; backup</h2>
@@ -7048,7 +7107,7 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 <li>The app asks: "Restore backup?" — "All projects on this phone are replaced by the backup (N drawings). The current data is kept as a safety copy first."</li>
 <li>Tap "Restore". When it is done: "All projects restored from the backup".</li>
 </ol>
-<p>&lt;img class="shot" src="../img/en/ch14_restore.jpg" alt="The "Restore backup?" question" width="600" height="1252" loading="lazy"&gt;<p class="cap">The "Restore backup?" question</p></p>
+<p><img class="shot" src="../img/en/ch14_restore.jpg" alt="The "Restore backup?" question" width="600" height="1252" loading="lazy"><p class="cap">The "Restore backup?" question</p></p>
 <p><strong>Safety copy:</strong> before the restore the app keeps your current database as a safety copy on the phone. If the restore stops half way, your data comes back as it was: "The restore did not finish — your projects are back as they were" and "Try the backup file again, or check the free space on the phone."</p>
 <p><strong>On a new phone:</strong> the paths of drawings, notes and files are put right for the new phone by themselves.</p>
 <p><a id="backup-plan"></a></p>
@@ -7076,7 +7135,7 @@ Given: four corners (E N) from the plot drawing: 1 (100.000, 200.000) · 2 (130.
 
 <p><strong>What it gives:</strong> light notifications on the phone: a short practice or a tool to try, the question of the day and the law of the day. With them come the due-date reminders of notes and tasks, and calibration reminders. All from the phone itself, offline.</p>
 <p><strong>Where:</strong> Settings → the "Daily tips" card (under the plan card).</p>
-<p>&lt;img class="shot" src="../img/en/ch15_tips_card.jpg" alt="The "Daily tips" card in Settings" width="600" height="256" loading="lazy"&gt;<p class="cap">The "Daily tips" card in Settings</p></p>
+<p><img class="shot" src="../img/en/ch15_tips_card.jpg" alt="The "Daily tips" card in Settings" width="600" height="256" loading="lazy"><p class="cap">The "Daily tips" card in Settings</p></p>
 <p><a id="tips-daily"></a></p>
 <h2>Daily tips</h2>
 <p>They come in turn: <strong>a tip</strong> → <strong>question of the day</strong> → <strong>law of the day</strong> → a tip…</p>

@@ -39,7 +39,7 @@ strong{color:#3a3f45}
 .sg-top a.sg-play{border-color:#1FB5A8;color:#5FD6CB}
 .sg-foot{border-top:1px solid var(--line);margin-top:40px;padding:18px 16px 40px;text-align:center;color:#6E685C;font-size:14px}
 .sg-foot a{color:var(--gold)}
-</style></head><body><header class="sg-top"><div class="in"><b>CAD Survey · الدليل الشامل</b><a href="en/" hreflang="en">English</a><a href="/cad-survey.html">صفحة التطبيق</a><a class="sg-play" id="sg-play" hidden>جرّبه في التطبيق على Google Play</a></div></header><main id="top"><p class="top">CAD Survey v1.0.0 (85) · لقطات المحاكي بلغة «فصحى» · كل رقم في الأمثلة مفحوص بسكربت في checks\</p>
+</style></head><body><header class="sg-top"><div class="in"><b>CAD Survey · الدليل الشامل</b><a href="en/" hreflang="en">English</a><a href="/cad-survey.html">صفحة التطبيق</a><a class="sg-play" id="sg-play" hidden>جرّبه في التطبيق على Google Play</a></div></header><main id="top"><p class="top">CAD Survey v1.1.0 · لقطات المحاكي بلغة «فصحى» · كل رقم في الأمثلة مفحوص بسكربت في checks\</p>
 <nav class="toc"><b>فصول الدليل</b><ol><li><a href="#ch-start">قبل أن تبدأ · Before you start</a></li><li><a href="#ch-home">الرئيسية · Home</a></li><li><a href="#ch-projects">المشاريع · Projects</a></li><li><a href="#ch-drawing">لوحة الرسم · The drawing board</a></li><li><a href="#ch-link">ربط النظامين والخريطة الحية · Link systems & live map</a></li><li><a href="#ch-kit">حقيبة المساح · Surveyor's Kit</a></li><li><a href="#ch-qty">الكميات والمواد · Quantities & Materials</a></li><li><a href="#ch-notes">المفكرة والمهام · Notes & Tasks</a></li><li><a href="#ch-equipment">الأجهزة والمعدات · Instruments & Equipment</a></li><li><a href="#ch-bm">ثوابت المشروع · Project constants</a></li><li><a href="#ch-library">المكتبة · Library</a></li><li><a href="#ch-reports">التقارير · Reports</a></li><li><a href="#ch-train">التدريب والأسئلة والقوانين · Training, quiz and formulas</a></li><li><a href="#ch-settings">الإعدادات · Settings</a></li><li><a href="#ch-backup">النسخ الاحتياطي والاسترجاع · Backup & restore</a></li><li><a href="#ch-tips">التذكيرات اليومية والإشعارات · Daily tips & notifications</a></li><li><a href="#ch-plan">التجربة والتفعيل · Trial & activation</a></li></ol></nav>
 <section class="ch">
 <p><a id="ch-start"></a></p>
@@ -63,7 +63,7 @@ strong{color:#3a3f45}
 <ul>
 <li>عند أول تشغيل يتبع التطبيق لغة الهاتف: هاتف بالعربية ← العربية، وغير ذلك ← English.</li>
 <li>للتغيير: الإعدادات ← «اللغة والأرقام» ← «اللغة». يتغير كل شيء فوراً: الشاشات والرسائل والتلميحات.</li>
-<li><strong>أسماء الأدوات والأوامر تبقى بالإنجليزية</strong> في اللغتين، مثل الأوتوكاد: Polyline · Trim · Survey Center · Slope.</li>
+<li><strong>أسماء أدوات لوحة الرسم وأوامرها بالإنجليزية</strong> كما في AutoCAD: Polyline · Trim · Survey Center · Slope. ويمكن جعلها بالعربية: الإعدادات ← عام ← «لغة لوحة الرسم». اضغط الأداة مطولاً لترى اسمها باللغة الأخرى. ما داخل المخطط والملفات لا يتغير.</li>
 <li><strong>الأرقام دائماً <bdi dir="ltr" class="n">⁦123⁩</bdi> بالنقطة</strong> <bdi dir="ltr" class="n">⁦(<code>1.5</code>)⁩</bdi>⁠، في اللغتين.</li>
 </ul>
 <p>التفاصيل في «<a href="#settings-lang">الإعدادات</a>».</p>
@@ -780,7 +780,7 @@ strong{color:#3a3f45}
 <section class="ch">
 <p><a id="ch-drawing"></a></p>
 <h1>لوحة الرسم · The drawing board</h1>
-<nav class="toc"><b>في هذا الفصل</b><ol><li><a href="#draw-parts">أجزاء الشاشة</a></li><li><a href="#draw-draw">Draw — الرسم</a></li><li><a href="#draw-edit">Edit — التعديل</a></li><li><a href="#draw-annotate">Annotate — الكتابة على المخطط</a></li><li><a href="#draw-measure">Measure — القياس</a></li><li><a href="#draw-pick">Pick — التقاط الإحداثيات</a></li><li><a href="#draw-snaps">السنابات — Object Snap</a></li><li><a href="#draw-cc">Survey Center</a></li><li><a href="#draw-layers">Layers — الليرات</a></li><li><a href="#draw-notes">Notes — الملاحظات على المخطط</a></li><li><a href="#draw-export">Export — ما يخرج من التطبيق</a></li><li><a href="#draw-smart">Smart tools</a></li><li><a href="#draw-gps">GPS على المخطط</a></li><li><a href="#draw-insert">الإدراج</a></li></ol></nav>
+<nav class="toc"><b>في هذا الفصل</b><ol><li><a href="#draw-parts">أجزاء الشاشة</a></li><li><a href="#draw-draw">Draw — الرسم</a></li><li><a href="#draw-edit">Edit — التعديل</a></li><li><a href="#draw-annotate">Annotate — الكتابة على المخطط</a></li><li><a href="#draw-measure">Measure — القياس</a></li><li><a href="#draw-pick">Pick — التقاط الإحداثيات</a></li><li><a href="#draw-snaps">السنابات — Object Snap</a></li><li><a href="#draw-cc">Survey Center</a></li><li><a href="#draw-layers">Layers — الليرات</a></li><li><a href="#draw-notes">Notes — الملاحظات على المخطط</a></li><li><a href="#draw-export">Export — ما يخرج من التطبيق</a></li><li><a href="#draw-smart">Smart tools</a></li><li><a href="#draw-gps">GPS على المخطط</a></li><li><a href="#draw-insert">الإدراج</a></li><li><a href="#draw-bubble">تصغير المخطط إلى فقاعة</a></li></ol></nav>
 
 <p><strong>ما الذي يعطيك:</strong> شاشة واحدة تفتح فيها مخطط DXF أو DWG أو KML أو PDF أو صورة، وترسم وتعدّل وتقيس وتلتقط الإحداثيات وتكتب الأبعاد والملاحظات، ثم تطبع أو تصدّر للجهاز. الأوامر بأسمائها في الأوتوكاد (Line · Trim · Offset …) وتعمل بالإصبع، وكل أمر يقول لك في سطر الأوامر ما الذي ينتظره.</p>
 <p><strong>مكانه:</strong> الرئيسية ← مشروع ← انقر مخططاً (أو «رسم سريع» من الشريط السفلي للرئيسية). فتح الملفات وإنشاء المخطط في فصل <a href="#ch-projects">المشاريع</a>.</p>
@@ -1010,6 +1010,27 @@ strong{color:#3a3f45}
 <p><a id="draw-numbering"></a></p>
 <h3>Numbering — ترقيم النقاط</h3>
 <p>ورقة «ترقيم النقاط»: «البادئة» (مثل P) · نوع الاسم: «رقم فقط» · «خاصة» · «بدون اسم» («علامة فقط مثل POINT في الأوتوكاد») · «البداية» و«خطوة» · «أكمل من الأخير» أو «من البداية» · «السماح بالتكرار» («خطوة <bdi dir="ltr" class="n">⁦0⁩</bdi> = الاسم نفسه كل مرة»). الأسماء الموجودة في المخطط تُتخطّى. تفتح أيضاً من زر # بجانب Point.</p>
+<p><strong><a href="#plans">الخطة</a>:</strong> مجانية.</p>
+<p><a id="draw-hatch"></a></p>
+<h3>Hatch — الهاتش</h3>
+<ol>
+<li>Draw ← Hatch، وانقر داخل المساحة المغلقة. أو حدد الأشكال المغلقة أولاً ثم افتح الأداة.</li>
+<li>الأشكال المغلقة في الداخل تصبح فتحات بلا هاتش.</li>
+<li>من الحلقة: النقشة والمقياس والزاوية والشفافية واللون.</li>
+<li>إذا كانت الحدود مفتوحة تظهر دوائر حمراء على الفتحات بقياسها، ومعها زر «أغلقها». الفتحة الأكبر من متر ارسم خطاً مكانها.</li>
+<li>✓ يحفظ. وللتعديل لاحقاً انقر الهاتش نقرتين.</li>
+</ol>
+<p>يُحفظ هاتشاً حقيقياً يفتح في AutoCAD بنقشته ومقياسه وزاويته. وإظهاره أو إخفاؤه من Survey Center.</p>
+<p><strong><a href="#plans">الخطة</a>:</strong> مجانية.</p>
+<p><a id="quick-ring"></a></p>
+<h3>الحلقة السريعة · Quick ring</h3>
+<p>انقر أي عنصر نقرتين فتظهر حلقة بأدواته: السماكة واللون ونوع الخط والطبقة للخطوط، والارتفاع والخط للنصوص، والسهم والمنازل للأبعاد، والشكل والحجم للنقاط.</p>
+<ul>
+<li>اسحب القرص، أو استعمل + و−، أو انقر الرقم لتكتبه.</li>
+<li>✓ يحفظ و ✕ يلغي.</li>
+<li>التغيير يخص المحدد فقط. و«الكل» يطبّقه على كل العناصر من نفس النوع.</li>
+<li>حدد عدة عناصر من نفس النوع، فتكون لها حلقة واحدة وتراجع واحد.</li>
+</ul>
 <p><strong><a href="#plans">الخطة</a>:</strong> مجانية.</p>
 <p><a id="draw-edit"></a></p>
 <h2>Edit — التعديل</h2>
@@ -1248,12 +1269,13 @@ strong{color:#3a3f45}
 </tbody>
 </table></div>
 <p>خيار <strong>All edges</strong> في Aligned و Object يضع أبعاد كل أضلاع الشكل مرة واحدة («Smart dims · انقر للإضافة / الإزالة»).</p>
+<p>خانات الإحداثيات تكون مخفية، والمربع الصغير <code>X Y</code> (أو <code>E N</code>) في سطر الأوامر يظهرها.</p>
 <p><img class="shot" src="img/ar/ch03_dims.jpg" alt="بُعد Aligned جديد على ضلع قطعة" width="600" height="1252" loading="lazy"><p class="cap">بُعد Aligned جديد على ضلع قطعة</p></p>
 <p><strong><a href="#plans">الخطة</a>:</strong> Pro — <bdi dir="ltr" class="n">⁦4⁩</bdi> مرات مجاناً (مرة لكل أمر بُعد تبدؤه؛ الأبعاد السبعة تشترك في العدد نفسه).</p>
 <p><a id="draw-text"></a></p>
 <h3>Text · Multileader · Coord leader</h3>
 <ul>
-<li><strong>Text:</strong> «Text · انقر مكان النص» ثم اكتب و ✓.</li>
+<li><strong>Text:</strong> انقر المكان واكتب على المخطط نفسه، بالعربي أو الإنجليزي أو الاثنين معاً. Enter = سطر جديد، و ✓ تحفظه. نقرتان على أي نص تفتحه للتعديل في مكانه. ومن الحلقة: الارتفاع والدوران واللون والخط والمحاذاة، وخلفية تحجب ما تحته. النص العربي يفتح في AutoCAD بحروفه واتجاهه الصحيح.</li>
 <li><strong>Multileader:</strong> «Multileader · انقر النقطة (السهم)» ← «انقر مكان النص» واكتبه.</li>
 <li><strong>Coord leader:</strong> سهم يكتب إحداثيات النقطة: «Leader · انقر النقطة (الرأس)» ← «انقر مكان النص». في شريطه: Pick (نقطة) أو Select («انقر نقطة أو عنصراً»)، وما يُكتب: Pt No. · E · N (أو X · Y) · Z، وحجم Text و Leader، و«ثابت» (Fixed).</li>
 </ul>
@@ -1620,6 +1642,12 @@ strong{color:#3a3f45}
 <p><strong><a href="#plans">الخطة</a>:</strong> مجانية.</p>
 <p><a id="draw-files"></a></p>
 <h3>DXF · KML</h3>
+<p><strong>DXF:</strong> خياران:</p>
+<ul>
+<li>«المخطط كامل»: كل ما في المخطط، الرسم والأبعاد والنصوص والهاتش والبلوكات والطبقات. يحتاج مخططاً محفوظاً في مشروع.</li>
+<li>«نقاط وخطوط فقط»: ملف خفيف بالنقاط وأسمائها، بلا أبعاد ولا أسهم.</li>
+</ul>
+<p>يخرج ملف جديد دائماً، والملف الأصلي لا يتغير.</p>
 <p>يفتحان صفحة «تصدير النقاط» لكل ما يظهر في المخطط: Formats (Name E N Z · E N Z · Name N E Z · Name Lat Long Z) · Format: TXT · CSV · Excel · الأعمدة (اسحب لترتيبها) · Decimals · «سطر العناوين» · Separator · «المعاينة» · Drawing: KML · DXF، ثم «حفظ» («حفظ في الجهاز» أو «حفظ في المكتبة») أو «مشاركة». «احفظها كصيغتي» يحفظ الاختيار ليفتح جاهزاً في المرة التالية. KML في مشروع Local يحتاج <a href="#ch-link">ربط النظامين</a>. الأسماء المكررة تظهر في بطاقة مع زر «ميّزها» (يضيف ‎<bdi dir="ltr" class="n">⁦-2 /⁩</bdi> ‎<bdi dir="ltr" class="n">⁦-3⁩</bdi>⁠).</p>
 <p><img class="shot" src="img/ar/ch03_export_points.jpg" alt="صفحة «تصدير النقاط»" width="600" height="1252" loading="lazy"><p class="cap">صفحة «تصدير النقاط»</p></p>
 <p><strong><a href="#plans">الخطة</a>:</strong> مجانية لـ TXT و CSV · Excel و KML و DXF: Pro — <bdi dir="ltr" class="n">⁦4⁩</bdi> مرات مجاناً لكل صيغة.</p>
@@ -1682,6 +1710,11 @@ strong{color:#3a3f45}
 <td>Chainage</td>
 <td>«نقاط كل عدة أمتار على خط · يمين ويسار · KP»</td>
 <td>«انقر الخط أو البولي لاين» ← «كل كم متراً · البداية · الإزاحة». يبدأ من أول نقطة رُسم بها الخط، و ⇄ يعكسه</td>
+</tr>
+<tr>
+<td>Match</td>
+<td>«نسخ الخصائص من عنصر إلى غيره»</td>
+<td>«انقر العنصر المصدر» ← انقر العناصر، أو اضغط مطولاً واسحب نافذة ← ✓. من نفس النوع تُنسخ كل الخصائص، ومن نوع آخر اللون والطبقة ونوع الخط والسماكة فقط</td>
 </tr>
 </tbody>
 </table></div>
@@ -1788,6 +1821,16 @@ strong{color:#3a3f45}
 </tbody>
 </table></div>
 <p><strong><a href="#plans">الخطة</a>:</strong> حسب كل طريقة في مكانها.</p>
+<p><a id="draw-bubble"></a></p>
+<h2>تصغير المخطط إلى فقاعة</h2>
+<ol>
+<li>اضغط زر الرجوع مطولاً، أو اختر «تصغير» عند الخروج من المخطط.</li>
+<li>استعمل باقي التطبيق، أو افتح مخططاً ثانياً. الفقاعة تبقى ظاهرة.</li>
+<li>انقرها لترجع إلى نفس المكان والتكبير والأداة.</li>
+<li>لإغلاقها اسحبها إلى ✕. وإذا كانت فيها تغييرات يسألك عن الحفظ أولاً.</li>
+</ol>
+<p>المكتبة تُفتح أيضاً من داخل المخطط: Survey Center ← Library.</p>
+<p><strong><a href="#plans">الخطة</a>:</strong> مجانية.</p>
 <p class="up"><a href="#top">↑ إلى أعلى الصفحة</a></p>
 </section>
 <section class="ch">
@@ -2137,10 +2180,6 @@ strong{color:#3a3f45}
 <td>أداة من أدوات Pro — انظر سطر <strong>الخطة</strong> لكل أداة</td>
 </tr>
 <tr>
-<td><span class="tag">قريباً</span> (رمادي)</td>
-<td>أداة لم تصدر بعد؛ النقر يعرض بطاقة بما ستقدمه</td>
-</tr>
-<tr>
 <td>زر «الحاسبة» ƒx أعلى الصفحة</td>
 <td>الحاسبة العلمية</td>
 </tr>
@@ -2234,7 +2273,7 @@ strong{color:#3a3f45}
 <li><a href="#coordCalc">الإحداثيات والزوايا</a> — Coordinates · Bearing · Traverse · Link traverse · Intersection</li>
 <li><a href="#twoFace">الثيودولايت والارتفاعات</a> — Two-face angles · Height</li>
 <li><a href="#hcurve">المنحنيات</a> — Horizontal curve · Vertical curve</li>
-<li><a href="#cutfill">المساحات والحجوم</a> — Cut / Fill · Area · Subdivide · Contours · Stockpile (قريباً)</li>
+<li><a href="#cutfill">المساحات والحجوم</a> — Cut / Fill · Area · Subdivide · Contours · Stockpile · Surfaces · Layers</li>
 <li><a href="#slope">القياسات والتصحيحات</a> — Slope · Units &amp; scale · Tape corrections · Curvature &amp; refraction · Stadia &amp; EDM · Compass</li>
 <li><a href="#pipe">البنى التحتية</a> — Pipe · Road section · Chainage</li>
 <li><a href="#totalStation">الأجهزة وأدوات الرسم</a> — Total Station · GPS Draw · Mini CAD · Data Converter</li>
@@ -3786,7 +3825,7 @@ strong{color:#3a3f45}
 <p><strong><a href="#plans">الخطة</a>:</strong> مجانية · تقرير PDF: مرتان مجاناً ثم Pro.</p>
 <p><a id="ch-kit-s9"></a></p>
 <h2>المساحات والحجوم</h2>
-<p>أدوات هذا القسم بالترتيب كما في حقيبة المساح: Cut / Fill · Area · Subdivide · Contours، وبعدها بطاقتان رماديتان «قريباً»: Stockpile و Surfaces.</p>
+<p>أدوات هذا القسم بالترتيب كما في حقيبة المساح: Cut / Fill · Area · Subdivide · Contours. وأدوات الحجوم Stockpile و Surfaces و Layers في الرئيسية ← الكميات والمواد، وشرحها في آخر هذا القسم.</p>
 <p><a id="cutfill"></a></p>
 <h3>Cut / Fill · الحفر والدفن  ·  <span class="tag">مجانية</span></h3>
 <p><strong>ما الذي تعطيك:</strong> كميات الحفر والدفن من المقاطع أو الشبكة أو منطقة التسوية.</p>
@@ -4179,23 +4218,42 @@ strong{color:#3a3f45}
 </ul>
 <p><strong><a href="#plans">الخطة</a>:</strong> Pro — مرتان مجاناً ثم عرض فقط · تقرير PDF: مرتان مجاناً ثم Pro.</p>
 <p><a id="stockpile"></a></p>
-<h3>Stockpile · حجوم الستاكات  ·  <span class="tag">قريباً</span></h3>
-<p><img class="shot" src="img/ar/kit_stockpile_1.jpg" alt="بطاقة Stockpile «قريباً»" width="600" height="1252" loading="lazy"><p class="cap">بطاقة Stockpile «قريباً»</p></p>
-<p><strong>الحالة في الإصدار <bdi dir="ltr" class="n">⁦1.0.0⁩</bdi>⁠:</strong> بطاقة رمادية عليها «قريباً» ولا تفتح. النقر عليها يعرض بطاقة صغيرة تشرح ما ستفعله الأداة، وفي آخرها «أداة Pro · تصدر مع التحديثات القادمة». لا يوجد موعد محدد.</p>
-<p><strong>ما تقوله بطاقة «قريباً»</strong></p>
-<ul>
-<li>تحسب حجم الستاك من نقاط المسح: من ملف أو «نقاطي» أو بإدخالها يدوياً، وتتحدد حدود الستاك تلقائياً.</li>
-<li>القاعدة منسوب ثابت أو الأرض الطبيعية، والحساب بالمثلثات (TIN) مع فحص بالشبكة.</li>
-<li>النتيجة: الحجم m³ · المساحة m² · أعلى ارتفاع · عدد القلابات، مع سكيتش ملون ومقاطع وتقرير PDF.</li>
-</ul>
-<p><strong>Surfaces · الأسطح</strong> — بطاقة «قريباً» ثانية بنفس الطريقة. تقول بطاقتها إنها ستقارن الأرض الطبيعية بالتصميم (منسوب تصميمي واحد، أو أركان بمناسيبها، أو ملف نقاط تصميمي)، وتعطي حفر · دفن · الصافي m³ مع خريطة ملونة ومقاطع واقتراح منسوب الموازنة وتقرير PDF.</p>
-<p><strong>ما يمكن استعماله اليوم</strong></p>
-<ul>
-<li>لستاك على أرض مستوية بمنسوب معروف: <a href="#cutfill">Cut / Fill</a> بطريقة «شبكة مناسيب». اكتب مناسيب سطح الستاك على شبكة مربعات، واكتب منسوب القاعدة في «منسوب التصميم». كل ما فوق القاعدة يظهر في Cut V.</li>
-<li>للحجم من مقاطع عرضية على طول الستاك: <a href="#cutfill">Cut / Fill</a> بطريقة «مقاطع عرضية» (اكتب مساحة كل مقطع في خانة Cut).</li>
-<li>لرسم شكل الستاك من نقاط المسح: <a href="#contours">Contours</a>.</li>
-</ul>
-<p><strong><a href="#plans">الخطة</a>:</strong> قريباً — لم تصدر في <bdi dir="ltr" class="n">⁦v1.0⁩</bdi>⁠.</p>
+<h3>Stockpile · حجوم الستاكات  ·  <span class="tag">Pro</span></h3>
+<p><strong>ما الذي يعطيك:</strong> حجم الستاك من نقاط المسح، مع حكم على كفاية المسح.</p>
+<p><strong>مكانه:</strong> الرئيسية ← الكميات والمواد ← Stockpile.</p>
+<ol>
+<li>أدخل النقاط: ملف، أو لصق، أو «نقاطي». إذا كان في الملف أكثر من ستاك ينقسم وحده.</li>
+<li>راجع حدود الستاك على المسقط.</li>
+<li>اختر القاعدة، ثم اقرأ الحجم والمساحة وأعلى ارتفاع.</li>
+<li>اعرض المسقط والـ <bdi dir="ltr" class="n">⁦3D⁩</bdi> والمقاطع، ثم أخرج التقرير PDF أو Excel.</li>
+</ol>
+<p>الكثافة اختيارية: افتحها فقط إذا أردت الوزن وعدد القلابات.</p>
+<p><strong><a href="#plans">الخطة</a>:</strong> Pro — مرتان كاملتان مجاناً، ثم عرض فقط على أعمالك المحفوظة · تقرير الكميات: <bdi dir="ltr" class="n">⁦3⁩</bdi> مرات مجاناً ثم Pro.</p>
+<p><a id="surfaces"></a></p>
+<h3>Surfaces · الحفر والدفن بين سطحين  ·  <span class="tag">Pro</span></h3>
+<p><strong>ما الذي يعطيك:</strong> حجم الحفر والدفن بين الأرض والتصميم، أو بين مسح قبل ومسح بعد.</p>
+<p><strong>مكانه:</strong> الرئيسية ← الكميات والمواد ← Surfaces.</p>
+<ol>
+<li><strong>الأرض:</strong> ملف CSV أو TXT أو XLSX أو DXF أو GSI أو LandXML، أو لصق، أو «نقاطي»، أو من الميزانية الشبكية والكنتور. نقاط GPS الهاتف لا تدخل الحساب.</li>
+<li><strong>التصميم:</strong> منسوب واحد، أو ميل باتجاه أو باتجاهين، أو <bdi dir="ltr" class="n">⁦3⁩</bdi> نقاط، أو خطوط <bdi dir="ltr" class="n">⁦3D⁩</bdi>⁠، أو مسح ثانٍ «بعد»، أو ملف تصميم، أو حفرة كما هي.</li>
+<li><strong>الميول:</strong> ‎<bdi dir="ltr" class="n">⁦1:N⁩</bdi> للحفر والدفن حتى تلتقي بالأرض. ومنطقة العمل تلقائية أو ترسمها.</li>
+<li><strong>النتائج:</strong> حفر ودفن والصافي، ومنسوب التوازن، وجدول «ماذا لو تغيّر المنسوب؟»، والمسقط والـ <bdi dir="ltr" class="n">⁦3D⁩</bdi> والمقاطع، وتقرير PDF أو Excel.</li>
+</ol>
+<p><strong>مثال محلول (موجود في الأداة):</strong> موقع <bdi dir="ltr" class="n">⁦100 × 50⁩</bdi> م ومنسوب التصميم <bdi dir="ltr" class="n">⁦11.000⁩</bdi> ← حفر <bdi dir="ltr" class="n">⁦1,250⁩</bdi> م³ ودفن <bdi dir="ltr" class="n">⁦1,250⁩</bdi> م³.</p>
+<p>الأحمر حفر والأخضر دفن. والرمادي مكان بلا مسح أو بلا تصميم، ولا يُحسب.</p>
+<p><strong><a href="#plans">الخطة</a>:</strong> Pro — مرتان كاملتان مجاناً، ثم عرض فقط على أعمالك المحفوظة · تقرير الكميات: <bdi dir="ltr" class="n">⁦3⁩</bdi> مرات مجاناً ثم Pro.</p>
+<p><a id="fill-layers"></a></p>
+<h3>Layers · طبقات الدفن  ·  <span class="tag">Pro</span></h3>
+<p><strong>ما الذي يعطيك:</strong> مساحة كل طبقة دفن وحجمها وسماكتها، والباقي إلى التصميم.</p>
+<p><strong>مكانه:</strong> الرئيسية ← الكميات والمواد ← Layers. (هي غير نافذة طبقات المخطط في لوحة الرسم.)</p>
+<ol>
+<li>أضف مسح الأرض الطبيعية، ثم مسح كل طبقة. تترتب حسب التاريخ، والمقبض يغيّر الترتيب.</li>
+<li>التصميم اختياري: منسوب تكتبه، أو تصميم عمل محفوظ في Surfaces. مع الأرض والتصميم فقط تظهر خطة الطبقات قبل بدء العمل.</li>
+<li>السماكة المطلوبة تبدأ <bdi dir="ltr" class="n">⁦20 ± 5⁩</bdi> سم. انقر الرقم لتغييره، ولكل طبقة سماكتها إن أردت.</li>
+<li>اقرأ بطاقة كل طبقة، وخريطة السماكة، والمقاطع، ثم أخرج التقرير PDF أو Excel.</li>
+</ol>
+<p><strong>أخطاء شائعة:</strong> مجموع الدفن هو آخر سطح ناقص الأرض، وليس جمع الطبقات واحدة واحدة.</p>
+<p><strong><a href="#plans">الخطة</a>:</strong> Pro — مرتان كاملتان مجاناً، ثم عرض فقط على أعمالك المحفوظة · تقرير الكميات: <bdi dir="ltr" class="n">⁦3⁩</bdi> مرات مجاناً ثم Pro.</p>
 <p><a id="ch-kit-s10"></a></p>
 <h2>القياسات والتصحيحات</h2>
 <p>ست أدوات للقياس اليومي وتصحيحه، وكلها مجانية: Slope · Units &amp; scale · Tape corrections · Curvature &amp; refraction · Stadia &amp; EDM · Compass. البوصلة ليس فيها مثال محلول ولا امتحان لأنها تقرأ حساس الهاتف.</p>
@@ -5453,7 +5511,7 @@ strong{color:#3a3f45}
 <p><img class="shot" src="img/ar/ch06_home.jpg" alt="صفحة الكميات وفيها الأعمال" width="600" height="1252" loading="lazy"><p class="cap">صفحة الكميات وفيها الأعمال</p></p>
 <p><a id="qty-works"></a></p>
 <h2>صفحة الأعمال</h2>
-<p>أعلى الصفحة العنوان Quantities وتحته «الكميات». تحته حلقة فيها عدد أعمالك، وسطر «تقارير الكميات: N من <bdi dir="ltr" class="n">⁦20⁩</bdi> · مجاناً» (انظر <a href="#qty-plan">الخطة</a>). ثم قائمة الأعمال: لكل عمل أيقونة نوعه، واسمه، وعدد بنوده، وتاريخ آخر قياس.</p>
+<p>أعلى الصفحة العنوان Quantities وتحته «الكميات». تحته حلقة فيها عدد أعمالك، وسطر يعدّ تقارير الكميات المجانية (انظر <a href="#qty-plan">الخطة</a>). ثم قائمة الأعمال: لكل عمل أيقونة نوعه، واسمه، وعدد بنوده، وتاريخ آخر قياس.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -5825,7 +5883,7 @@ strong{color:#3a3f45}
 <p><strong><a href="#plans">الخطة</a>:</strong> مجانية · «معاينة» التقرير (الكميات وقائمة المواد): Pro — <bdi dir="ltr" class="n">⁦3⁩</bdi> مرات مجاناً.</p>
 <ul>
 <li>إدخال الأعمال والبنود والقياسات والمواد والصور مجاني بلا حد.</li>
-<li>سطر «تقارير الكميات: N من <bdi dir="ltr" class="n">⁦20⁩</bdi> · مجاناً» في صفحة الأعمال عدّاد لتقاريرك المحفوظة، وليس حد الخطة. الحد الفعلي في <bdi dir="ltr" class="n">⁦v1.0⁩</bdi> هو <bdi dir="ltr" class="n">⁦3⁩</bdi> محاولات مجانية لزر «معاينة».</li>
+<li>تقارير الكميات المجانية في هذا الإصدار <bdi dir="ltr" class="n">⁦3⁩</bdi>⁠، والتقرير الواحد يُحسب مرة واحدة.</li>
 </ul>
 <p class="up"><a href="#top">↑ إلى أعلى الصفحة</a></p>
 </section>
@@ -6984,7 +7042,8 @@ strong{color:#3a3f45}
 <ul>
 <li><strong>«اللغة»:</strong> العربية · English. يتغير كل شيء فوراً.</li>
 <li><strong>«تلميح عند الضغط المطوّل»:</strong> تشغيل / إطفاء التلميحات على الأزرار.</li>
-<li>«أسماء الأدوات والأوامر تبقى بالإنجليزية مثل الأوتوكاد · الأرقام دائماً <bdi dir="ltr" class="n">⁦123⁩</bdi> بالنقطة».</li>
+<li>أسماء أدوات لوحة الرسم وأوامرها بالإنجليزية كما في AutoCAD، ويمكن جعلها بالعربية: الإعدادات ← عام ← «لغة لوحة الرسم». اضغط الأداة مطولاً لترى اسمها باللغة الأخرى. ما داخل المخطط والملفات لا يتغير.</li>
+<li>«الأرقام دائماً <bdi dir="ltr" class="n">⁦123⁩</bdi> بالنقطة».</li>
 </ul>
 <p><a id="settings-files"></a></p>
 <h2>الملفات والنسخ الاحتياطي · Files &amp; backup</h2>
