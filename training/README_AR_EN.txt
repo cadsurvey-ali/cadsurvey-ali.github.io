@@ -1,12 +1,12 @@
 ﻿CAD & SURVEY Tools - Training pack / حزمة التدريب
-By Eng. Ali - CAD & SURVEY (Rumaila, Basra)  ·  version 2.4
+By Eng. Ali - CAD & SURVEY (Basra)  ·  version 2.7
 ========================================================================
 
 [عربي]
-تحتوي هذه الحزمة على تمرين لكل أداة من أدوات الشريط CAD & SURVEY، بالترتيب نفسه الموجود في الشريط.
+تحتوي هذه الحزمة على تمرين لكل أداة من أدوات الشريط CAD & SURVEY، مرقّمة من 01 إلى 30.
 في كل مجلد: ملفات بيانات التمرين (CSV / TXT / XLSX / GSI ...) ورسم البداية بصيغة DXF (والسكربت SCR للرسم نفسه).
-الدليل بثلاث نسخ: العربية الفصحى، واللهجة العراقية، والإنجليزية:
-   CAD_SURVEY_Training_MSA.pdf   CAD_SURVEY_Training_IQ.pdf   CAD_SURVEY_Training_EN.pdf
+الدليل بنسختين: العربية الفصحى والإنجليزية:
+   CAD_SURVEY_Training_MSA.pdf   CAD_SURVEY_Training_EN.pdf
 كيف تبدأ:
   1) انسخ مجلد Training كاملاً إلى مجلد خاص بك (مثل Documents).
   2) افتح index.html أو ملف PDF بلغتك، وابدأ بصفحة "ابدأ من هنا".
@@ -16,9 +16,9 @@ By Eng. Ali - CAD & SURVEY (Rumaila, Basra)  ·  version 2.4
 الوحدات بالمتر، والإحداثيات UTM النطاق 38 شمالاً (WGS 84) ما لم يُذكر نظام محلي.
 
 [English]
-One exercise for every tool of the CAD & SURVEY ribbon, in the order of the ribbon.
+One exercise for every tool of the CAD & SURVEY ribbon, numbered 01 to 30.
 Each folder holds the exercise data (CSV / TXT / XLSX / GSI ...) and the starting drawing as DXF (plus the same drawing as an AutoCAD script, .scr).
-The guide comes in three languages: Modern Standard Arabic (MSA), Iraqi Arabic (IQ) and English (EN) - the three PDF files above.
+The guide comes in two languages: Modern Standard Arabic (MSA) and English (EN) - the two PDF files named above.
 How to start:
   1) Copy the whole Training folder to a folder of yours (e.g. Documents).
   2) Open index.html or the PDF in your language and read "Start here".
@@ -59,7 +59,7 @@ Folders / المجلدات
                - GEOUTM_start.scr
                - GEOUTM_utm_to_geo.csv
 05_SREPORT/  Anchor bolts design against field, benchmark level check
-             البراغي المثبتة: التصميم مقابل الحقل، وفحص مناسيب الروبيرات
+             الانكر بولت: التصميم مقابل الحقل، وفحص مناسيب البنش مارك
                - SREPORT_BM_LevelRun_fieldbook.csv
                - SREPORT_BM_Level_known.csv
                - SREPORT_BM_Level_measured.csv
@@ -94,13 +94,9 @@ Folders / المجلدات
              ترقيم أعمدة سياج كل 25 م وأرقام القطع وإعادة الترقيم
                - ANUM_start.dxf
                - ANUM_start.scr
-11_CVOL/     A stockpile of known shape and a platform on flat ground
-             تشوين شكله معلوم ومنصة على أرض مستوية
-               - CVOL_Grading_NGL_flat_10m.csv
-               - CVOL_Grading_platform_outline.csv
+11_CVOL/     A stockpile of known shape
+             ستاك شكله معلوم
                - CVOL_Stockpile_ST01_frustum.csv
-               - CVOL_grading_start.dxf
-               - CVOL_grading_start.scr
                - CVOL_stockpile_start.dxf
                - CVOL_stockpile_start.scr
 12_CPROF/    Road and pipeline profiles: a level typo, vertical curves, crossings and clearance, sheets
@@ -172,7 +168,56 @@ Folders / المجلدات
                - CSCOORD_ready.dxf
                - CSCOORD_start.dxf
                - CSCOORD_start.scr
-guide/       the HTML pages of the guide (msa, iq, en) / صفحات الدليل بصيغة HTML
+guide/       the HTML pages of the guide (msa, en) / صفحات الدليل بصيغة HTML
 
 The PDFs are made from guide/ with:  python tools/make_training_pdf.py
 CAD & SURVEY | Eng. Ali - YouTube @Eng.alicadsurvey
+
+23_CCONT  -  Contours / خطوط الكنتور (PRO)
+   CCONT_site_points.csv              99 survey points (Point, E, N, Z, Code): one level missing (0.000) and one real manhole pit
+   CCONT_start.dxf                    starting drawing: the 99 survey points (POINT with Z), the pump house (closed polyline) and the access road
+   CCONT_start.scr                    the same drawing as an AutoCAD script (SCRIPT command) - use it only if the DXF does not open
+   CCONT_EXPECTED.csv                 what you should see at each stage (the answers)
+
+16_CPOINTS (2.6)
+   CPOINTS_csv_station_first.csv      the 30 points with the instrument station STN1 first (the far point mark, Leave out)
+
+24_CCONVERT  -  Data Converter / محوّل البيانات
+   CCONVERT_EXPECTED.csv
+   CCONVERT_road_axis.csv
+   CCONVERT_yard.gsi
+   CCONVERT_yard.sdr
+   CCONVERT_yard_crewA.csv
+   CCONVERT_yard_crewB_NE.csv
+
+25_CQMAP  -  Quick Map / الخريطة السريعة
+   CQMAP_EXPECTED.csv
+   CQMAP_pad_UTM38N.csv
+   CQMAP_pad_local.csv
+
+26_EARTHWORK  -  Earthwork, Surfaces / السطوح والتسوية (PRO)
+   EARTH_EXPECTED.csv
+   EARTH_ground_survey.csv
+   EARTH_pit.dxf
+   EARTH_start.dxf
+
+27_LONG_SITE  -  A long narrow site, Surfaces / موقع طويل ضيّق (PRO)
+   LONG_EXPECTED.csv
+   LONG_after.csv
+   LONG_before.csv
+   LONG_start.dxf
+
+28_CROSS_SECTIONS  -  Cross sections of a road / المقاطع العرضية لطريق (PRO)
+   XSEC_EXPECTED.csv
+   XSEC_after.csv
+   XSEC_before.csv
+   XSEC_start.dxf
+
+29_BUILDING_ELEVATION  -  Elevations of a house / واجهات بيت (PRO)
+   FACADE_house.csv
+   FACADE_house.dxf
+   FACADE_house_EXPECTED.csv
+   FACADE_house_FACADES.csv
+
+30_ARABIC_TEXT  -  Arabic in a plan / العربية في مخطط
+   ARABIC_start.dxf
