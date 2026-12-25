@@ -7,9 +7,9 @@
   function t(k) { return window.CS_TR ? CS_TR('sup.' + k) : k; }
   function track(n, p) { if (window.CS_TRACK) CS_TRACK(n, p); }
   function el(tag, cls, txt) { var e = D.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-  var LINKS = { 'guide/install.html': 'guide/install.html', 'guide/': 'guide/index.html', 'training.html': 'training.html', 'pricing.html': 'pricing.html' };
+  var LINKS = { 'guide/install.html': 'guide/install.html', 'guide/': 'guide/index.html', 'training.html': 'training.html', 'lessons.html': 'lessons.html', 'pricing.html': 'pricing.html' };
   function rich(text) { // turns known site paths into links, everything else stays plain text
-    var f = D.createDocumentFragment(), re = /(guide\/install\.html|guide\/|training\.html|pricing\.html)/g, last = 0, m;
+    var f = D.createDocumentFragment(), re = /(guide\/install\.html|guide\/|training\.html|lessons\.html|pricing\.html)/g, last = 0, m;
     while ((m = re.exec(text))) { f.appendChild(D.createTextNode(text.slice(last, m.index))); var a = el('a', null, '→ ' + m[1].replace('.html', '').replace('guide/', 'guide')); a.href = LINKS[m[1]]; f.appendChild(a); last = re.lastIndex; }
     f.appendChild(D.createTextNode(text.slice(last))); return f;
   }
