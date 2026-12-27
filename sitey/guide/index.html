@@ -38,7 +38,8 @@ ol,ul{padding-inline-start:24px}li{margin:4px 0}
 hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.92em}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:6px 10px}
-.shotf{margin:16px auto;text-align:center}
+.shotf{margin:16px auto;text-align:center;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.shot.wide{width:min(620px,92vw)!important;border-radius:16px}
 .shot{width:min(260px,70vw);height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.14);background:#000}
 .toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:16px 0 8px}
 .toc a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
@@ -62,22 +63,20 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
 </head>
 <body>
 <header class="top"><div class="in"><a class="brand" href="/sitey/guide/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#1FB5A8"/><path d="M19 12h20l9 9v31a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z" fill="#FBFAF7"/><path d="M39 12v9h9" fill="#D7E9E6"/><rect x="21" y="29" width="22" height="13" rx="2" fill="#BFE6E1"/><path d="M22 41l6-6 4 4 3-3 7 5z" fill="#1FB5A8"/><path d="M21 22h14M21 25.5h10M21 46h22M21 49.5h16" stroke="#8A97A0" stroke-width="1.8" stroke-linecap="round"/><circle cx="48" cy="50" r="9" fill="#1A1E23"/><text x="48" y="53.6" text-anchor="middle" font-family="Readex Pro,Arial" font-weight="700" font-size="10" fill="#F3C969">CS</text></svg><span>Sitey · سايتي<small>دليل التطبيق</small></span></a><nav class="lang" aria-label="Language"><span>عربي</span><a href="/sitey/guide/en/" lang="en">EN</a></nav></div>
-<nav class="subnav" aria-label="Sitey"><a href="/sitey/guide/" aria-current="page">الدليل</a><a href="/sitey/faq/">أسئلة شائعة</a><a href="/sitey/testers/">المختبرون</a><a href="/sitey/privacy.html">الخصوصية</a></nav></header>
+<nav class="subnav" aria-label="Sitey"><a href="/sitey/guide/" aria-current="page">الدليل</a><a href="/sitey/faq/">أسئلة شائعة</a><a href="/sitey/privacy.html">الخصوصية</a></nav></header>
 <main class="doc"><h1>دليل سايتي · <bdi dir="ltr" class=nw>Sitey</bdi></h1><div class="pdfs"><a class="btn g" href="/sitey/Sitey_Guide_AR.pdf" target="_blank" rel="noopener">حمّل الدليل PDF · عربي</a><a class="btn o" href="/sitey/Sitey_Guide_EN.pdf" target="_blank" rel="noopener">PDF · English</a></div>
-<p>سايتي تطبيق أندرويد لمهندس الموقع: تصوّر عملك في الموقع، فيرتّبه التطبيق حسب المناطق والأنشطة، ويُخرج تقرير اليوم <bdi dir="ltr" class=nw>PDF</bdi> من هاتفك في دقائق.
+<p>سايتي تطبيق لمهندس الموقع على أندرويد وآيفون وآيباد: تصوّر عملك في الموقع، فيرتّبه التطبيق حسب المناطق والأنشطة، ويُخرج تقرير اليوم <bdi dir="ltr" class=nw>PDF</bdi> من هاتفك في دقائق.
 كل عملك يبقى في هاتفك: لا حساب ولا تسجيل دخول.</p>
 <blockquote>
-<p><strong>الاختبار المغلق على <bdi dir="ltr" class=nw>Google Play</bdi>:</strong> يصلك من المطوّر رمز تجربة واحد. بعد إدخاله تُفتح كل الميزات طوال مدة الاختبار.</p>
+<p><strong>متوفر على:</strong> <bdi dir="ltr" class=nw>App Store</bdi> لأجهزة <bdi dir="ltr" class=nw>iPhone</bdi> و<bdi dir="ltr" class=nw>iPad</bdi>، و<bdi dir="ltr" class=nw>Google Play</bdi> لأجهزة أندرويد. تثبّته وتبدأ فوراً.</p>
 </blockquote>
 <nav class="toc" aria-label="Chapters"><a href="#ch1"><b dir="ltr">1</b><span>البداية</span></a><a href="#ch2"><b dir="ltr">2</b><span>المشاريع والمناطق</span></a><a href="#ch3"><b dir="ltr">3</b><span>الكاميرا والصور</span></a><a href="#ch4"><b dir="ltr">4</b><span>الأعمال والتقدّم</span></a><a href="#ch5"><b dir="ltr">5</b><span>تقرير اليوم</span></a><a href="#ch6"><b dir="ltr">6</b><span>التقارير المصوّرة</span></a><a href="#ch7"><b dir="ltr">7</b><span>خطة العمل</span></a><a href="#ch8"><b dir="ltr">8</b><span>الكوادر والآليات</span></a><a href="#ch9"><b dir="ltr">9</b><span>RFI</span></a><a href="#ch10"><b dir="ltr">10</b><span>الملاحظات والقوائم</span></a><a href="#ch11"><b dir="ltr">11</b><span>الخريطة وسكيتش GPS</span></a><a href="#ch12"><b dir="ltr">12</b><span>المكتبة والمشاركة</span></a><a href="#ch13"><b dir="ltr">13</b><span>قوالب التقرير ورأس التقرير</span></a><a href="#ch14"><b dir="ltr">14</b><span>النسخ الاحتياطي والانتقال لهاتف جديد</span></a><a href="#ch15"><b dir="ltr">15</b><span>الأسئلة الشائعة</span></a></nav>
 <hr />
 <h2 id="ch1">1. البداية</h2>
-<p>تفتح التطبيق أول مرة، فتدخل رمز التجربة، ثم تعرّف نفسك ومشروعك في ثلاث خطوات قصيرة.</p>
+<p>تفتح التطبيق أول مرة، فتعرّف نفسك ومشروعك في ثلاث خطوات قصيرة.</p>
 <p><strong>الخطوات</strong></p>
 <ol>
-<li>ثبّت سايتي من <bdi dir="ltr" class=nw>Google Play</bdi> عن طريق رابط الاختبار، ثم افتحه.</li>
-<li>في شاشة <strong>«رمز التجربة»</strong> اكتب الرمز الذي وصلك من المطوّر (أو الصقه)، ثم انقر <strong>«تفعيل»</strong>.
-    بعد قبول الرمز تظهر مرة واحدة صفحة <strong>«أهلاً بك في تجربة سايتي»</strong>: أربع نصائح قصيرة، ثم <strong>«ابدأ»</strong>.</li>
+<li>ثبّت سايتي من <bdi dir="ltr" class=nw>App Store</bdi> أو <bdi dir="ltr" class=nw>Google Play</bdi>، ثم افتحه.</li>
 <li><strong>«<bdi dir="ltr" class=nw>1/3</bdi> · أنت»</strong>: اكتب اسمك (يظهر في التقرير عند «أعدّه»)، واختر <strong>«عملك»</strong> و<strong>«اختصاصي»</strong>، والشركة والتوقيع إن أردت، ثم <strong>«التالي»</strong>.</li>
 <li><strong>«<bdi dir="ltr" class=nw>2/3</bdi> · المشروع»</strong>: اكتب <strong>«اسم المشروع في التقارير»</strong>. في <strong>«مناطق المشروع (اختياري)»</strong> اكتب كل منطقة في سطر، أو الصق قائمة، أو اتركها فارغة.</li>
 <li><strong>«<bdi dir="ltr" class=nw>3/3</bdi> · يومك»</strong>: انقر <strong>«التقط أول صورة»</strong>، أو <strong>«أو جرّب مشروعاً تجريبياً كاملاً»</strong> لترى تقريراً جاهزاً خلال دقيقة.</li>
@@ -91,9 +90,10 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
 <li>الشريط السفلي: <strong>«الصور» · «المفكرة» · زر الكاميرا الذهبي · «التقارير» · «الأيام»</strong>.</li>
 <li>في الأعلى: الترس للإعدادات، وصورتك للملف الشخصي والأوسمة.</li>
 </ul>
-<p><strong>الجولة:</strong> عند أول فتح للرئيسية تعرض الجولة عشر محطات قصيرة (المشاريع، المناطق، الكاميرا، تقرير اليوم، التقرير المصوّر، أدوات الموقع، الشريط السفلي، التقارير)، وفي آخرها زر <strong>«الدليل الكامل على الموقع»</strong>.</p>
+<p><strong>الجولة:</strong> عند أول فتح للرئيسية تعرض الجولة ثماني محطات قصيرة (المشاريع، المناطق، الكاميرا، تقرير اليوم، التقرير المصوّر، أدوات الموقع، الشريط السفلي، التقارير)، وفي آخرها زر <strong>«الدليل الكامل على الموقع»</strong>.</p>
 <p><strong>نصيحة:</strong> في أعلى أغلب الشاشات زر <strong>«كيف؟»</strong>، وفيه أسئلة وخطوات لتلك الشاشة. وتجد الجولة من جديد في الإعدادات › <strong>«المزيد»</strong> › <strong>«جولة في التطبيق»</strong>.</p>
 <figure class="shotf"><img class="shot" alt="الشاشة الرئيسية" src="/sitey/shots/ar_01_home.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<figure class="shotf"><img class="shot wide" alt="الرئيسية على التابلت" src="/sitey/shots/ar_21_tablet_home.jpg" width="1280" height="800" loading="lazy" decoding="async"></figure>
 <hr />
 <h2 id="ch2">2. المشاريع والمناطق</h2>
 <p>لكل مشروع صوره ومناطقه وتقاريره. المنطقة لها رمز واسم (مثل <bdi dir="ltr" class=nw>A100</bdi> منطقة المضخات)، وكل صورة توضع تحت منطقتها في التقرير.</p>
@@ -141,12 +141,24 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
 <p><strong>ما تحصل عليه:</strong> تقدّم حيّ لكل منطقة يظهر في التقرير: متقدّم أو متأخر عن المخطط، والزيادة عن آخر يوم.</p>
 <p><strong>نصيحة:</strong> الأرقام تُكتب بلوحة أرقام سايتي، وفيها الحاسبة (ƒx) لحساب كمية أو طول بسرعة.</p>
 <figure class="shotf"><img class="shot" alt="ملاحظة الصورة والنشاط" src="/sitey/shots/ar_03_photo_note.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<h3>الجولة والعدّادات وحالة المنطقة</h3>
+<ol>
+<li><strong>جولة اليوم:</strong> الرئيسية › <strong>«حالة المناطق»</strong> › <strong>«جولة اليوم»</strong> › <strong>«ابدأ»</strong>. المناطق بترتيبك: التي لم تُشاهد فوق، والتي شوهدت تحت. تُحسب المنطقة «شوهدت» وحدها عندما تصوّر فيها أو تحدّد حالتها، أو بضغطة <strong>«شاهدتها»</strong>. لاختيار بعض المناطق فقط اضغط أيقونة القائمة في الأعلى.</li>
+<li><strong>«أنهِ الجولة»</strong> يعرض الملخص: شوهدت، لم تُشاهد، تغيّرت اليوم. ومنه المشاركة، ومفتاح <strong>«أظهر الملخص في تقرير اليوم»</strong>.</li>
+<li><strong>العدّادات:</strong> <strong>«حالة المناطق»</strong> › <strong>«العدّادات»</strong>: حلقة لكل منطقة، وفوقها عدد المنجزة وقيد التنفيذ ولم تبدأ وغير المعروفة. اضغط العدد لترى مناطقه فقط.</li>
+<li><strong>سبب عدم البدء:</strong> تحت الحلقات قائمة <strong>«لم يبدأ بعد»</strong>. اضغط السطر واختر السبب، أو <strong>«لا ينطبق على هذه المنطقة»</strong> فيخرج النشاط من الحساب ويكتب التقرير «لا ينطبق».</li>
+<li><strong>«غير معروف»:</strong> منطقة لا تعرف حالتها لا تُحسب صفراً ولا منجزة، وتُعدّ وحدها في التقارير.</li>
+<li><strong>كيف عرفت الحالة؟</strong> في ورقة المنطقة: <strong>«شاهدتها بنفسي»</strong> أو <strong>«أُبلغت بها»</strong> أو <strong>«من ملف»</strong>، مع التاريخ.</li>
+<li><strong>علامة «قديمة»:</strong> تظهر إذا لم تؤكَّد الحالة منذ أكثر من 7 أيام. تغيّر العدد من الإعدادات › <strong>«المناطق»</strong>، و0 يخفي العلامة.</li>
+</ol>
+<figure class="shotf"><img class="shot" alt="جولة اليوم" src="/sitey/shots/ar_19_tour.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="العدّادات" src="/sitey/shots/ar_20_counters.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
 <hr />
 <h2 id="ch5">5. تقرير اليوم</h2>
 <p>تقرير <bdi dir="ltr" class=nw>PDF</bdi> ليومك: الصور تحت مناطقها، ونسب التقدّم، والطقس، والكوادر والآليات، والملاحظات. تراجعه ثم تعتمده وترسله.</p>
 <p><strong>الخطوات</strong></p>
 <ol>
-<li>الرئيسية › بطاقة <strong>«تقرير اليوم · التاريخ»</strong>. الزر الذهبي ينفّذ الخطوة التالية. وقبل أول صورة يعطيك <strong>«ابدأ»</strong> ثلاثة خيارات: <strong>«صوّر» · «صور من المعرض» · «تقرير بدون صور»</strong>.</li>
+<li>الرئيسية › بطاقة <strong>«تقرير اليوم · التاريخ»</strong>. الزر الذهبي ينفّذ الخطوة التالية. وقبل أول صورة يعطيك <strong>«ابدأ»</strong> ثلاثة خيارات: <strong>«صوّر» · «صور من المعرض» · «تقرير بدون صور»</strong>. بعد الصور يسألك <strong>«أنشئ تقريراً»</strong> أي تقرير تريد: <strong>«اليوم» · «التقدم الكلي» · «فترة» · «تقرير منطقة»</strong>. اختر <strong>«اليوم»</strong>.</li>
 <li>في شاشة التقرير، بطاقة <strong>«قبل إنشاء التقرير»</strong> تذكّرك بالناقص: الطقس، والنسب، والكوادر، والصور التي بلا منطقة.</li>
 <li>إن أردت، أضف من الأزرار: <strong>«خطة الغد» · «المشاكل والتأخير» · «الفحوصات والمواد»</strong>.</li>
 <li><strong>«التقرير لمن»</strong>: <strong>«الكل»</strong>، أو <strong>«مناطق أختارها»</strong>، أو اسم مقاول، أو <strong>«محطة / مجموعة مناطق»</strong>. كل اختيار يخرج في ملف وحده، وتبقى تقارير اليوم الأخرى.</li>
@@ -156,18 +168,20 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
 </ol>
 <p><strong>ما تحصل عليه:</strong> ملف <bdi dir="ltr" class=nw>PDF</bdi> محفوظ في <strong>«التقارير»</strong>، ونص واتساب قصير معه.
 أمثلة: <a href="/sitey/samples/daily_classic_AR.pdf" target="_blank" rel="noopener" class="pdfl">اليومي · الكلاسيكي</a> · <a href="/sitey/samples/daily_photos_AR.pdf" target="_blank" rel="noopener" class="pdfl">اليومي · الصور أولاً</a></p>
+<p><strong>«التقدم الكلي»</strong> يجمع كل منطقة بآخر بياناتها وصورها، و<strong>«تقرير منطقة»</strong> يخص منطقة أو أكثر: التقدم والصور والملاحظات والكميات.</p>
 <p><strong>نصيحة:</strong> صوّرت ولم تنشئ التقرير؟ الرئيسية تذكّرك: «التقطت n صورة ولم تنشئ التقرير» › <strong>«أنشئ التقرير»</strong> أو <strong>«لا يحتاج»</strong>. ولتعديل تقرير معتمد: <strong>«التقارير»</strong> › القلم <strong>«عدّل وأعد إنشاءه»</strong>، ويبقى الملف القديم «النسخة السابقة».</p>
-<p><img class="shot" alt="شاشة تقرير اليوم" src="/sitey/shots/ar_04_today_report.jpg" width="600" height="1320" loading="lazy" decoding="async">
-<img class="shot" alt="معاينة التقرير" src="/sitey/shots/ar_06_pdf_preview.jpg" width="600" height="1320" loading="lazy" decoding="async"></p>
+<figure class="shotf"><img class="shot" alt="شاشة تقرير اليوم" src="/sitey/shots/ar_04_today_report.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="معاينة التقرير" src="/sitey/shots/ar_06_pdf_preview.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
+<figure class="shotf"><img class="shot wide" alt="تقرير اليوم على التابلت" src="/sitey/shots/ar_22_tablet_report.jpg" width="1280" height="800" loading="lazy" decoding="async"></figure>
 <hr />
 <h2 id="ch6">6. التقارير المصوّرة</h2>
 <p>تقرير مستقل بنقاط مرقّمة، لكل نقطة صور وملاحظة وحالة. مناسب للجولة وزيارة الاستشاري والأوفر تايم والتوثيق. لا يغيّر التقرير اليومي.</p>
 <p><strong>الخطوات</strong></p>
 <ol>
 <li>الرئيسية › <strong>«تقرير مصوّر»</strong> (أو <strong>«أدوات الموقع»</strong> › <strong>«تقرير مصوّر»</strong>).</li>
-<li><strong>«ابدأ تقريراً — نقرة واحدة»</strong>: <strong>«تقرير يومي» · «جولة» · «أوفر تايم / شفت» · «توثيق حر»</strong>. أو انقر <strong>«تقرير مصوّر»</strong> للنموذج الكامل (الاسم والنوع و«إلى») ثم <strong>«ابدأ التقرير»</strong>.</li>
+<li><strong>«ابدأ تقريراً — نقرة واحدة»</strong>: <strong>«تقرير خاص باليوم» · «جولة» · «أوفر تايم / شفت» · «توثيق حر»</strong>. أو انقر <strong>«تقرير مصوّر»</strong> للنموذج الكامل (الاسم والنوع و«إلى») ثم <strong>«ابدأ التقرير»</strong>.</li>
 <li><strong>«نقطة جديدة»</strong>: اكتب عنوان النقطة، وأضف الصور من <strong>«كاميرا» · «صور اليوم» · «كل الصور»</strong>، واكتب الملاحظة، واختر <strong>«الحالة (اختيارية)»</strong>: سليم · متابعة · مشكلة.</li>
-<li>في نوع «تقرير يومي» يملأ <strong>«من تقرير التقدّم»</strong> النقطة من نسب اليوم، ثم تعدّل ما تريد.</li>
+<li>في نوع «تقرير خاص باليوم» يملأ <strong>«من تقرير التقدّم»</strong> النقطة من نسب اليوم، ثم تعدّل ما تريد.</li>
 <li>أضف إن أردت <strong>«قائمة المراجعة»</strong>، وعدّل <strong>«رأس المشروع»</strong> و<strong>«الحقول»</strong> (النقر يُظهر الحقل أو يخفيه).</li>
 <li>انقر <strong>«معاينة وإغلاق التقرير»</strong>، واختر القالب (ستة قوالب، منها «استمارة»). يُحفظ التقرير في المكتبة.</li>
 </ol>
@@ -277,14 +291,14 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
 </ol>
 <p><strong>ما تحصل عليه:</strong> رسمة بالأطوال والمساحة تدخل في تقرير اليوم، وملف <bdi dir="ltr" class=nw>PDF</bdi> في المكتبة.</p>
 <p><strong>نصيحة:</strong> في المكان المغلق إشارة <bdi dir="ltr" class=nw>GPS</bdi> ضعيفة. اخرج إلى مكان مكشوف لثوانٍ قبل أن تبدأ. و<strong>«خريطة حية تحت الرسم»</strong> تحتاج الإنترنت.</p>
-<p><img class="shot" alt="الخريطة" src="/sitey/shots/ar_13_map.jpg" width="600" height="1320" loading="lazy" decoding="async">
-<img class="shot" alt="سكيتش GPS" src="/sitey/shots/ar_14_sketch.jpg" width="600" height="1320" loading="lazy" decoding="async"></p>
+<figure class="shotf"><img class="shot" alt="الخريطة" src="/sitey/shots/ar_13_map.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="سكيتش GPS" src="/sitey/shots/ar_14_sketch.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
 <hr />
 <h2 id="ch12">12. المكتبة والمشاركة</h2>
 <p>كل ملفاتك في مكان واحد: التقارير اليومية والمصوّرة والجودة والكوادر وغيرها، مع تقويم الأيام والبحث.</p>
 <p><strong>الخطوات</strong></p>
 <ol>
-<li><strong>«التقارير»</strong> في الشريط السفلي. في الأعلى <strong>«أمثلة سايتي»</strong>: 21 تقريراً جاهزاً من مشروع نموذجي.</li>
+<li><strong>«التقارير»</strong> في الشريط السفلي. في الأعلى <strong>«أمثلة سايتي»</strong>: 22 تقريراً جاهزاً من مشروع نموذجي.</li>
 <li>صفِّ حسب النوع (<strong>«اليومي» · «أسبوعي/شهري» · «خاصة» · «الجودة» · «الكوادر» · «الإنجاز» · «الأرشيف»</strong>) أو حسب الوقت، أو ابحث بتاريخ أو اسم.</li>
 <li>انقر تقريراً لعرضه وإرساله. ولعدة تقارير: ضغطة مطوّلة على تقرير ثم حدّد غيره › <strong>«إرسال (n)»</strong> أو <strong>«في ملف <bdi dir="ltr" class=nw>ZIP</bdi> واحد»</strong> أو <strong>«نقل إلى مجلد»</strong> (تظهر في <strong>«مجلداتي»</strong>) أو <strong>«أرشفة»</strong> أو <strong>«حذف»</strong>.</li>
 <li><strong>«حفظ نسخة في الهاتف»</strong> يضع الملف في مجلد <bdi dir="ltr" class=nw>Documents/Sitey</bdi>، وتنقله إلى الحاسوب بالكابل.</li>
@@ -293,8 +307,8 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
 </ol>
 <p><strong>ما تحصل عليه:</strong> إرسال سريع بواتساب أو البريد أو أي تطبيق تختاره. التقرير المحذوف يبقى في <strong>«المحذوفات»</strong> 30 يوماً.</p>
 <p><strong>نصيحة:</strong> <strong>«مسودات التقارير»</strong> في المكتبة تحفظ مسودة كل تقرير يومي، فتفتحها وتعدّلها ثم تعيد إنشاء التقرير.</p>
-<p><img class="shot" alt="المكتبة" src="/sitey/shots/ar_15_library.jpg" width="600" height="1320" loading="lazy" decoding="async">
-<img class="shot" alt="تقويم الأيام" src="/sitey/shots/ar_16_days.jpg" width="600" height="1320" loading="lazy" decoding="async"></p>
+<figure class="shotf"><img class="shot" alt="المكتبة" src="/sitey/shots/ar_15_library.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="تقويم الأيام" src="/sitey/shots/ar_16_days.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
 <hr />
 <h2 id="ch13">13. قوالب التقرير ورأس التقرير</h2>
 <p>تضبط شكل التقرير مرة واحدة للمشروع كله، في صفحة واحدة فيها معاينة حية تتغير فوراً.</p>
@@ -331,21 +345,21 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
 </ol>
 <p><strong>الانتقال لهاتف جديد</strong></p>
 <ol>
-<li>ثبّت سايتي على الهاتف الجديد، وأدخل رمز التجربة.</li>
+<li>ثبّت سايتي على الهاتف الجديد من <bdi dir="ltr" class=nw>App Store</bdi> أو <bdi dir="ltr" class=nw>Google Play</bdi>.</li>
 <li>انقل ملف ‎<bdi dir="ltr" class=nw>.sitey</bdi> إلى الهاتف الجديد.</li>
 <li><strong>«المشاريع»</strong> › <strong>«استلام / استرجاع مشروع»</strong> › <strong>«من ملف»</strong>، أو اختر من <strong>«نسخ احتياطية على هذا الهاتف»</strong>.</li>
 <li>للإضافة إلى مشروع مفتوح: الإعدادات › <strong>«فتح ملف مشروع ‎<bdi dir="ltr" class=nw>.sitey</bdi> (دمج)»</strong>. يضيف الناقص فقط، ولا يتغير ما لديك.</li>
 </ol>
 <p><strong>ما تحصل عليه:</strong> المشروع كاملاً: الصور الأصلية، والمناطق والنسب، والملاحظات، والأيام، وإعدادات التقرير، والتقارير.</p>
-<p><strong>نصيحة:</strong> حذف التطبيق يحذف مجلده الخاص، أما مجلد <bdi dir="ltr" class=nw>Documents/Sitey</bdi> فيبقى. صدّر نسخة كاملة قبل حذف التطبيق أو تغيير الهاتف. ولتسليم المشروع لزميل: <strong>«إدارة المشاريع»</strong> › ⋮ › <strong>«نسخة <bdi dir="ltr" class=nw>.sitey</bdi>»</strong> › <strong>«ملف كامل»</strong> أو <strong>«ملف خفيف لواتساب»</strong>.</p>
-<p><img class="shot" alt="النسخة الاحتياطية" src="/sitey/shots/ar_18_backup.jpg" width="600" height="1320" loading="lazy" decoding="async">
-<img class="shot" alt="الإعدادات" src="/sitey/shots/ar_17_settings.jpg" width="600" height="1320" loading="lazy" decoding="async"></p>
+<p><strong>نصيحة:</strong> حذف التطبيق يحذف مجلده الخاص، أما مجلد <bdi dir="ltr" class=nw>Documents/Sitey</bdi> في أندرويد فيبقى. في <bdi dir="ltr" class=nw>iPhone</bdi> النسخ في تطبيق «الملفات» › على الـ <bdi dir="ltr" class=nw>iPhone</bdi> › <bdi dir="ltr" class=nw>Sitey</bdi>، وتُحذف مع التطبيق. صدّر نسخة كاملة قبل حذف التطبيق أو تغيير الهاتف. ولتسليم المشروع لزميل: <strong>«إدارة المشاريع»</strong> › ⋮ › <strong>«نسخة <bdi dir="ltr" class=nw>.sitey</bdi>»</strong> › <strong>«ملف كامل»</strong> أو <strong>«ملف خفيف لواتساب»</strong>.</p>
+<figure class="shotf"><img class="shot" alt="النسخة الاحتياطية" src="/sitey/shots/ar_18_backup.jpg" width="600" height="1320" loading="lazy" decoding="async">
+<img class="shot" alt="الإعدادات" src="/sitey/shots/ar_17_settings.jpg" width="600" height="1320" loading="lazy" decoding="async"></figure>
 <hr />
 <h2 id="ch15">15. الأسئلة الشائعة</h2>
 <ul>
 <li><strong>هل يعمل سايتي بدون إنترنت؟</strong> نعم. التصوير والتقارير كلها في الهاتف. الخريطة وحدها تحتاج الإنترنت، والإرسال يتم بالتطبيق الذي تختاره.</li>
 <li><strong>أين تذهب بياناتي؟</strong> تبقى في هاتفك. لا حساب ولا خادم. التفاصيل في صفحة الخصوصية: <a href="/sitey/privacy.html" dir="ltr">cadandsurvey.com/sitey/privacy.html</a></li>
-<li><strong>انتهت مدة رمز التجربة؟</strong> يظهر «انتهت فترة التجربة · تواصل مع المطوّر». عملك كله محفوظ في الهاتف، والرمز الجديد يفتحه من حيث توقفت.</li>
+<li><strong>هل أحتاج رمزاً لأبدأ؟</strong> لا. تثبّت سايتي وتبدأ التصوير وإنشاء تقرير اليوم مباشرة.</li>
 <li><strong>حذفت صورة بالخطأ؟</strong> انقر <strong>«تراجع»</strong> في الشريط الذي يظهر، أو <strong>«أدوات الموقع»</strong> › <strong>«المحذوفات»</strong> (7 أيام)، أو هزّ الهاتف.</li>
 <li><strong>كيف أرسل ملاحظة للمطوّر؟</strong> الإعدادات › <strong>«المزيد»</strong> › <strong>«تراجع أو مشكلة»</strong>، أو هزّ الهاتف › «أبلغ عن مشكلة». أو راسل <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></li>
 </ul>

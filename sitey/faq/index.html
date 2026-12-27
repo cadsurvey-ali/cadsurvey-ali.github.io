@@ -38,7 +38,8 @@ ol,ul{padding-inline-start:24px}li{margin:4px 0}
 hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.92em}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:6px 10px}
-.shotf{margin:16px auto;text-align:center}
+.shotf{margin:16px auto;text-align:center;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.shot.wide{width:min(620px,92vw)!important;border-radius:16px}
 .shot{width:min(260px,70vw);height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.14);background:#000}
 .toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:16px 0 8px}
 .toc a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
@@ -62,18 +63,18 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
 </head>
 <body>
 <header class="top"><div class="in"><a class="brand" href="/sitey/guide/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#1FB5A8"/><path d="M19 12h20l9 9v31a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z" fill="#FBFAF7"/><path d="M39 12v9h9" fill="#D7E9E6"/><rect x="21" y="29" width="22" height="13" rx="2" fill="#BFE6E1"/><path d="M22 41l6-6 4 4 3-3 7 5z" fill="#1FB5A8"/><path d="M21 22h14M21 25.5h10M21 46h22M21 49.5h16" stroke="#8A97A0" stroke-width="1.8" stroke-linecap="round"/><circle cx="48" cy="50" r="9" fill="#1A1E23"/><text x="48" y="53.6" text-anchor="middle" font-family="Readex Pro,Arial" font-weight="700" font-size="10" fill="#F3C969">CS</text></svg><span>Sitey · سايتي<small>دليل التطبيق</small></span></a><nav class="lang" aria-label="Language"><span>عربي</span><a href="/sitey/faq/en/" lang="en">EN</a></nav></div>
-<nav class="subnav" aria-label="Sitey"><a href="/sitey/guide/">الدليل</a><a href="/sitey/faq/" aria-current="page">أسئلة شائعة</a><a href="/sitey/testers/">المختبرون</a><a href="/sitey/privacy.html">الخصوصية</a></nav></header>
+<nav class="subnav" aria-label="Sitey"><a href="/sitey/guide/">الدليل</a><a href="/sitey/faq/" aria-current="page">أسئلة شائعة</a><a href="/sitey/privacy.html">الخصوصية</a></nav></header>
 <main class="doc"><h1>أسئلة شائعة · سايتي</h1>
 <p>كل سؤال: المشكلة ثم الحل. أسماء الأزرار بين « » كما تظهر في التطبيق.</p>
-<h2>أسئلة المختبرين على <bdi dir="ltr" class=nw>Google Play</bdi></h2>
+<h2>البداية</h2>
 <ol>
 <li>
-<p><strong>كيف أحصل على رمز التجربة؟</strong>
-    يرسله المطوّر مع دعوة الاختبار المغلق. عند أول فتح يظهر <strong>«رمز التجربة»</strong>: اكتب الرمز أو الصقه، ثم انقر <strong>«تفعيل»</strong>. بعدها تُفتح كل الميزات طوال مدة الاختبار.</p>
+<p><strong>من أين أحمّل سايتي؟</strong>
+    لأجهزة <bdi dir="ltr" class=nw>iPhone</bdi> و<bdi dir="ltr" class=nw>iPad</bdi> من <bdi dir="ltr" class=nw>App Store</bdi>، ولأجهزة أندرويد من <bdi dir="ltr" class=nw>Google Play</bdi>. ابحث عن «<bdi dir="ltr" class=nw>Sitey</bdi>».</p>
 </li>
 <li>
-<p><strong>ماذا يحدث بعد 30 يوماً؟</strong>
-    قرب النهاية تظهر في الإعدادات الأيام المتبقية. عند انتهاء المدة يُقفل التطبيق برسالة <strong>«انتهت فترة التجربة · تواصل مع المطوّر»</strong>. لا يُحذف شيء: عملك كله محفوظ في الهاتف. أدخل الرمز الجديد في الخانة نفسها، أو من الإعدادات › قسم <strong>«فترة التجربة»</strong> (تحت «المزيد») › <strong>«رمز التجربة»</strong>، وتابع من حيث توقفت.</p>
+<p><strong>هل أحتاج رمزاً لأبدأ؟</strong>
+    لا. ثبّت سايتي، واكتب اسمك ومشروعك، وابدأ التصوير.</p>
 </li>
 <li>
 <p><strong>كيف أرسل ملاحظة أو مشكلة إلى المطوّر؟</strong>
@@ -183,30 +184,35 @@ bdi{unicode-bidi:isolate}.nw{white-space:nowrap}
     الرئيسية › العدسة في الأعلى › اكتب أي كلمة. ويمكنك التصفية: «نوع: <bdi dir="ltr" class=nw>RFI</bdi>»، «تاريخ: <bdi dir="ltr" class=nw>11-2026</bdi>»، «منطقة: <bdi dir="ltr" class=nw>A200</bdi>»، أو «مشروع:» واسم المشروع.</p>
 </li>
 <li>
-<p><strong>أين اختيار اللغة العراقية؟</strong>
-    التطبيق الآن بعربية واحدة واضحة. في الإعدادات › <strong>«لغة التطبيق»</strong> ثلاثة خيارات: «عربي» · «عربي + مصطلحات» (أسماء الأعمال والآليات بالإنجليزية) · «<bdi dir="ltr" class=nw>English</bdi>». من كان على الخيار القديم انتقل تلقائياً، ولم يضع شيء.</p>
+<p><strong>كيف أغيّر لغة التطبيق؟</strong>
+    الإعدادات › <strong>«لغة التطبيق»</strong>: «عربي» · «عربي + مصطلحات» (أسماء الأعمال والآليات بالإنجليزية) · «<bdi dir="ltr" class=nw>English</bdi>». لغة التقرير لها خيار منفصل.</p>
 </li>
 </ol>
-<hr />
-<section class="apk"><h2>نسخة الملف <bdi dir="ltr" class=nw>APK</bdi> (خارج المتجر)</h2>
-<p>هذه الأسئلة لمن يثبّت سايتي من ملف <bdi dir="ltr" class=nw>APK</bdi> يرسله المطوّر، لا من <bdi dir="ltr" class=nw>Google Play</bdi>.</p>
+<h2>حالة المناطق</h2>
 <ol start="27">
 <li>
-<p><strong>أندرويد لا يسمح بتثبيت الملف («<bdi dir="ltr" class=nw>Install unknown apps</bdi>» أو <bdi dir="ltr" class=nw>Play Protect</bdi>).</strong>
-    عندما يسألك، اسمح للتطبيق الذي فتحت منه الملف (الملفات، <bdi dir="ltr" class=nw>Chrome</bdi>، واتساب) بـ «تثبيت تطبيقات غير معروفة». وإذا ظهر <bdi dir="ltr" class=nw>Play Protect</bdi>: «مزيد من التفاصيل» › «التثبيت على أي حال». الملف يصلك من المطوّر مباشرة.</p>
+<p><strong>ما معنى «غير معروف»؟</strong>
+    منطقة لا تعرف حالتها بعد. لا تُحسب صفراً ولا منجزة، وتُعدّ وحدها في التقارير حتى تحدّد حالتها.</p>
 </li>
+<li>
+<p><strong>ظهرت علامة «قديمة» على منطقة.</strong>
+    لم تؤكَّد حالتها منذ أكثر من 7 أيام. حدّد الحالة من جديد فتختفي. تغيّر عدد الأيام من الإعدادات › <strong>«المناطق»</strong>، و0 يخفي العلامة.</p>
+</li>
+<li>
+<p><strong>كيف أعرف المناطق التي لم أمرّ عليها اليوم؟</strong>
+    الرئيسية › <strong>«حالة المناطق»</strong> › <strong>«جولة اليوم»</strong> › <strong>«ابدأ»</strong>. التي لم تُشاهد تبقى فوق، وفي النهاية ملخص يمكن مشاركته.</p>
+</li>
+</ol>
+<h2>التحديث</h2>
+<ol start="30">
 <li>
 <p><strong>هل يحذف التحديث عملي؟</strong>
-    لا. نسخة <bdi dir="ltr" class=nw>APK</bdi> الجديدة تُثبَّت فوق القديمة، وعملك يبقى.</p>
+    لا. التحديث من المتجر يبقي كل عملك. ومع ذلك صدّر مشروعك من وقت لآخر واحفظه خارج الهاتف.</p>
 </li>
 <li>
-<p><strong>أستعمل نسخة <bdi dir="ltr" class=nw>APK</bdi> وأريد الانتقال إلى نسخة <bdi dir="ltr" class=nw>Google Play</bdi>.</strong>
-    النسختان موقعتان بمفتاحين مختلفين، فيجب حذف نسخة <bdi dir="ltr" class=nw>APK</bdi> أولاً، وهذا يحذف المجلد الخاص بالتطبيق. لذلك: (1) صدّر كل مشروع: الإعدادات › <strong>«البيانات والنسخ الاحتياطي»</strong> › <strong>«تصدير المشروع كاملاً»</strong>، واحفظ الملفات خارج الهاتف. (2) احذف نسخة <bdi dir="ltr" class=nw>APK</bdi>. (3) ثبّت سايتي من <bdi dir="ltr" class=nw>Google Play</bdi> وأدخل رمز التجربة. (4) <strong>«المشاريع»</strong> › <strong>«استلام / استرجاع مشروع»</strong> › <strong>«من ملف»</strong>.</p>
+<p><strong>عندي نسخة تجريبية قديمة ثبّتها من ملف، وأريد نسخة <bdi dir="ltr" class=nw>Google Play</bdi>.</strong>
+    حذف النسخة القديمة يحذف ملفاتها، فصدّر أولاً: (1) الإعدادات › <strong>«البيانات والنسخ الاحتياطي»</strong> › <strong>«تصدير المشروع كاملاً»</strong> لكل مشروع، واحفظ الملفات خارج الهاتف. (2) احذف النسخة القديمة. (3) ثبّت سايتي من <bdi dir="ltr" class=nw>Google Play</bdi>. (4) <strong>«المشاريع»</strong> › <strong>«استلام / استرجاع مشروع»</strong> › <strong>«من ملف»</strong>.</p>
 </li>
-<li>
-<p><strong>نسخة <bdi dir="ltr" class=nw>APK</bdi> تطلب رمزاً.</strong>
-    نسخة <bdi dir="ltr" class=nw>APK</bdi> لها رمز تجربة خاص بها أيضاً. اطلبه من المطوّر: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></p>
-</li>
-</ol></section></main>
+</ol></main>
 <footer class="foot"><div class="in"><span>سايتي · من CAD &amp; SURVEY · م. علي عبد الخالق</span><span>للتواصل: <a href="mailto:eng.alicadsurvey@gmail.com" dir="ltr">eng.alicadsurvey@gmail.com</a></span></div></footer>
 </body></html>

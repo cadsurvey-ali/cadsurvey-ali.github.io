@@ -11,6 +11,6 @@ window.CS_CONFIG = {
   PLAY_CADSURVEY: 'https://play.google.com/store/apps/details?id=com.engali.cadsurvey',  // public on Google Play since 08-12-2026 (production 100%)
   APPSTORE_CADSURVEY: 'https://apps.apple.com/app/cad-survey/id6844869126',  // App Store since 15-12-2026 (iPhone + iPad)
   APPSTORE_SITEY: 'https://apps.apple.com/app/sitey-site-reports/id6847441262',  // App Store since 17-12-2026 (iPhone + iPad)
-  PLAY_SITEY: '',         // Sitey on Google Play (closed test since 07-12): opt-in link now, store link at launch; empty = «ask to join the test» by e-mail
+  PLAY_SITEY: 'https://play.google.com/store/apps/details?id=com.cadsurvey.sitey',  // Google Play since 26-12-2026 (production)
   BOOKED: 0               // launch-offer seats already booked (of 50)
 };
